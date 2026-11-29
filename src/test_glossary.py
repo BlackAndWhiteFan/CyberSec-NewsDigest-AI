@@ -141,9 +141,13 @@ class TestExplanations(unittest.TestCase):
 
 
 class TestConventionViolations(unittest.TestCase):
+    def test_eskalacja_is_a_second_correct_form(self):
+        # Letter 53 (mirror v105): "eskalacja uprawnień" is correct for H182.
+        self.assertEqual(convention_violations("Luka pozwala na eskalację uprawnień."), [])
+
     def test_forbidden_forms_are_detected(self):
         cases = {
-            "Luka pozwala na eskalację uprawnień.": "podwyższenie uprawnień",
+            "Luka pozwala na podniesienie uprawnień.": "podwyższenie uprawnień",
             "Badacze opublikowali eksploit.": "exploit",
             "Za atakiem stoją aktorzy zagrożeń.": "sprawcy",
             "Rozsyłano złośliwe oprogramowanie.": "malware",

@@ -53,6 +53,13 @@ Zmiany:
 Zmienione pliki: `src/ai_summaries.py`, `data/styl_unikaj.csv`,
 `src/test_v54.py` (nowy), `docs/karton.html`, README (PL/EN).
 
+**Dopisek 29.11.2026 (krok K5):** mirror v105 (`plik-matka v105 ·
+2026-11-24`), List 53: H182 – „eskalacja uprawnień” to druga poprawna
+forma obok „podwyższenia uprawnień” (decyzja autora 24.11); zakazane
+zostaje tylko „podniesienie uprawnień”. Kod bez zmian; testy używają
+„podniesienia uprawnień” jako złej formy, nowy test pilnuje, że
+„eskalacja uprawnień” przechodzi. Karton Prasówki i README pokazują v105.
+
 ------------------------------------------------------------------------
 
 ## v53 · Lata 90. --- 16.11.2026
@@ -2816,6 +2823,13 @@ Changes:
 
 Changed files: `src/ai_summaries.py`, `data/styl_unikaj.csv`,
 `src/test_v54.py` (new), `docs/karton.html`, README (PL/EN).
+
+**Addendum 2026-11-29 (step K5):** mirror v105 (`plik-matka v105 ·
+2026-11-24`), Letter 53: H182 – "eskalacja uprawnień" is a second
+correct form next to "podwyższenie uprawnień" (author decision of 24 Nov);
+only "podniesienie uprawnień" stays forbidden. No code change; tests use
+"podniesienie uprawnień" as the wrong form, and a new test checks that
+"eskalacja uprawnień" passes. The Karton Prasówki and the READMEs show v105.
 
 ------------------------------------------------------------------------
 

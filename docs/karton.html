@@ -2,7 +2,7 @@
 <!-- v41: Karton Prasówki w repo (docs/karton.html). Znaczniki wersji czyta strażnik src/test_v41.py
      i Raport Mostu (Prasówka → Mozaika); zmieniaj je w tej samej rundzie co CHANGELOG i mirror. -->
 <meta name="prasowka-wersja" content="v54">
-<meta name="plik-matka-wersja" content="v102">
+<meta name="plik-matka-wersja" content="v105">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,14 +139,14 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
 
 <header>
   <div>
-    <div class="eyebrow">Prasówka (CyberSec AI News Digest) · stan na v54 · Podpowiedź dla korektora · 21.11.2026 · mirror plik-matka v102</div>
+    <div class="eyebrow">Prasówka (CyberSec AI News Digest) · stan na v54 · Podpowiedź dla korektora · 21.11.2026 · mirror plik-matka v105</div>
     <h1>Karton Prasówki</h1>
     <p class="lead">Rysunek 1:1 aplikacji, która codziennie rano zamienia kanały RSS w polską prasówkę dla analityków SOC na Discordzie. Widać tu, skąd przychodzą newsy, co wybiera <b>kod</b>, co pisze i poprawia <b>AI</b> i co pilnuje, żeby żaden tekst nie przeszedł bez kontroli.</p>
   </div>
   <div class="stats" aria-label="Projekt w liczbach">
     <div class="stat"><b>11</b><span>kanałów RSS</span></div>
     <div class="stat"><b>25</b><span>modułów w src/</span></div>
-    <div class="stat"><b>515</b><span>testów jednostkowych</span></div>
+    <div class="stat"><b>516</b><span>testów jednostkowych</span></div>
     <div class="stat"><b>4</b><span>workflow</span></div>
     <div class="stat"><b>3</b><span>wydania: dzień · tydzień · miesiąc</span></div>
     <div class="stat"><b>53</b><span>wpisów changelogu</span></div>
@@ -238,7 +238,7 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
 │   ├── archive/           <span class="c"># RRRR-MM.json + dziennik języka</span>
 │   ├── tops/              <span class="c"># zapisane zestawienia (v38)</span>
 │   ├── seen_articles.json
-│   ├── glosariusz_mirror.csv  <span class="c"># Mozaika → Prasówka, v102</span>
+│   ├── glosariusz_mirror.csv  <span class="c"># Mozaika → Prasówka, v105</span>
 │   ├── styl_unikaj.csv
 │   ├── slowa_angielskie_ok.csv  <span class="c"># uzus branżowy: angielskie słowa dozwolone</span>
 │   └── reguly_jezyka.md   <span class="c"># Reguły języka Prasówki: nakazy dla modeli (v46)</span>
@@ -262,7 +262,7 @@ const N=[
   r:'Kanał RSS daje zwykle tylko zajawkę. article_pages.py pobiera tekst ze strony, żeby AI miało fakty, a kontrola miała z czym porównać liczby i CVE.'},
  {id:'kev_src',k:'src',x:20,y:310,w:190,h:56,t:'Katalog CISA KEV',L:['luki wykorzystywane w atakach'],
   r:'Katalog CISA Known Exploited Vulnerabilities. Pozycja z luką z katalogu dostaje 🔥, a AI dostaje pole „kev”, więc może napisać, że luka jest wykorzystywana.'},
- {id:'glos',k:'src',x:20,y:382,w:190,h:84,t:'Glosariusz Mozaiki',f:'data/glosariusz_mirror.csv',L:['mirror v102 (Mozaika → Prasówka)','eksport: Most (cybersec-most)'],
+ {id:'glos',k:'src',x:20,y:382,w:190,h:84,t:'Glosariusz Mozaiki',f:'data/glosariusz_mirror.csv',L:['mirror v105 (Mozaika → Prasówka)','eksport: Most (cybersec-most)'],
   r:'Lustro słowniczka z CyberSec Mozaiki i lista kalk do unikania. Prompt dostaje tylko terminy, które występują w artykułach z danego dnia, a kontrola pilnuje form zakazanych. Od v40 objaśnienia w nawiasie tylko przy H182 i H207. Lista kalk styl_unikaj.csv leży obok.'},
  {id:'seen',k:'file',x:20,y:482,w:190,h:70,t:'Historia wysłanych',f:'data/seen_articles.json',L:['bez powtórek z poprzednich dni'],
   r:'Zapis linków, które już poszły. Dzięki niemu wczorajszy news nie wraca, a dalszy ciąg znanej sprawy dostaje znacznik kontynuacji.'},
@@ -311,7 +311,7 @@ const N=[
  {id:'mozaika',k:'plan',x:1020,y:368,w:260,h:70,t:'Most (cybersec-most)',f:'Prasówka · dane dla Mostu',L:['archiwum · data/tops/ · kalki','Raport Mostu w poniedziałek'],
   r:'Osobne repo prowadzone przez Dyrygenta na Moście. Czyta tylko dane Prasówki, nigdy kod, i co poniedziałek robi Raport Mostu (Prasówka → Mozaika) z propozycjami dla pliku-matki. W drugą stronę płynie mirror glosariusza (Mozaika → Prasówka). Prasówka nigdy nie zapisuje do pliku-matki.'},
 
- {id:'tests',k:'guard',x:20,y:640,w:290,h:96,t:'Testy jednostkowe',f:'515 testów · przed każdym przebiegiem',L:['test_repo_layout: plik .py poza src/','kontrakt danych dla Mostu (v38–v39)','strażnik Kartonu (v41) · Morfeusz (v42)'],
+ {id:'tests',k:'guard',x:20,y:640,w:290,h:96,t:'Testy jednostkowe',f:'516 testów · przed każdym przebiegiem',L:['test_repo_layout: plik .py poza src/','kontrakt danych dla Mostu (v38–v39)','strażnik Kartonu (v41) · Morfeusz (v42)'],
   r:'Każdy workflow zaczyna od testów; czerwony test zatrzymuje wysyłkę. Test układu repo złapał 31.10 trzy razy pliki wgrane do katalogu głównego.'},
  {id:'guards',k:'guard',x:330,y:640,w:290,h:96,t:'Strażnicy uruchomień',f:'run_guard.py · top_guard.py',L:['prasówka raz dziennie','zestawienie raz na tydzień / miesiąc','budzik traktowany jak harmonogram'],
   r:'Pilnują, żeby podwójny start (harmonogram GitHub i budzik z cron-job.org) nie wysłał prasówki dwa razy.'},

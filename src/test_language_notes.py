@@ -75,11 +75,11 @@ class TestAutofixNotes(unittest.TestCase):
 
 class TestFindings(unittest.TestCase):
     def test_glossary_style_and_inflection(self):
-        notes = findings("Luka pozwala na eskalację uprawnień. Framework służył do intruzji. Ostrzegają przed exploit.")
+        notes = findings("Luka pozwala na podniesienie uprawnień. Framework służył do intruzji. Ostrzegają przed exploit.")
         by_type = {note["type"]: note for note in notes}
 
         self.assertEqual(by_type["glossary"]["id"], "H182")
-        self.assertEqual(by_type["glossary"]["used"], "eskalację uprawnień")
+        self.assertEqual(by_type["glossary"]["used"], "podniesienie uprawnień")
         self.assertEqual(by_type["style"]["form"], "intruzj*")
         self.assertEqual(by_type["inflection"]["id"], "H153")
         self.assertEqual(by_type["inflection"]["used"], "przed exploit")
@@ -103,7 +103,7 @@ class TestNotesInSummaries(unittest.TestCase):
     def test_corrected_by_ai(self):
         articles = [make_article("A")]
         opener = ScriptedOpener([
-            {1: "Luka pozwala na eskalację uprawnień."},
+            {1: "Luka pozwala na podniesienie uprawnień."},
             {1: "Luka pozwala na podwyższenie uprawnień."},
         ])
 

@@ -143,7 +143,7 @@ class TestExplanations(unittest.TestCase):
 class TestConventionViolations(unittest.TestCase):
     def test_forbidden_forms_are_detected(self):
         cases = {
-            "Luka pozwala na eskalację uprawnień.": "podwyższenie uprawnień",
+            "Luka pozwala na podniesienie uprawnień.": "podwyższenie uprawnień",
             "Badacze opublikowali eksploit.": "exploit",
             "Za atakiem stoją aktorzy zagrożeń.": "sprawcy",
             "Rozsyłano złośliwe oprogramowanie.": "malware",

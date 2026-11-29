@@ -273,7 +273,7 @@ class TestGlossaryEnforcement(unittest.TestCase):
     def test_violation_is_corrected(self):
         articles = [make_article("A")]
         opener = ScriptedOpener([
-            {1: "Luka pozwala na eskalację uprawnień."},
+            {1: "Luka pozwala na podniesienie uprawnień."},
             {1: "Luka pozwala na podwyższenie uprawnień."},
         ])
 
@@ -281,7 +281,7 @@ class TestGlossaryEnforcement(unittest.TestCase):
 
         self.assertEqual(articles[0]["summary"], "Luka pozwala na podwyższenie uprawnień.")
         correction = opener.requests[1]["messages"][-1]["content"]
-        self.assertIn("„eskalację uprawnień”", correction)
+        self.assertIn("„podniesienie uprawnień”", correction)
         self.assertIn("„podwyższenie uprawnień”", correction)
 
     def test_summary_still_wrong_after_correction_is_dropped(self):

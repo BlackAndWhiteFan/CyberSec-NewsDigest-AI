@@ -24,6 +24,36 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v56 · Osobne CVE --- 29.11.2026
+
+**Tytuł z numerem CVE sam decyduje o sprawie; CVE z linków „zobacz też”
+nie skleja różnych luk.**
+
+Powód: Most (cybersec-most), wpis w planie 29.11 – w sprawie Java4shell
+(top tygodnia W47, nr 1) była też luka Cisco Secure Email Gateway
+(CVE-2026-76519, sekurak.pl, 19.11). Strona sekuraka linkowała do
+artykułu o Java4Shell, więc kod widział w niej oba CVE i dołączył ją do
+sprawy Java. Przez to CVE Cisco trafiło do zadania na konsoli, a jego
+znacznik KEV do streszczenia o Javie („jest w katalogu CISA KEV”).
+
+Zmiany:
+
+- **Grupowanie** (`src/event_grouping.py`): gdy tytuł artykułu podaje
+  numery CVE, tylko one łączą go z innymi artykułami – w grupowaniu
+  dziennym (`group_events`) i w łączeniu po CVE (`merge_by_cves`). Artykuł
+  bez CVE w tytule działa jak dotąd (CVE z opisu i strony).
+- **Archiwum** (`data/archive/2026-11.json`): z wpisu „Krytyczna
+  podatność w środowisku Java” usunięty artykuł o Cisco i jego CVE, żeby
+  top miesiąca (1.12) nie powtórzył błędu. Wysłany top W47 zostaje bez
+  zmian jako zapis tego, co poszło.
+- **Karton Prasówki** odświeżony do v56. **Testy**: `src/test_v56.py`;
+  razem 522.
+
+Zmienione pliki: `src/event_grouping.py`, `data/archive/2026-11.json`,
+`src/test_v56.py` (nowy), `docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v55 · Oś czasu --- 29.11.2026
 
 **Każda sprawa w zapisanym zestawieniu ma oś czasu artykułów i hasła
@@ -2819,6 +2849,36 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v56 · Separate CVEs --- 2026-11-29
+
+**A title that names CVE ids decides the case on its own; CVEs from
+"see also" links no longer join different vulnerabilities.**
+
+Reason: the bridge (cybersec-most), plan entry of 29 Nov – the Java4shell
+case (weekly top W47, no. 1) also held a Cisco Secure Email Gateway flaw
+(CVE-2026-76519, sekurak.pl, 19 Nov). The sekurak page linked to its
+Java4Shell article, so the code saw both CVEs and joined it to the Java
+case. The Cisco CVE reached the console task and its KEV flag the Java
+summary.
+
+Changes:
+
+- **Grouping** (`src/event_grouping.py`): when a title names CVE ids,
+  only those tie the article to others – in the daily grouping
+  (`group_events`) and in the CVE merge (`merge_by_cves`). Articles
+  without a CVE in the title work as before.
+- **Archive** (`data/archive/2026-11.json`): the Cisco article and its CVE
+  removed from the "Krytyczna podatność w środowisku Java" record, so the
+  monthly top (1 Dec) does not repeat the error. The delivered W47 top
+  stays as the record of what was sent.
+- **Karton Prasówki** refreshed to v56. **Tests**: `src/test_v56.py`;
+  522 in total.
+
+Changed files: `src/event_grouping.py`, `data/archive/2026-11.json`,
+`src/test_v56.py` (new), `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

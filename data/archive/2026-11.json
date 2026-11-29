@@ -6079,11 +6079,6 @@
     "score": 6,
     "related": [
       {
-        "title": "Krytyczna podatność w Cisco Secure Email Gateway (CVE-2026-76519). Atakujący może wykonać dowolny kod z uprawnieniami roota",
-        "link": "https://sekurak.pl/krytyczna-podatnosc-w-cisco-secure-email-gateway-cve-2026-76519-atakujacy-moze-wykonac-dowolny-kod-z-uprawnieniami-roota/",
-        "source": "sekurak.pl"
-      },
-      {
         "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
         "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
         "source": "thehackernews.com"
@@ -6102,12 +6097,9 @@
     "continuation": true,
     "summary": "CERT Polska poinformował o krytycznej luce CVE-2026-114938 w środowisku Java, ocenionej na CVSS 9,2, która umożliwia zdalne wykonanie kodu w podatnej wersji JVM. Luka jest wymieniona w katalogu CISA KEV i jest aktywnie wykorzystywana w atakach.",
     "cves": [
-      "CVE-2026-114938",
-      "CVE-2026-76519"
+      "CVE-2026-114938"
     ],
-    "kev": [
-      "CVE-2026-76519"
-    ],
+    "kev": [],
     "via": "",
     "language": [
       {

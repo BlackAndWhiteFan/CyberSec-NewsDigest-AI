@@ -57,6 +57,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 39 | Lata 90.: bez wielkiej litery po liczebniku porządkowym, bez poprawek Microsoftu do własnych aktualizacji, nowe reguły języka (v53) | zakończony; zweryfikowany testami jednostkowymi |
 | 40 | Podpowiedź dla korektora: kalki i anglicyzmy z listy stylu trafiają do korekty językowej jako uwagi (v54) | zakończony; zweryfikowany testami jednostkowymi |
 | 41 | Oś czasu: każda sprawa w `data/tops/` ma oś czasu artykułów (`timeline`) i hasła glosariusza (`terms`) dla Mostu (v55) | zakończony; zweryfikowany testami jednostkowymi |
+| 42 | Osobne CVE: tytuł z numerem CVE sam decyduje o sprawie, więc CVE z linków „zobacz też” nie sklejają różnych luk (v56) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

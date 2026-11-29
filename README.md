@@ -57,6 +57,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 39 | The 90s: no capital letter after an ordinal number, no Microsoft fixes for its own update bugs, new language rules (v53) | completed; verified by unit tests |
 | 40 | A hint for the corrector: calques and anglicisms from the style list reach the language correction as hints (v54) | completed; verified by unit tests |
 | 41 | Timeline: every case in `data/tops/` has a timeline of its articles (`timeline`) and its glossary entries (`terms`) for the bridge (v55) | completed; verified by unit tests |
+| 42 | Separate CVEs: a title that names CVE ids decides the case on its own, so "see also" CVEs no longer join different vulnerabilities (v56) | completed; verified by unit tests |
 
 ## Current Implementation
 

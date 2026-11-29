@@ -434,7 +434,15 @@ def group_events(articles, pool=None):
 
     # v29: CVE ids from the title and the lead of the feed text also tie
     # articles (PHP2Shell articles without the name in the title, 23.10).
-    lead = {id(article): set() if is_roundup(article) else set(article_cves(article)) for article in articles}
+    # v56: a title that names CVE ids decides on its own (see merge_by_cves).
+    def lead_cves(article):
+        if is_roundup(article):
+            return set()
+
+        named = {cve.upper() for cve in title_cves(article.get("title", ""))}
+        return named or set(article_cves(article))
+
+    lead = {id(article): lead_cves(article) for article in articles}
     names = text_names(article.get("description", "") for article in (pool if pool is not None else articles))
 
     def strong(leader, article):
@@ -492,6 +500,15 @@ def merge_by_cves(articles, use_summaries=False):
     from kev import find_cves
 
     def known(item):
+        # v56: a title that names CVE ids decides on its own – the page may
+        # also list other CVEs in "see also" links (sekurak.pl on Cisco Secure
+        # Email Gateway CVE-2026-76519 joined Java4Shell CVE-2026-114938 on
+        # 19.11.2026, and its KEV flag reached the Java summary).
+        named = {cve.upper() for cve in title_cves(item.get("title", ""))}
+
+        if named:
+            return named
+
         found = set(item.get("cves", []))
 
         if use_summaries:

@@ -22,6 +22,45 @@
       "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
       "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
       "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-03",
+        "source": "wiz.io",
+        "title": "Broccoli2shell: co warto wiedzieć o krytycznej luce w dekoderze Brotli",
+        "link": "https://www.wiz.io/blog/cve-2026-111497-brotli-rce-node-js"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "sekurak.pl",
+        "title": "Nadchodzący model OpenAI – GPT 6 Cyber starł na miazgę jądro Linux, a dokładniej…",
+        "link": "https://sekurak.pl/nadchodzacy-model-openai-gpt-6-cyber-starl-na-miazge-jadro-linux-a-dokladniej/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "thehackernews.com",
+        "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
+        "link": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "securityweek.com",
+        "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
+        "link": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "bleepingcomputer.com",
+        "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
+        "link": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H164",
+      "H166",
+      "H411"
     ]
   },
   {
@@ -47,6 +86,42 @@
       "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
       "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html",
       "https://www.securityweek.com/cisco-watchguard-release-patches-sonicwall-wont-fix-gms-flaws/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-05",
+        "source": "thehackernews.com",
+        "title": "SonicWall Won't Patch EoL GMS Flaws That Could Expose Files, Alter Database Records",
+        "link": "https://thehackernews.com/2026/11/sonicwall-wont-patch-eol-gms-flaws-that.html"
+      },
+      {
+        "date": "2026-11-06",
+        "source": "securityweek.com",
+        "title": "Cisco, WatchGuard Release Patches; SonicWall Won’t Fix GMS Flaws",
+        "link": "https://www.securityweek.com/cisco-watchguard-release-patches-sonicwall-wont-fix-gms-flaws/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "bleepingcomputer.com",
+        "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "securityweek.com",
+        "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
+        "link": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H166",
+      "H216",
+      "H232",
+      "H234",
+      "H322",
+      "H725"
     ]
   },
   {
@@ -73,6 +148,32 @@
     "links": [
       "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/",
       "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-02",
+        "source": "thehackernews.com",
+        "title": "Attackers Chain Three Ivanti Connect Secure Flaws to Gain Unauthenticated Root Access",
+        "link": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html"
+      },
+      {
+        "date": "2026-11-03",
+        "source": "bleepingcomputer.com",
+        "title": "Ivanti patches two more Connect Secure zero-days chained in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/"
+      },
+      {
+        "date": "2026-11-03",
+        "source": "securityweek.com",
+        "title": "Ivanti Patches Two More Zero-Days Exploited in Connect Secure Attack Chain",
+        "link": "https://www.securityweek.com/ivanti-patches-two-more-zero-days-exploited-in-connect-secure-attack-chain/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H189",
+      "H725"
     ]
   },
   {
@@ -96,6 +197,35 @@
     "links": [
       "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
       "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-05",
+        "source": "bleepingcomputer.com",
+        "title": "Zyxel fixes zero-day exploited to hack nearly 1,000 network switches",
+        "link": "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/"
+      },
+      {
+        "date": "2026-11-06",
+        "source": "thehackernews.com",
+        "title": "Zyxel GS1900 Patch Fails to Block Zero-Day Exploit Allowing Root Command Execution",
+        "link": "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html"
+      },
+      {
+        "date": "2026-11-06",
+        "source": "securityweek.com",
+        "title": "Zyxel Switch Hacks Blamed on Patched Flaw Actually Exploited a Zero-Day",
+        "link": "https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H159",
+      "H164",
+      "H166",
+      "H189",
+      "H207"
     ]
   },
   {
@@ -117,6 +247,36 @@
       "https://sekurak.pl/korzystacie-z-openssh-na-hostach-z-musl-libc-lepiej-patchujcie-i-wylaczcie-passwordauthentication/",
       "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
       "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-06",
+        "source": "sekurak.pl",
+        "title": "Korzystacie z OpenSSH na hostach z musl libc? Lepiej patchujcie i wyłączcie PasswordAuthentication",
+        "link": "https://sekurak.pl/korzystacie-z-openssh-na-hostach-z-musl-libc-lepiej-patchujcie-i-wylaczcie-passwordauthentication/"
+      },
+      {
+        "date": "2026-11-06",
+        "source": "bleepingcomputer.com",
+        "title": "OpenSSH flaw lets attackers log into password-disabled Linux accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "thehackernews.com",
+        "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
+        "link": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H166",
+      "H189",
+      "H240",
+      "H276",
+      "H327",
+      "H725"
     ]
   }
 ]

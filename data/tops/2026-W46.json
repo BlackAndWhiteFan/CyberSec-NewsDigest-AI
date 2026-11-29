@@ -23,6 +23,62 @@
       "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
       "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-11",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "securityweek.com",
+        "title": "Exploited Outlook Zero-Day Among 1,094 Flaws Patched by Microsoft",
+        "link": "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "therecord.media",
+        "title": "Microsoft’s Patch Tuesday surpasses 1,000 bugs for second month in a row",
+        "link": "https://therecord.media/patch-tuesday-microsoft-1000-bugs-again"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "krebsonsecurity.com",
+        "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+        "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "thehackernews.com",
+        "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
+        "link": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "bleepingcomputer.com",
+        "title": "Google patches eighth Chrome zero-day exploited in attacks this year",
+        "link": "https://www.bleepingcomputer.com/news/security/google-patches-eighth-chrome-zero-day-exploited-in-attacks-this-year/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "kapitanhack.pl",
+        "title": "Dwa nowe zero-daye wykorzystywane w atakach – jeden w Chromie, drugi w Outlooku",
+        "link": "https://kapitanhack.pl/dwa-nowe-zero-daye-wykorzystywane-w-atakach-jeden-w-chromie-drugi-w-outlooku/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "thehackernews.com",
+        "title": "Microsoft Patches 1,259 Flaws, Including Exploited Outlook Bug That May Expose NTLMv2 Hashes",
+        "link": "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H159",
+      "H166"
     ]
   },
   {
@@ -43,6 +99,58 @@
       "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
       "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
       "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-10",
+        "source": "bleepingcomputer.com",
+        "title": "N-able takes cloud platform offline after 30+ \"zero-days\" published",
+        "link": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "thehackernews.com",
+        "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
+        "link": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "securityweek.com",
+        "title": "N-able Takes N-central Offline as Researcher Drops Over 30 Zero-Days",
+        "link": "https://www.securityweek.com/n-able-takes-n-central-offline-as-researcher-drops-over-30-zero-days/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "bleepingcomputer.com",
+        "title": "N-able releases security hotfixes for zero-day vulnerabilities",
+        "link": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "bleepingcomputer.com",
+        "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+        "link": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "securityweek.com",
+        "title": "Hackers Target N-central Zero-Days as N-able Rushes Patches",
+        "link": "https://www.securityweek.com/hackers-target-n-central-zero-days-as-n-able-rushes-patches/"
+      }
+    ],
+    "terms": [
+      "H064",
+      "H089",
+      "H090",
+      "H150",
+      "H152",
+      "H153",
+      "H159",
+      "H164",
+      "H189",
+      "H358",
+      "H462",
+      "H647"
     ]
   },
   {
@@ -70,6 +178,48 @@
       "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
       "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
       "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-09",
+        "source": "welivesecurity.com",
+        "title": "Cybersecurity Black Week: tydzień luk i ataków wymagających różnych reakcji",
+        "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "bleepingcomputer.com",
+        "title": "Check Point warns of zero-day flaw exploited for root access",
+        "link": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
+        "link": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "securityweek.com",
+        "title": "PHP2Shell Exploited in Destructive Check Point Gateway Attacks",
+        "link": "https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "bleepingcomputer.com",
+        "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
+        "link": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H159",
+      "H164",
+      "H166",
+      "H189",
+      "H351",
+      "H723"
     ]
   },
   {
@@ -92,6 +242,44 @@
     "links": [
       "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
       "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-12",
+        "source": "bleepingcomputer.com",
+        "title": "Active ScreenConnect attacks breach MSPs, impact dozens of organizations",
+        "link": "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "thehackernews.com",
+        "title": "ScreenConnect Attacks Target at Least 288 Endpoints Across 48 Organizations With Rogue Clients",
+        "link": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "therecord.media",
+        "title": "ConnectWise investigates ScreenConnect breaches after reports of incidents at nearly 50 organizations",
+        "link": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "thehackernews.com",
+        "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
+        "link": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "securityweek.com",
+        "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
+        "link": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/"
+      }
+    ],
+    "terms": [
+      "H028",
+      "H133",
+      "H267",
+      "H358"
     ]
   },
   {
@@ -113,6 +301,39 @@
     ],
     "links": [
       "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-10",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers exploit SSHole OpenSSH flaw to breach Linux systems",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "nfsec.pl",
+        "title": "Bunt maszyn. O 10-letniej luce w OpenSSH i nie tylko",
+        "link": "https://nfsec.pl/security/6737"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "sshhole.com",
+        "title": "Dlaczego luka w OpenSSH dawała dostęp do roota bez logowania w systemach Alpine Linux i OpenWRT",
+        "link": "https://sshhole.com/"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "securityweek.com",
+        "title": "Hackers Exploiting ‘SSHole’ Authentication Bypass in OpenSSH",
+        "link": "https://www.securityweek.com/hackers-exploiting-sshole-authentication-bypass-in-openssh/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H154",
+      "H166",
+      "H189"
     ]
   }
 ]

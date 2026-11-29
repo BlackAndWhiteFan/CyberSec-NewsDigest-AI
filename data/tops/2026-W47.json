@@ -21,6 +21,71 @@
       "https://moje.cert.pl/komunikaty/2026/216/krytyczna-podatnosc-w-srodowisku-java-umozliwiajaca-zdalne-wykonanie-kodu-java4shell/",
       "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-podatnosc-w-srodowisku-java",
       "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-18",
+        "source": "bleepingcomputer.com",
+        "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
+      },
+      {
+        "date": "2026-11-18",
+        "source": "thehackernews.com",
+        "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
+        "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "cyberdefence24.pl",
+        "title": "Krytyczna podatność w środowisku Java",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-podatnosc-w-srodowisku-java"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "sekurak.pl",
+        "title": "Krytyczna podatność w Cisco Secure Email Gateway (CVE-2026-76519). Atakujący może wykonać dowolny kod z uprawnieniami roota",
+        "link": "https://sekurak.pl/krytyczna-podatnosc-w-cisco-secure-email-gateway-cve-2026-76519-atakujacy-moze-wykonac-dowolny-kod-z-uprawnieniami-roota/"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "thehackernews.com",
+        "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
+        "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "sekurak.pl",
+        "title": "Java4Shell (CVE-2026-114938), czyli jak optymalizacje w assembly spowodowały RCE w dekoderze Base64 OpenJDK",
+        "link": "https://sekurak.pl/java4shell-cve-2026-114938-czyli-jak-optymalizacje-w-assembly-spowodowaly-rce-w-dekoderze-base64-openjdk/"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "thehackernews.com",
+        "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "moje.cert.pl",
+        "title": "Java4shell - krytyczna podatność w środowisku uruchomieniowym Java",
+        "link": "https://moje.cert.pl/komunikaty/2026/216/krytyczna-podatnosc-w-srodowisku-java-umozliwiajaca-zdalne-wykonanie-kodu-java4shell/"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "kapitanhack.pl",
+        "title": "„Java4Shell” – nowo opisana luka naraża wiele aplikacji korporacyjnych na przejęcie",
+        "link": "https://kapitanhack.pl/java4shell-nowo-opisana-luka-naraza-wiele-aplikacji-korporacyjnych-na-przejecie/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H151",
+      "H154",
+      "H164",
+      "H434",
+      "H484"
     ]
   },
   {
@@ -40,7 +105,40 @@
       "https://sekurak.pl/cyberatak-na-komisje-europejska-w-uzyciu-semi-autonomiczny-system-ai-artex/",
       "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
       "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-16",
+        "source": "bleepingcomputer.com",
+        "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "bleepingcomputer.com",
+        "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "securityweek.com",
+        "title": "Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks",
+        "link": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "sekurak.pl",
+        "title": "Cyberatak na Komisję Europejską. W użyciu semi-autonomiczny system AI – ARTEX.",
+        "link": "https://sekurak.pl/cyberatak-na-komisje-europejska-w-uzyciu-semi-autonomiczny-system-ai-artex/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na Komisję Europejską. Sprawcy wykorzystali narzędzie AI",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-komisje-europejska-sprawcy-wykorzystali-narzedzie-ai"
+      }
+    ],
+    "terms": []
   },
   {
     "period": "2026-W47",
@@ -68,6 +166,39 @@
     "links": [
       "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-zadbaj-o-aktualizacje",
       "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-16",
+        "source": "research.checkpoint.com",
+        "title": "Luki PHP2Shell wykorzystywane w atakach na zapory sieciowe Check Pointa",
+        "link": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "cyberdefence24.pl",
+        "title": "Kolejne krytyczne podatności w PHP. Zadbaj o aktualizację",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-zadbaj-o-aktualizacje"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "thehackernews.com",
+        "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "sekurak.pl",
+        "title": "Patchujcie PHP – request smuggling, UAF i pokłosie php2shell.",
+        "link": "https://sekurak.pl/patchujcie-php-request-smuggling-uaf-i-poklosie-php2shell/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H166",
+      "H189",
+      "H372"
     ]
   },
   {
@@ -87,6 +218,38 @@
       "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise",
       "https://sekurak.pl/rosyjska-grupa-apt29-uzywa-techniki-watering-hole-do-kradziezy-danych-z-urzadzen-mobilnych/",
       "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-16",
+        "source": "sekurak.pl",
+        "title": "Rosyjska grupa APT29 używa techniki watering hole do kradzieży danych z urządzeń mobilnych",
+        "link": "https://sekurak.pl/rosyjska-grupa-apt29-uzywa-techniki-watering-hole-do-kradziezy-danych-z-urzadzen-mobilnych/"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "thehackernews.com",
+        "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
+        "link": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "securityweek.com",
+        "title": "Russian APT Poses as Employee of Hacked Firm to Breach Another US Organization",
+        "link": "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "cloud.google.com",
+        "title": "Rosyjska grupa Cold Relic podszywa się pod pracowników zhakowanych firm",
+        "link": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise"
+      }
+    ],
+    "terms": [
+      "H030",
+      "H188",
+      "H232",
+      "H411"
     ]
   },
   {
@@ -109,6 +272,38 @@
     "links": [
       "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
       "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-20",
+        "source": "bleepingcomputer.com",
+        "title": "VMware patches vCenter zero-day exploited in attacks since September",
+        "link": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "securityweek.com",
+        "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
+        "link": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "thehackernews.com",
+        "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
+        "link": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "thehackernews.com",
+        "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+        "link": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H159",
+      "H166"
     ]
   }
 ]

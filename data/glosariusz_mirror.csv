@@ -1,4 +1,4 @@
-﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v102 · 2026-11-15 · CC BY-NC-ND 4.0 · © Jan Wolski.
+﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v105 · 2026-11-24 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;termin_en;forma;nawias;regula;unikaj
 H001;adware;adware;;;
 H002;bloatware;bloatware;;;
@@ -181,7 +181,7 @@ H178;DMARC;DMARC;;;
 H179;password best practices (length, complexity, reuse, expiration, age);dobre praktyki dotyczące haseł;;;
 H180;deny by default;domyślna odmowa dostępu;;;
 H181;default passwords;domyślne hasła;;;
-H182;privilege escalation;podwyższenie uprawnień;eskalacja;;eskalacj\w* uprawnień | podniesieni\w* uprawnień
+H182;privilege escalation;podwyższenie uprawnień;eskalacja;Forma główna: „podwyższenie uprawnień”. „Eskalacja uprawnień” to druga dopuszczalna forma — nie poprawiaj jej na główną. Unikaj tylko „podniesienia uprawnień”.;podniesieni\w* uprawnień
 H183;federation;federacja tożsamości;;;
 H184;cookie security flags (HttpOnly, Secure, SameSite);flagi ochronne ciasteczek;;;
 H185;recovery (seed) phrase;seed phrase;;;

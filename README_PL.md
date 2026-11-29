@@ -56,6 +56,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 38 | Głos branży: „poprawka”, „zdalne wykonanie kodu” i „rekordy” są poprawne, kod przestaje je zamieniać (v52) | zakończony; zweryfikowany testami jednostkowymi |
 | 39 | Lata 90.: bez wielkiej litery po liczebniku porządkowym, bez poprawek Microsoftu do własnych aktualizacji, nowe reguły języka (v53) | zakończony; zweryfikowany testami jednostkowymi |
 | 40 | Podpowiedź dla korektora: kalki i anglicyzmy z listy stylu trafiają do korekty językowej jako uwagi (v54) | zakończony; zweryfikowany testami jednostkowymi |
+| 41 | Oś czasu: każda sprawa w `data/tops/` ma oś czasu artykułów (`timeline`) i hasła glosariusza (`terms`) dla Mostu (v55) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 
@@ -196,7 +197,7 @@ Dane i narzędzia:
 - `data/seen_articles.json` — historia linków napotkanych i opublikowanych.
 - `data/archive/RRRR-MM.json` — miesięczne archiwum dostarczonych artykułów; od v38 z hasłami glosariusza (`terms`), od v39 z modelem korekty językowej (`proofread`, pusty tekst = bez korekty).
 - `data/last_digest.json`, `data/last_top.json` — znaczniki ostatniej prasówki i zestawień.
-- `data/tops/RRRR-Www.json`, `data/tops/RRRR-MM.json` — wysłane zestawienia tygodniowe i miesięczne z historiami wydarzeń (od v38; materiał dla mostu do CyberSec Mozaika).
+- `data/tops/RRRR-Www.json`, `data/tops/RRRR-MM.json` — wysłane zestawienia tygodniowe i miesięczne z historiami wydarzeń (od v38; materiał dla mostu do CyberSec Mozaika); od v55 każda sprawa ma `timeline` (wszystkie artykuły od najstarszego) i `terms` (`H###`).
 - `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (plik-matka v105, 6 kolumn). Eksportuje go prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
 - `data/styl_unikaj.csv` — lista stylu: kalki i anglicyzmy z propozycjami, edytowana ręcznie (`*` = dowolna końcówka).
 - `data/reguly_jezyka.md` — Reguły języka Prasówki, edytowane przez JW: sekcja „Nakazy dla modeli” trafia do promptów (od v46).

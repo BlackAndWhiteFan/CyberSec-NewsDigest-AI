@@ -56,6 +56,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 38 | Industry voice: "poprawka", "zdalne wykonanie kodu" and "rekordy" are correct, the code stops replacing them (v52) | completed; verified by unit tests |
 | 39 | The 90s: no capital letter after an ordinal number, no Microsoft fixes for its own update bugs, new language rules (v53) | completed; verified by unit tests |
 | 40 | A hint for the corrector: calques and anglicisms from the style list reach the language correction as hints (v54) | completed; verified by unit tests |
+| 41 | Timeline: every case in `data/tops/` has a timeline of its articles (`timeline`) and its glossary entries (`terms`) for the bridge (v55) | completed; verified by unit tests |
 
 ## Current Implementation
 
@@ -196,7 +197,7 @@ Data and tools:
 - `data/seen_articles.json` — history of seen and published links.
 - `data/archive/YYYY-MM.json` — monthly archive of delivered articles; since v38 with glossary entries (`terms`), since v39 with the language correction model (`proofread`, empty text = no correction).
 - `data/last_digest.json`, `data/last_top.json` — markers of the last digest and tops.
-- `data/tops/YYYY-Www.json`, `data/tops/YYYY-MM.json` — delivered weekly and monthly tops with their event stories (since v38; material for the bridge to CyberSec Mozaika).
+- `data/tops/YYYY-Www.json`, `data/tops/YYYY-MM.json` — delivered weekly and monthly tops with their event stories (since v38; material for the bridge to CyberSec Mozaika); since v55 each case has `timeline` (all articles, oldest first) and `terms` (`H###`).
 - `data/glosariusz_mirror.csv` — mirror of the CyberSec Mozaika glossary (mother workbook v105, six columns). Exported by the private bridge repository `cybersec-most` (since v38; before that by `tools/eksport_mirrora.py` in this repository).
 - `data/styl_unikaj.csv` — style list: calques and anglicisms with suggestions, edited by hand (`*` = any ending).
 - `data/reguly_jezyka.md` — Prasówka language rules, edited by JW: the section "Nakazy dla modeli" goes to the prompts (since v46).

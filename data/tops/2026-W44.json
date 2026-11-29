@@ -27,7 +27,94 @@
       "https://therecord.media/php2shell-successful-exploitation-reports-emerge",
       "https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities/",
       "https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-26",
+        "source": "bleepingcomputer.com",
+        "title": "PHP2Shell security flaws now sucessfully exploited in the wild",
+        "link": "https://www.bleepingcomputer.com/news/security/php2shell-security-flaws-now-sucessfully-exploited-in-the-wild/"
+      },
+      {
+        "date": "2026-10-26",
+        "source": "wiz.io",
+        "title": "Podatności php2shell mogą dotyczyć 70% stron internetowych",
+        "link": "https://www.wiz.io/blog/php2shell-php-rce"
+      },
+      {
+        "date": "2026-10-26",
+        "source": "aws.amazon.com",
+        "title": "Luki php2shell wykorzystywane cztery dni przed wydaniem poprawek",
+        "link": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/"
+      },
+      {
+        "date": "2026-10-26",
+        "source": "thehackernews.com",
+        "title": "PHP2Shell Exploitation Attempts Continue Amid Suspected N. Korea Global Scanning Activity",
+        "link": "https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html"
+      },
+      {
+        "date": "2026-10-27",
+        "source": "securityweek.com",
+        "title": "Industrial Vendors Check Products for PHP2Shell Vulnerabilities",
+        "link": "https://www.securityweek.com/industrial-vendors-check-products-for-php2shell-vulnerabilities/"
+      },
+      {
+        "date": "2026-10-27",
+        "source": "securityweek.com",
+        "title": "PHP2Shell Exploitation Moves From Probes to Working Shells",
+        "link": "https://www.securityweek.com/php2shell-exploitation-moves-from-probes-to-working-shells/"
+      },
+      {
+        "date": "2026-10-28",
+        "source": "bleepingcomputer.com",
+        "title": "CISA confirms PHP2Shell vulnerabilities now exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-10-28",
+        "source": "thehackernews.com",
+        "title": "CISA Confirms Active Exploitation of Two PHP2Shell Flaws Enabling Remote Code Execution",
+        "link": "https://thehackernews.com/2026/10/cisa-confirms-active-exploitation-of.html"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "bleepingcomputer.com",
+        "title": "Even after PHP2Shell, blast radius matters more than a CVSS score",
+        "link": "https://www.bleepingcomputer.com/news/security/even-after-php2shell-blast-radius-matters-more-than-a-cvss-score/"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "thehackernews.com",
+        "title": "PHP2Shell Attack Roots 25 Servers, Breaches U.S. Government-Affiliated Network",
+        "link": "https://thehackernews.com/2026/10/php2shell-attack-roots-25-servers.html"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "securityweek.com",
+        "title": "China-Linked Hackers Exploit PHP2Shell to Root Firewalls",
+        "link": "https://www.securityweek.com/china-linked-hackers-exploit-php2shell-to-root-firewalls/"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "thehackernews.com",
+        "title": "Attackers Exploit PHP2Shell Flaws in Internet-Exposed Palo Alto Networks Management Interfaces",
+        "link": "https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html"
+      },
+      {
+        "date": "2026-10-30",
+        "source": "therecord.media",
+        "title": "Limited reports of PHP bug exploitation emerge",
+        "link": "https://therecord.media/php2shell-successful-exploitation-reports-emerge"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "kapitanhack.pl",
+        "title": "Jak hakerzy wykorzystują PHP2Shell do uzyskania uprawnień administratora (root) na Firewallach",
+        "link": "https://kapitanhack.pl/jak-hakerzy-wykorzystuja-php2shell-do-uzyskania-uprawnien-administratora-root-na-firewallach/"
+      }
+    ],
+    "terms": []
   },
   {
     "period": "2026-W44",
@@ -54,7 +141,52 @@
       "https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html",
       "https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/",
       "https://thehackernews.com/2026/10/php-issues-second-windows-security.html"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-26",
+        "source": "thehackernews.com",
+        "title": "Brotli Decoder Flaw Behind Node.js RCE Also Affects Bun, Python and Other Widely Used Software",
+        "link": "https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html"
+      },
+      {
+        "date": "2026-10-27",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft releases emergency .NET patches for critical Brotli flaw",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw/"
+      },
+      {
+        "date": "2026-10-27",
+        "source": "bleepingcomputer.com",
+        "title": "Critical 'HTTP2Shell' Brotli vulnerability triggers emergency patches",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/"
+      },
+      {
+        "date": "2026-10-27",
+        "source": "thehackernews.com",
+        "title": "PHP Issues Second Windows Security Update in Five Days to Fix Brotli Code Execution Flaw",
+        "link": "https://thehackernews.com/2026/10/php-issues-second-windows-security.html"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "thehackernews.com",
+        "title": "Adobe Commerce PolyShell Attacks Breach Hundreds of Stores as Brotli Exploit Traffic Emerges",
+        "link": "https://thehackernews.com/2026/10/adobe-commerce-polyshell-attacks-breach.html"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "securityweek.com",
+        "title": "CISA Warns of Node2Shell Exploitation as Honeypots Log Attack Attempts",
+        "link": "https://www.securityweek.com/cisa-warns-of-node2shell-exploitation-as-honeypots-log-attack-attempts/"
+      },
+      {
+        "date": "2026-10-29",
+        "source": "bleepingcomputer.com",
+        "title": "CISA warns of hackers now exploiting critical Node2Shell flaw",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw/"
+      }
+    ],
+    "terms": []
   },
   {
     "period": "2026-W44",
@@ -75,7 +207,34 @@
       "https://sekurak.pl/zdalne-wykonanie-kodu-w-linuksie-krytyczna-podatnosc-w-kernelu-w-obsludze-sieciowej-niedomyslne-ustawienia/",
       "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/",
       "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-26",
+        "source": "thephp.foundation",
+        "title": "Dwie krytyczne luki w PHP umożliwiające zdalny dostęp do serwera",
+        "link": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/"
+      },
+      {
+        "date": "2026-10-30",
+        "source": "thehackernews.com",
+        "title": "Linux Kernel TCP Flaw With 9.8 CVSS Score Affects Ubuntu, Red Hat and Other Distributions",
+        "link": "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "sekurak.pl",
+        "title": "Zdalne wykonanie kodu w Linuksie. Krytyczna podatność w kernelu w obsłudze sieciowej (niedomyślne ustawienia).",
+        "link": "https://sekurak.pl/zdalne-wykonanie-kodu-w-linuksie-krytyczna-podatnosc-w-kernelu-w-obsludze-sieciowej-niedomyslne-ustawienia/"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "bleepingcomputer.com",
+        "title": "Critical Linux kernel flaw allows remote root attacks on MPTCP servers",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/"
+      }
+    ],
+    "terms": []
   },
   {
     "period": "2026-W44",
@@ -97,7 +256,34 @@
     "links": [
       "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/",
       "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-30",
+        "source": "thehackernews.com",
+        "title": "Attacker Tried to Exploit Alpine Linux’s GitLab via CVSS 10.0 Flaw Its Ruby Left Open",
+        "link": "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "bleepingcomputer.com",
+        "title": "CISA says max severity GitLab flaw now exploited in the wild",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "securityweek.com",
+        "title": "Max-Severity GitLab Vulnerability Exploited Against Alpine Linux",
+        "link": "https://www.securityweek.com/max-severity-gitlab-vulnerability-exploited-against-alpine-linux/"
+      },
+      {
+        "date": "2026-10-31",
+        "source": "thehackernews.com",
+        "title": "CISA Adds Actively Exploited GitLab RCE and Cisco Firewall DoS Flaws to KEV",
+        "link": "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html"
+      }
+    ],
+    "terms": []
   },
   {
     "period": "2026-W44",
@@ -119,6 +305,27 @@
     "links": [
       "https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/",
       "https://www.securityweek.com/ios-macos-27-2-patch-286-bugs-fix-for-exploited-flaw-backported-to-ios-18/"
-    ]
+    ],
+    "timeline": [
+      {
+        "date": "2026-10-28",
+        "source": "bleepingcomputer.com",
+        "title": "Apple backports CoreGraphics zero-day patches to older iPhones",
+        "link": "https://www.bleepingcomputer.com/news/apple/apple-backports-coregraphics-zero-day-patches-to-older-iphones/"
+      },
+      {
+        "date": "2026-10-28",
+        "source": "thehackernews.com",
+        "title": "Apple Backports Fix for Exploited CoreGraphics Flaw to Older iPhones and iPads",
+        "link": "https://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+      },
+      {
+        "date": "2026-10-28",
+        "source": "securityweek.com",
+        "title": "iOS, macOS 27.2 Patch 286 Bugs; Fix for Exploited Flaw Backported to iOS 18",
+        "link": "https://www.securityweek.com/ios-macos-27-2-patch-286-bugs-fix-for-exploited-flaw-backported-to-ios-18/"
+      }
+    ],
+    "terms": []
   }
 ]

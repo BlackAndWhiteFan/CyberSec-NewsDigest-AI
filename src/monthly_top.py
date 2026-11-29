@@ -257,8 +257,40 @@ def summarize_event(event):
         # v38: kept in data/tops/ for the bridge to CyberSec Mozaika.
         "cves": sorted(set().union(*(set(record.get("cves", [])) for record in event))),
         "links": [record.get("link", "") for record in event if record.get("link")],
+        # v55 (List 45, task 6): the case as data for the bridge's "task on the
+        # console" – every article in date order and the glossary entries.
+        "timeline": event_timeline(event),
+        "terms": sorted(set().union(*(set(record.get("terms", [])) for record in event))),
         "material": event_material(event),
     }
+
+
+def event_timeline(event):
+    """v55: [{date, source, title, link}] of all articles of an event, oldest
+    first; related articles carry the date of the record they were found with."""
+    timeline = []
+
+    for record in event:
+        items = [record] + list(record.get("related", []))
+
+        for item in items:
+            if item.get("link"):
+                timeline.append({
+                    "date": record.get("date", ""),
+                    "source": item.get("source", ""),
+                    "title": item.get("title", ""),
+                    "link": item["link"],
+                })
+
+    seen = set()
+    unique = []
+
+    for item in sorted(timeline, key=lambda item: item["date"]):
+        if item["link"] not in seen:
+            seen.add(item["link"])
+            unique.append(item)
+
+    return unique
 
 
 MATERIAL_ITEMS = 8
@@ -402,7 +434,7 @@ def kev_note(events):
 # data/tops/<period>.json (until then a top existed only on Discord).
 # The folder sits next to the marker (data/last_top.json).
 LAST_EVENTS = []
-TOP_FIELDS = ["title", "link", "summary", "story_model", "articles", "sources", "first_date", "kev", "cves", "links"]
+TOP_FIELDS = ["title", "link", "summary", "story_model", "articles", "sources", "first_date", "kev", "cves", "links", "timeline", "terms"]
 
 
 def save_top(kind, period, events, tops_dir):

@@ -24,6 +24,33 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v55 · Oś czasu --- 29.11.2026
+
+**Każda sprawa w zapisanym zestawieniu ma oś czasu artykułów i hasła
+glosariusza.**
+
+Powód: List 45, Część IV, zadanie 6 (propozycja PW2 · Sprawa tygodnia
+jako dane do Czytnika logów). Most buduje z tego „zadanie na konsoli” w
+Raporcie Mostu (N3 · Most dopasowany do bloku kursu).
+
+Zmiany:
+
+- **Zestawienia** (`src/monthly_top.py`): przy każdej sprawie w
+  `data/tops/` dwa nowe pola. `timeline` to wszystkie artykuły sprawy od
+  najstarszego: data, serwis, tytuł, link (artykuły powiązane mają datę
+  wpisu, przy którym je znaleziono; bez powtórek). `terms` to hasła
+  `H###` całej sprawy z archiwum. Bez AI, 0 tokenów. Kontrakt danych
+  rośnie o dwa pola; dotychczasowe pola bez zmian.
+- **Uzupełnione zapisane zestawienia** W44–W47: oś czasu i hasła
+  odtworzone z archiwum po linkach (wszystkie artykuły znalezione).
+- **Karton Prasówki** odświeżony do v55. **Testy**: `src/test_v55.py`;
+  razem 519.
+
+Zmienione pliki: `src/monthly_top.py`, `data/tops/2026-W44…W47.json`,
+`src/test_v55.py` (nowy), `docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v54 · Podpowiedź dla korektora --- 21.11.2026
 
 **Kalki i anglicyzmy z listy stylu trafiają też do korekty językowej jako
@@ -2792,6 +2819,33 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v55 · Timeline --- 2026-11-29
+
+**Every case in a saved top has a timeline of its articles and its
+glossary entries.**
+
+Reason: Letter 45, Part IV, task 6 (proposal PW2 · Case of the week as
+data for the log reader). The bridge builds the "task on the console" in
+the Bridge Report from it (N3 · bridge matched to the course block).
+
+Changes:
+
+- **Tops** (`src/monthly_top.py`): two new fields per case in
+  `data/tops/`. `timeline` lists all articles of the case, oldest first:
+  date, source, title, link (related articles carry the date of the record
+  they were found with; no duplicates). `terms` lists the `H###` entries
+  of the whole case from the archive. No AI, 0 tokens. The data contract
+  grows by two fields; existing fields unchanged.
+- **Saved tops W44–W47 backfilled**: timeline and entries rebuilt from
+  the archive by link (all articles found).
+- **Karton Prasówki** refreshed to v55. **Tests**: `src/test_v55.py`;
+  519 in total.
+
+Changed files: `src/monthly_top.py`, `data/tops/2026-W44…W47.json`,
+`src/test_v55.py` (new), `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

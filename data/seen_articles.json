@@ -2065,7 +2065,17 @@
     "https://therecord.media/japan-education-ministry-cyberattack",
     "https://therecord.media/sap-germany-cyberattack-github",
     "https://therecord.media/france-afp-hit-by-cyberattack",
-    "https://therecord.media/uk-department-work-pensions-cyber-incident"
+    "https://therecord.media/uk-department-work-pensions-cyber-incident",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sabotaz-i-dezinformacja-eksperci-o-slabosciach-systemow-ot",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/atak-na-dostawce-oprogramowania-medycznego-co-musi-zrobic-placowka-ktorej-dane-przetwarza-ktos-inny",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/duze-wycieki-danych-medycznych-polakow-wciaz-malo-konkretow-opinia",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/to-moze-byc-kolejna-bron-kremla-przeciw-europie-stawka-presja-migracyjna",
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
   ],
   "published_links": [
     "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-pan-os-rce-flaw-exploited-in-attacks/",
@@ -2717,6 +2727,18 @@
     "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/oszustwa-na-black-friday-atrakcyjna-oferta-moze-byc-pulapka",
     "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/hakerzy-zaatakowali-popularny-menedzer-hasel-wyciekly-dane-klientow",
     "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere",
-    "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+    "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/duze-wycieki-danych-medycznych-polakow-wciaz-malo-konkretow-opinia",
+    "https://sekurak.pl/cyberprzestepcy-wlamali-sie-na-platforme-chmurowa-cloud-one-sil-powietrznych-usa/",
+    "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych",
+    "https://www.okta.com/en-se/blog/threat-intelligence/former_shinyhunters_cluster_moves_to_new_inception_site/",
+    "https://www.cybersecuritydive.com/news/jpmorgan-visa-customer-data-leaked-third-party-hacks/875333/",
+    "https://www.upguard.com/labs/data-leaks/inside-an-exposed-chinese-identity-system",
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://cert.pl/posts/2026/11/CVE-2026-107189/",
+    "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+    "https://therecord.media/japan-education-ministry-cyberattack"
   ]
 }

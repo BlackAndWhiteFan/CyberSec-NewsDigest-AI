@@ -8920,5 +8920,270 @@
       "H197"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Duże wycieki danych medycznych Polaków. Wciąż mało konkretów [OPINIA]",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/duze-wycieki-danych-medycznych-polakow-wciaz-malo-konkretow-opinia",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "W mediach pojawiły się doniesienia o wyciekach danych medycznych obejmujących miliony Polek i Polaków, w tym z systemów MyDr, Medyc i FELG Dent. Skala incydentu obejmuje potencjalny dostęp nieuprawnionych podmiotów do wrażliwych informacji medycznych obywateli.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W mediach pojawiły się doniesienia o wyciekach danych medycznych obejmujących miliony Polek i Polaków, w tym podmioty MyDr, Medyc i FELG Dent. Skalą incydentu jest potencjalny dostęp nieuprawnionych podmiotów do wrażliwych informacji medycznych obywateli.",
+        "after": "W mediach pojawiły się doniesienia o wyciekach danych medycznych obejmujących miliony Polek i Polaków, w tym z systemów MyDr, Medyc i FELG Dent. Skala incydentu obejmuje potencjalny dostęp nieuprawnionych podmiotów do wrażliwych informacji medycznych obywateli.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Cyberprzestępcy włamali się na platformę chmurową Cloud One Sił Powietrznych USA.",
+    "link": "https://sekurak.pl/cyberprzestepcy-wlamali-sie-na-platforme-chmurowa-cloud-one-sil-powietrznych-usa/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Nieznani sprawcy uzyskali dostęp do platformy chmurowej US Air Force Cloud One, wykorzystując podatność w oprogramowaniu, aby przejąć kontrolę nad płaszczyzną sterowania. Dostęp do tej warstwy mógł umożliwić sprawcom podgląd statusu operacyjnego wojskowych statków powietrznych lub ruchu części zamiennych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H164",
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Atak hakerski na US Air Force. Zagrożenie dla wrażliwych danych wojskowych",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+        "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "W trakcie modernizacji platformy Cloud One wykryto włamanie do infrastruktury US Air Force. Nie wiadomo, jak długo sprawcy mieli dostęp ani czy wykradli informacje. Platforma obsługuje systemy wynagrodzeń, monitorowanie przestrzeni powietrznej i zarządzanie zapasami uzbrojenia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H372",
+      "H386"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Badacze powiązali nową grupę ransomware Inception z ShinyHunters",
+    "link": "https://www.okta.com/en-se/blog/threat-intelligence/former_shinyhunters_cluster_moves_to_new_inception_site/",
+    "source": "okta.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Badacze powiązali nową grupę ransomware Inception z dotychczasową grupą ShinyHunters. Operatorzy od marca 2026 prowadzą kampanie voice phishingu i przejmowania kont, co prowadzi do kradzieży danych i wymuszania okupu.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze powiązali nową grupę ransomware Inception z dotychczasową grupą ShinyHunters. Operatorzy od marca 2026 prowadzą kampanie voice phishing i przejmowanie kont, co prowadzi do kradzieży danych i wymuszenia okupu.",
+        "after": "Badacze powiązali nową grupę ransomware Inception z dotychczasową grupą ShinyHunters. Operatorzy od marca 2026 prowadzą kampanie voice phishingu i przejmowania kont, co prowadzi do kradzieży danych i wymuszania okupu.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Visa, Mastercard i JPMorgan potwierdziły kradzież danych klientów",
+    "link": "https://www.cybersecuritydive.com/news/jpmorgan-visa-customer-data-leaked-third-party-hacks/875333/",
+    "source": "cybersecuritydive.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Visa, Mastercard i JPMorgan potwierdziły kradzież danych klientów, w tym nazwisk i adresów e-mail. Ujawnione informacje pojawiły się w darknecie.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Poważny wyciek z chińskiego systemu weryfikacji tożsamości",
+    "link": "https://www.upguard.com/labs/data-leaks/inside-an-exposed-chinese-identity-system",
+    "source": "upguard.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "UpGuard odkryło publicznie dostępny serwer Elasticsearch bez uwierzytelnienia, który udostępniał 1,64 miliarda rekordów z danymi osobowymi obywateli Chin, w tym nazwiska, numery identyfikacyjne i numery telefonów.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Japan’s education ministry discloses breach of government procurement system",
+        "link": "https://therecord.media/japan-education-ministry-cyberattack",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "New Balance Japan poinformowało o wycieku 3,74 miliona rekordów klientów po naruszeniu platformy analitycznej KARTE należącej do firmy PLAID. Ujawnione dane obejmują informacje podane w sklepie internetowym, ale nie zawierają pełnych imion, numerów telefonów ani danych kart kredytowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "New Balance Japan poinformowało o wycieku 3,74 mliona rekordów klientów po naruszeniu platformy analitycznej KARTE należącej do firmy PLAID. Ujawnione dane obejmują informacje podane w sklepie internetowym, ale nie zawierają pełnych imion, numerów telefonów ani danych kart kredytowych.",
+        "after": "New Balance Japan poinformowało o wycieku 3,74 miliona rekordów klientów po naruszeniu platformy analitycznej KARTE należącej do firmy PLAID. Ujawnione dane obejmują informacje podane w sklepie internetowym, ale nie zawierają pełnych imion, numerów telefonów ani danych kart kredytowych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+    "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Webz.io uruchomiło nowe API do monitorowania ciemnej sieci, które umożliwia wykrywanie wycieków danych, skradzionych sesji i nieludzkich tożsamości. Usługa oferuje darmowe środki na API w wysokości 5 USD miesięcznie oraz płatny model rozliczania według zużycia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Webz.io uruchomiło nowe API do monitorowania ciemnej sieci, które umożliwiają wykrywanie wycieków danych, kradzionych sesji i nie-ludzkich tożsamości. Usługa oferuje darmowe kredyty API w wysokości 5 USD miesięcznie oraz płatny model pay-as-you-go.",
+        "after": "Webz.io uruchomiło nowe API do monitorowania ciemnej sieci, które umożliwia wykrywanie wycieków danych, skradzionych sesji i nieludzkich tożsamości. Usługa oferuje darmowe środki na API w wysokości 5 USD miesięcznie oraz płatny model rozliczania według zużycia.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H369",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "College Board potwierdziło wyciek danych po nieuprawnionych zmianach haseł, w wyniku których sprawcy uzyskali dostęp do systemów rejestracji kont i wniosków o pomoc finansową. W ataku wykorzystano narzędzia AI do wykrycia luki na stronie rejestracji kont profesjonalnych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "College Board potwierdziło wyciek danych po nieautoryzowanych zmianach haseł, w wyniku którego sprawcy uzyskali dostęp do systemów rejestracji kont i aplikacji o pomoc finansową. Atak wykorzystał narzędzia AI do wykrycia luki w stronie rejestracji kont profesjonalnych.",
+        "after": "College Board potwierdziło wyciek danych po nieuprawnionych zmianach haseł, w wyniku których sprawcy uzyskali dostęp do systemów rejestracji kont i wniosków o pomoc finansową. W ataku wykorzystano narzędzia AI do wykrycia luki na stronie rejestracji kont profesjonalnych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H372",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Podatność w oprogramowaniu GNU m4",
+    "link": "https://cert.pl/posts/2026/11/CVE-2026-107189/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska otrzymał zgłoszenie o podatności typu przepełnienie liczby całkowitej w GNU m4 (CVE-2026-107189), umożliwiającej atakującemu wywołanie awarii programu przy przetwarzaniu złośliwego pliku ze zrzutem stanu (frozen-state). Lukę usunięto w zatwierdzeniu 69aef802fb25ab600d37210f44e5128633cbc432.",
+    "cves": [
+      "CVE-2026-107189"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska otrzymał zgłoszenie o podatności typu przepełnienie całkowite w GNU m4 (CVE-2026-107189), umożliwiającej atakującemu wywołanie awarii programu przy przetwarzaniu złośliwego pliku frozen-state. Luka została naprawiona w zatwierdzeniu 69aef802fb25ab600d37210f44e5128633cbc432.",
+        "after": "CERT Polska otrzymał zgłoszenie o podatności typu przepełnienie liczby całkowitej w GNU m4 (CVE-2026-107189), umożliwiającej atakującemu wywołanie awarii programu przy przetwarzaniu złośliwego pliku ze zrzutem stanu (frozen-state). Lukę usunięto w zatwierdzeniu 69aef802fb25ab600d37210f44e5128633cbc432.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

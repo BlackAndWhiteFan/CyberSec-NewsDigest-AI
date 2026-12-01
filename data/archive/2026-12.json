@@ -291,5 +291,274 @@
       "H386"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Włamanie do Cloud One. Co wiadomo o ataku na platformę chmurową US Air Force?",
+    "link": "https://kapitanhack.pl/wlamanie-do-cloud-one-co-wiadomo-o-ataku-na-platforme-chmurowa-us-air-force/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Włamanie do platformy Cloud One, wykorzystywanej przez US Air Force, ujawniono 27 listopada 2026 roku. Napastnicy wykorzystali nieujawnioną podatność, aby uzyskać dostęp do warstwy zarządzania. Skutkiem były wstrzymane migracje aplikacji, problemy z wdrażaniem aktualizacji i ograniczone uprawnienia administracyjne.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Włamanie do platformy Cloud One, wykorzystywanej przez US Air Force, ujawniono 27 listopada 2026. napastnicy wykorzystali nieujawnioną podatność, aby uzyskać dostęp do warstwy zarządzania. Skutkiem były wstrzymane migracje aplikacji, problemy z wdrażaniem aktualizacji i ograniczone uprawnienia administracyjne.",
+        "after": "Włamanie do platformy Cloud One, wykorzystywanej przez US Air Force, ujawniono 27 listopada 2026 roku. Napastnicy wykorzystali nieujawnioną podatność, aby uzyskać dostęp do warstwy zarządzania. Skutkiem były wstrzymane migracje aplikacji, problemy z wdrażaniem aktualizacji i ograniczone uprawnienia administracyjne.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Mamy kolejny wyciek danych kart płatniczych w Polsce. Numer, data ważności i kod CVV. Incydent w Smartspot",
+    "link": "https://sekurak.pl/mamy-kolejny-wyciek-danych-kart-platniczych-w-polsce-numer-data-waznosci-i-kod-cvv-incydent-w-smartspot/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "W Smartspot doszło do wycieku danych kart płatniczych z transakcji z 12–19 listopada 2026 roku. Ujawniono numery kart, daty ważności, kody CVV oraz dane osobowe i hashe (skróty haseł). Zaleca się zastrzeżenie kart w banku.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W Smartspot doszło do wycieku danych kart płatniczych z transakcji 12-19 listopada 2026, ujawniono numer, datę ważności, kod CVV oraz dane osobowe i hashe (skróty haseł). Zaleca się zastrzeżenie kart w banku.",
+        "after": "W Smartspot doszło do wycieku danych kart płatniczych z transakcji z 12–19 listopada 2026 roku. Ujawniono numery kart, daty ważności, kody CVV oraz dane osobowe i hashe (skróty haseł). Zaleca się zastrzeżenie kart w banku.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Przegląd wycieków / incydentów bezpieczeństwa z ostatnich ~10 dni. Nie jest dobrze.",
+    "link": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Przegląd ostatnich 10 dni opisuje liczne wycieki i incydenty bezpieczeństwa w polskich firmach medycznych, e-commerce i innych podmiotach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Kolejne trzy ataki na programy dla polskich placówek medycznych",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejne-trzy-ataki-na-programy-dla-polskich-placowek-medycznych",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "W listopadzie 2026 roku odnotowano trzy incydenty w systemach medNote, CenterMed (Healthicate) i innym, w których sprawcy uzyskali nieuprawniony dostęp i potencjalnie skopiowali bazy danych oraz rozmowy telefoniczne. Ataki dotknęły ponad 300 placówek medycznych i objęły setki tysięcy rekordów osobowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W listopadzie 2026 odnotowano trzy incydenty w systemach medNote, CenterMed (Healthicate) i innym, gdzie sprawcy uzyskali nieuprawniony dostęp i potencjalnie skopiowali bazy danych oraz rozmowy telefoniczne. Dotknęły ponad 300 placówek medycznych i setki tysięcy rekordów osobowych.",
+        "after": "W listopadzie 2026 roku odnotowano trzy incydenty w systemach medNote, CenterMed (Healthicate) i innym, w których sprawcy uzyskali nieuprawniony dostęp i potencjalnie skopiowali bazy danych oraz rozmowy telefoniczne. Ataki dotknęły ponad 300 placówek medycznych i objęły setki tysięcy rekordów osobowych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Cyberatak na greckie ministerstwa. Podejrzenia padają na chińskich hakerów",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-greckie-ministerstwa-podejrzenia-padaja-na-chinskich-hakerow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Cyberatak na greckie ministerstwa wykryto 30 listopada 2026 roku. Według NCSA podejrzewa się zaangażowanie chińskiej grupy hakerskiej.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cyberatak na greckie ministerstwa wykryto 30 listopada 2026. według NCSA podejrzewa się zaangażowanie chińskiej grupy hakerskiej.",
+        "after": "Cyberatak na greckie ministerstwa wykryto 30 listopada 2026 roku. Według NCSA podejrzewa się zaangażowanie chińskiej grupy hakerskiej.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Atak na czeską administrację. Służby badają incydent",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-czeska-administracje-sluzby-badaja-incydent",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Czeska Agencja Cyfryzacji i Informacji wykryła próbę cyberataku na Portal Obywatela i tymczasowo wyłączyła dostęp do tego serwisu oraz eDokladów i Portalu Administracji Publicznej. Nie doszło do wycieku danych, a służby pracują nad przywróceniem dostępności.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Kanada: zhakowano system do wydawania zezwoleń na eksport uzbrojenia",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kanada-zhakowano-system-do-wydawania-zezwolen-na-eksport-uzbrojenia",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Kanada zgłosiła włamanie do systemu New Export Controls Online (NEXCOL), który został wyłączony 25 listopada i przywrócony 28 listopada po wprowadzeniu dodatkowych zabezpieczeń.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Kanadyjski rząd potwierdził, że hakerzy użyli narzędzi AI do przełamania systemu New Export Controls Online (NEXCOL), i tymczasowo wyłączył go 25 listopada, przywracając usługi 28 listopada.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Kanadyjski rząd potwierdził, że hakerzy użyli narzędzi AI do przełamania systemu New Export Controls Online (NEXCOL) i tymczasowo wyłączyli go 25 listopada, przywracając usługi 28 listopada.",
+        "after": "Kanadyjski rząd potwierdził, że hakerzy użyli narzędzi AI do przełamania systemu New Export Controls Online (NEXCOL), i tymczasowo wyłączył go 25 listopada, przywracając usługi 28 listopada.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Podatność w oprogramowaniu Mikrotik RouterOS",
+    "link": "https://cert.pl/posts/2026/12/CVE-2026-67280/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska odkrył lukę CVE-2026-67280 w kliencie SSH RouterOS, który nie weryfikuje kluczy hosta przy wymianie. Atakujący przechwytujący połączenie może podszyć się pod serwer, przechwycić nazwę użytkownika i hasło oraz zwrócić spreparowany wynik polecenia.",
+    "cves": [
+      "CVE-2026-67280"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska odkryło lukę CVE-2026-67280 w kliencie SSH RouterOS, która nie weryfikuje kluczy hosta przy wymianie. Atakujący przechwytujący połączenie może podszyć się pod serwer, przechwycić nazwę użytkownika i hasło oraz zwrócić spreparowany wynik polecenia.",
+        "after": "CERT Polska odkrył lukę CVE-2026-67280 w kliencie SSH RouterOS, który nie weryfikuje kluczy hosta przy wymianie. Atakujący przechwytujący połączenie może podszyć się pod serwer, przechwycić nazwę użytkownika i hasło oraz zwrócić spreparowany wynik polecenia.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H327",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": true,
+    "summary": "CISA nakazała agencjom federalnym załatać krytyczną lukę CVE-2026-61500 w Rejetto HFS, wykorzystywaną w rzeczywistych atakach do fałszowania ciasteczek sesji administratora i uzyskania pełnego dostępu.",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "kev": [
+      "CVE-2026-61500"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
   }
 ]

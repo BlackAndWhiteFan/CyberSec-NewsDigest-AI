@@ -1,0 +1,295 @@
+[
+  {
+    "date": "2026-12-01",
+    "title": "Wyciek danych z Microsoft Entra Connect Health. Hakerzy poznali adresy administratorów",
+    "link": "https://kapitanhack.pl/wyciek-danych-z-microsoft-entra-connect-health-hakerzy-poznali-adresy-administratorow/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "W serwisie Microsoft Entra Connect Health hakerzy wykorzystali lukę w interfejsie API i uzyskali nieuprawniony dostęp do adresów e-mail administratorów oraz konfiguracji środowisk. Dane te mogą posłużyć do ukierunkowanych ataków na infrastrukturę tożsamości. Microsoft usunął lukę i powiadomił organizacje, których dotyczył problem.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W serwisie Microsoft Entra Connect Health hakerzy wykorzystali lukę w interfejsie API i uzyskali nieautoryzowany dostęp do adresów e-mail administratorów oraz konfiguracji środowisk. Dane te mogą posłużyć do ukierunkowanych ataków na infrastrukturę tożsamości. Microsoft usunął lukę i powiadomił dotknięte organizacje.",
+        "after": "W serwisie Microsoft Entra Connect Health hakerzy wykorzystali lukę w interfejsie API i uzyskali nieuprawniony dostęp do adresów e-mail administratorów oraz konfiguracji środowisk. Dane te mogą posłużyć do ukierunkowanych ataków na infrastrukturę tożsamości. Microsoft usunął lukę i powiadomił organizacje, których dotyczył problem.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H198",
+      "H411",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Wtyczka WP Rocket dla WordPressa ma krytyczną podatność CVE-2026-125812, którą hakerzy aktywnie wykorzystują do uruchamiania dowolnego kodu PHP. Podatność można wykorzystać bez uwierzytelnienia i dotyczy ona wersji sprzed 3.24.2. Poprawkę wydano w wersji 3.24.2.",
+    "cves": [
+      "CVE-2026-125812"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Wtyczka WP Rocket dla WordPressa ma krytyczną podatność CVE-2026-125812, którą hakerzy aktywnie wykorzystują do uruchamiania dowolnego kodu PHP. Exploit jest dostępny bez uwierzytelnienia i atakuje wersje przed 3.24.2. Poprawka została wydana w wersji 3.24.2.",
+        "after": "Wtyczka WP Rocket dla WordPressa ma krytyczną podatność CVE-2026-125812, którą hakerzy aktywnie wykorzystują do uruchamiania dowolnego kodu PHP. Podatność można wykorzystać bez uwierzytelnienia i dotyczy ona wersji sprzed 3.24.2. Poprawkę wydano w wersji 3.24.2.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "W RabbitMQ port zarządzania OAuth2 zawiera krytyczną lukę, pozwalającą każdemu anonimowemu żądaniu wyemitować token z uprawnieniami administratora. Lukę oceniono jako krytyczną (CVSS 9,1) i nie odnotowano jej wykorzystania w rzeczywistych atakach. Usunięto ją w wersjach 4.4.1 i 4.3.8.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "eksploatacji",
+        "form": "eksploatacj*",
+        "suggestion": "wykorzystanie (luki)",
+        "fixed_by": "remains"
+      },
+      {
+        "type": "proofreading",
+        "before": "W RabbitMQ zarządzany port OAuth2 zawiera krytyczną lukę, pozwalającą każdemu anonimowemu żądaniu wyemitować token z uprawnieniami administratora. Luka jest oceniona jako Critical (CVSS 9,1) i nie odnotowano jej eksploatacji w rzeczywistych atakach. Naprawiona w wersjach 4.4.1 i 4.3.8.",
+        "after": "W RabbitMQ port zarządzania OAuth2 zawiera krytyczną lukę, pozwalającą każdemu anonimowemu żądaniu wyemitować token z uprawnieniami administratora. Lukę oceniono jako krytyczną (CVSS 9,1) i nie odnotowano jej wykorzystania w rzeczywistych atakach. Usunięto ją w wersjach 4.4.1 i 4.3.8.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H151",
+      "H207",
+      "H221"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Wyciek z MedicalData. Zagrożenie może dotyczyć tysięcy osób",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "W NZOZ Śródmieście w Gdyni wykryto nieuprawniony dostęp do systemu MedicalData i wyprowadzenie części danych pacjentów. Incydent obejmuje potencjalnie 301 022 rekordy, w tym dane historyczne, z okresu od 19 sierpnia do 2 września 2026 r.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W NZOZ Śródmieście w Gdyni wykryto nieuprawniony dostęp do systemu MedicalData i wyprowadzenie części danych pacjentów. Incydent obejmuje potencjalnie 301 022 rekordów, w tym dane historyczne, z okresu od 19 sierpnia do 2 września 2026 r.",
+        "after": "W NZOZ Śródmieście w Gdyni wykryto nieuprawniony dostęp do systemu MedicalData i wyprowadzenie części danych pacjentów. Incydent obejmuje potencjalnie 301 022 rekordy, w tym dane historyczne, z okresu od 19 sierpnia do 2 września 2026 r.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H386"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+        "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Turnitin potwierdziło wyciek nazwisk i adresów e-mail użytkowników po nieuprawnionym dostępie do systemów w okresie od 1 października do 23 listopada 2026 r. Nie wykryto wycieku prac studenckich ani innych danych wrażliwych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Turnitin potwierdziło wyciek nazwisk i adresów e-mail użytkowników po nieautoryzowanym dostępie do systemów w okresie od 1 października do 23 listopada 2026 r. Nie wykryto wycieku prac studenckich ani innych danych wrażliwych.",
+        "after": "Turnitin potwierdziło wyciek nazwisk i adresów e-mail użytkowników po nieuprawnionym dostępie do systemów w okresie od 1 października do 23 listopada 2026 r. Nie wykryto wycieku prac studenckich ani innych danych wrażliwych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Sieć drogerii dm poinformowała o wycieku danych klientów w wyniku włamania do usługodawcy Bazaarvoice między 15 a 22 października. Ujawniono imiona oraz niektóre dane kontaktowe, ale nie hasła ani informacje o płatnościach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "RuneScape dev discloses breach, warns players to change passwords",
+    "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Jagex przyznało, że atakujący uzyskali dostęp do adresów e-mail, tokenów uwierzytelniających i zahashowanych haseł graczy RuneScape. Po wykryciu incydentu firma wyłączyła serwery logowania i zresetowała wszystkie tokeny.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "easyDNS data breach exposes customer personal info, AWS keys",
+        "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "EasyDNS ujawniło, że w wyniku włamania wyciekły klucze AWS klientów oraz hashe (skróty haseł) z usługi easyMail. Firma wezwała do natychmiastowej rotacji kluczy AWS i zmiany haseł w easyMail.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "EasyDNS ujawniło, że w wyniku włamania wyciekły klucze AWS klientów oraz hashe haseł z usługi easyMail. Firma wezwała do natychmiastowej rotacji kluczy AWS i zmiany haseł w easyMail.",
+        "after": "EasyDNS ujawniło, że w wyniku włamania wyciekły klucze AWS klientów oraz hashe (skróty haseł) z usługi easyMail. Firma wezwała do natychmiastowej rotacji kluczy AWS i zmiany haseł w easyMail.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+        "link": "https://therecord.media/cyberattack-college-board-ai",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": true,
+    "summary": "College Board zgłosiło atak wspomagany sztuczną inteligencją, w wyniku którego zablokowano tworzenie nowych kont i wyłączono usługę CSS Profile. Organizacja zresetowała hasła użytkowników i wprowadziła uwierzytelnianie dwuskładnikowe.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": true,
+    "summary": "CISA dodała do katalogu KEV dwie luki – CVE-2026-61500 w Rejetto HTTP File Server i CVE-2026-125160 w TYPO3 – po wykryciu ich aktywnego wykorzystywania. Zagrożenie polega na przejęciu serwera Rejetto HFS i użyciu go jako przekaźnika do ataków na serwery Check Point. Luki w TYPO3 są załatane w wersjach 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS i 14.3.12 LTS.",
+    "cves": [
+      "CVE-2026-61500"
+    ],
+    "kev": [
+      "CVE-2026-61500"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA dodało do katalogu KEV dwie luki – CVE-2026-61500 w Rejetto HTTP File Server i CVE-2026-125160 w TYPO3 – po wykryciu ich aktywnego wykorzystywania. Zagrożenie polega na przejęciu serwera Rejetto HFS i użyciu go jako przekaźnika do ataków na serwery Check Point. Luki w TYPO3 są załatane w wersjach 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS i 14.3.12 LTS.",
+        "after": "CISA dodała do katalogu KEV dwie luki – CVE-2026-61500 w Rejetto HTTP File Server i CVE-2026-125160 w TYPO3 – po wykryciu ich aktywnego wykorzystywania. Zagrożenie polega na przejęciu serwera Rejetto HFS i użyciu go jako przekaźnika do ataków na serwery Check Point. Luki w TYPO3 są załatane w wersjach 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS i 14.3.12 LTS.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H386"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  }
+]

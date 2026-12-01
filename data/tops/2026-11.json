@@ -1,0 +1,812 @@
+[
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 1,
+    "title": "Kolejne krytyczne podatności w PHP. Zadbaj o aktualizację",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-zadbaj-o-aktualizacje",
+    "summary": "19 listopada PHP opublikowało łatki dla wszystkich wspieranych wersji, w tym nowej wersji 8.6.0. Najpoważniejsze luki, m.in. CVE-2026-129289 i CVE-2026-129474, to podatności RCE umożliwiające zdalne wykonanie kodu przy nietypowej konfiguracji serwera.",
+    "story_model": "",
+    "articles": 13,
+    "sources": 7,
+    "first_date": "2026-11-09",
+    "kev": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
+      "CVE-2026-123039"
+    ],
+    "cves": [
+      "CVE-2026-109618",
+      "CVE-2026-109619",
+      "CVE-2026-115560",
+      "CVE-2026-123039",
+      "CVE-2026-129289"
+    ],
+    "links": [
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-zadbaj-o-aktualizacje",
+      "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
+      "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/",
+      "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
+      "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
+      "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/oszustwa-na-black-friday-atrakcyjna-oferta-moze-byc-pulapka"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-09",
+        "source": "welivesecurity.com",
+        "title": "Cybersecurity Black Week: tydzień luk i ataków wymagających różnych reakcji",
+        "link": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "bleepingcomputer.com",
+        "title": "Check Point warns of zero-day flaw exploited for root access",
+        "link": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
+        "link": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "securityweek.com",
+        "title": "PHP2Shell Exploited in Destructive Check Point Gateway Attacks",
+        "link": "https://www.securityweek.com/php2shell-exploited-in-destructive-check-point-gateway-attacks/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "bleepingcomputer.com",
+        "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
+        "link": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/"
+      },
+      {
+        "date": "2026-11-16",
+        "source": "research.checkpoint.com",
+        "title": "Luki PHP2Shell wykorzystywane w atakach na zapory sieciowe Check Pointa",
+        "link": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "cyberdefence24.pl",
+        "title": "Kolejne krytyczne podatności w PHP. Zadbaj o aktualizację",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-zadbaj-o-aktualizacje"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "thehackernews.com",
+        "title": "PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "sekurak.pl",
+        "title": "Patchujcie PHP – request smuggling, UAF i pokłosie php2shell.",
+        "link": "https://sekurak.pl/patchujcie-php-request-smuggling-uaf-i-poklosie-php2shell/"
+      },
+      {
+        "date": "2026-11-25",
+        "source": "securityweek.com",
+        "title": "Check Point Security Management Servers Hacked in AI-Assisted Campaign",
+        "link": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/"
+      },
+      {
+        "date": "2026-11-25",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers compromise Check Point Servers in 22 organizations",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
+      },
+      {
+        "date": "2026-11-25",
+        "source": "thehackernews.com",
+        "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
+        "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html"
+      },
+      {
+        "date": "2026-11-28",
+        "source": "cyberdefence24.pl",
+        "title": "Oszustwa na Black Friday. Atrakcyjna oferta może być pułapką",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/oszustwa-na-black-friday-atrakcyjna-oferta-moze-byc-pulapka"
+      }
+    ],
+    "terms": [
+      "H007",
+      "H090",
+      "H150",
+      "H154",
+      "H159",
+      "H164",
+      "H166",
+      "H189",
+      "H351",
+      "H372",
+      "H386",
+      "H399",
+      "H434",
+      "H723"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 2,
+    "title": "Java4shell - krytyczna podatność w środowisku uruchomieniowym Java",
+    "link": "https://moje.cert.pl/komunikaty/2026/216/krytyczna-podatnosc-w-srodowisku-java-umozliwiajaca-zdalne-wykonanie-kodu-java4shell/",
+    "summary": "Krytyczna luka Java4Shell (CVE-2026-114938) w OpenJDK umożliwia RCE bez uwierzytelnienia w aplikacjach korporacyjnych, takich jak Jenkins czy Jira, i dotyczy procesorów z rozszerzeniami AVX-512. Luka jest aktywnie wykorzystywana, znajduje się w katalogu CISA KEV, ale brak jeszcze łatki. Dotychczasowe wersje OpenJDK 17.0.6+ i dystrybucje opierające się na nim są podatne.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 8,
+    "sources": 6,
+    "first_date": "2026-11-18",
+    "kev": [],
+    "cves": [
+      "CVE-2026-114938"
+    ],
+    "links": [
+      "https://moje.cert.pl/komunikaty/2026/216/krytyczna-podatnosc-w-srodowisku-java-umozliwiajaca-zdalne-wykonanie-kodu-java4shell/",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-podatnosc-w-srodowisku-java",
+      "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-18",
+        "source": "bleepingcomputer.com",
+        "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
+      },
+      {
+        "date": "2026-11-18",
+        "source": "thehackernews.com",
+        "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
+        "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "cyberdefence24.pl",
+        "title": "Krytyczna podatność w środowisku Java",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-podatnosc-w-srodowisku-java"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "thehackernews.com",
+        "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
+        "link": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "sekurak.pl",
+        "title": "Java4Shell (CVE-2026-114938), czyli jak optymalizacje w assembly spowodowały RCE w dekoderze Base64 OpenJDK",
+        "link": "https://sekurak.pl/java4shell-cve-2026-114938-czyli-jak-optymalizacje-w-assembly-spowodowaly-rce-w-dekoderze-base64-openjdk/"
+      },
+      {
+        "date": "2026-11-19",
+        "source": "thehackernews.com",
+        "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "moje.cert.pl",
+        "title": "Java4shell - krytyczna podatność w środowisku uruchomieniowym Java",
+        "link": "https://moje.cert.pl/komunikaty/2026/216/krytyczna-podatnosc-w-srodowisku-java-umozliwiajaca-zdalne-wykonanie-kodu-java4shell/"
+      },
+      {
+        "date": "2026-11-21",
+        "source": "kapitanhack.pl",
+        "title": "„Java4Shell” – nowo opisana luka naraża wiele aplikacji korporacyjnych na przejęcie",
+        "link": "https://kapitanhack.pl/java4shell-nowo-opisana-luka-naraza-wiele-aplikacji-korporacyjnych-na-przejecie/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H151",
+      "H154",
+      "H164",
+      "H434",
+      "H484"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 3,
+    "title": "Dwa nowe zero-daye wykorzystywane w atakach – jeden w Chromie, drugi w Outlooku",
+    "link": "https://kapitanhack.pl/dwa-nowe-zero-daye-wykorzystywane-w-atakach-jeden-w-chromie-drugi-w-outlooku/",
+    "summary": "Google i Microsoft naprawiły w listopadzie 2026 dwie aktywnie wykorzystywane luki zero-day: CVE-2026-125350 w Chrome (błąd użycia zwolnionej pamięci w komponencie XML) i lukę w Outlooku, która mogła prowadzić do wycieku hashy (skrótów haseł) NTLMv2. Łatki są dostępne w Chrome 157.0.8103.50 i aktualizacji Microsoft Patch Tuesday.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 8,
+    "sources": 6,
+    "first_date": "2026-11-11",
+    "kev": [
+      "CVE-2026-124194",
+      "CVE-2026-125350"
+    ],
+    "cves": [
+      "CVE-2026-124194",
+      "CVE-2026-125350"
+    ],
+    "links": [
+      "https://kapitanhack.pl/dwa-nowe-zero-daye-wykorzystywane-w-atakach-jeden-w-chromie-drugi-w-outlooku/",
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
+      "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-11",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "securityweek.com",
+        "title": "Exploited Outlook Zero-Day Among 1,094 Flaws Patched by Microsoft",
+        "link": "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "therecord.media",
+        "title": "Microsoft’s Patch Tuesday surpasses 1,000 bugs for second month in a row",
+        "link": "https://therecord.media/patch-tuesday-microsoft-1000-bugs-again"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "krebsonsecurity.com",
+        "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+        "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "thehackernews.com",
+        "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
+        "link": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "bleepingcomputer.com",
+        "title": "Google patches eighth Chrome zero-day exploited in attacks this year",
+        "link": "https://www.bleepingcomputer.com/news/security/google-patches-eighth-chrome-zero-day-exploited-in-attacks-this-year/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "kapitanhack.pl",
+        "title": "Dwa nowe zero-daye wykorzystywane w atakach – jeden w Chromie, drugi w Outlooku",
+        "link": "https://kapitanhack.pl/dwa-nowe-zero-daye-wykorzystywane-w-atakach-jeden-w-chromie-drugi-w-outlooku/"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "thehackernews.com",
+        "title": "Microsoft Patches 1,259 Flaws, Including Exploited Outlook Bug That May Expose NTLMv2 Hashes",
+        "link": "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H159",
+      "H166"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 4,
+    "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+    "link": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
+    "summary": "Po ujawnieniu 30 luk zero-day w N-central, w tym podatności XXE dostępnej bez logowania, sprawcy wykorzystali lukę 4EverAble2Shell do RCE z uprawnieniami root. Luka łączyła CVE-2026-90436 w Apache Axis z włączonym Legacy API. N-able wydało łatki 10 listopada w wersji 2026.4.1.26 HF2, a dodatkowo naprawiono lukę SSRF CVE-2026-134624 w Mail Assure, która znalazła się w katalogu CISA KEV.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 8,
+    "sources": 4,
+    "first_date": "2026-11-06",
+    "kev": [
+      "CVE-2026-134624",
+      "CVE-2026-90436"
+    ],
+    "cves": [
+      "CVE-2026-134624"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
+      "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
+      "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
+      "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
+      "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+      "https://therecord.media/queens-library-ransomware-causes-disruptions"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-06",
+        "source": "therecord.media",
+        "title": "Queens Public Library says ransomware attack disrupted Wi-Fi, on-site computers",
+        "link": "https://therecord.media/queens-library-ransomware-causes-disruptions"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "bleepingcomputer.com",
+        "title": "N-able takes cloud platform offline after 30+ \"zero-days\" published",
+        "link": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "bleepingcomputer.com",
+        "title": "N-able releases security hotfixes for zero-day vulnerabilities",
+        "link": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "bleepingcomputer.com",
+        "title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
+        "link": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "securityweek.com",
+        "title": "Hackers Target N-central Zero-Days as N-able Rushes Patches",
+        "link": "https://www.securityweek.com/hackers-target-n-central-zero-days-as-n-able-rushes-patches/"
+      },
+      {
+        "date": "2026-11-24",
+        "source": "thehackernews.com",
+        "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
+        "link": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
+      },
+      {
+        "date": "2026-11-25",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+        "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"
+      },
+      {
+        "date": "2026-11-25",
+        "source": "therecord.media",
+        "title": "CISA warns of exploited N-able bug as company restores email platform",
+        "link": "https://therecord.media/cisa-nable-cybersecurity-bug"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H064",
+      "H067",
+      "H089",
+      "H090",
+      "H150",
+      "H152",
+      "H153",
+      "H154",
+      "H159",
+      "H164",
+      "H189",
+      "H358",
+      "H454",
+      "H462"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 5,
+    "title": "Korzystacie z OpenSSH na hostach z musl libc? Lepiej patchujcie i wyłączcie PasswordAuthentication",
+    "link": "https://sekurak.pl/korzystacie-z-openssh-na-hostach-z-musl-libc-lepiej-patchujcie-i-wylaczcie-passwordauthentication/",
+    "summary": "Luka SSHole (CVE-2026-123158) w OpenSSH w systemach z biblioteką musl pozwala na obejście uwierzytelniania przez podanie zbyt długiego hasła, nawet przy wyłączonym PAM. Luka jest aktywnie wykorzystywana, znajduje się w katalogu CISA KEV i została naprawiona w wersji OpenSSH 10.6p2. Twórcy zalecają wyłączenie PasswordAuthentication.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 7,
+    "sources": 6,
+    "first_date": "2026-11-06",
+    "kev": [
+      "CVE-2026-123158"
+    ],
+    "cves": [
+      "CVE-2026-123158"
+    ],
+    "links": [
+      "https://sekurak.pl/korzystacie-z-openssh-na-hostach-z-musl-libc-lepiej-patchujcie-i-wylaczcie-passwordauthentication/",
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
+      "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
+      "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-06",
+        "source": "sekurak.pl",
+        "title": "Korzystacie z OpenSSH na hostach z musl libc? Lepiej patchujcie i wyłączcie PasswordAuthentication",
+        "link": "https://sekurak.pl/korzystacie-z-openssh-na-hostach-z-musl-libc-lepiej-patchujcie-i-wylaczcie-passwordauthentication/"
+      },
+      {
+        "date": "2026-11-06",
+        "source": "bleepingcomputer.com",
+        "title": "OpenSSH flaw lets attackers log into password-disabled Linux accounts",
+        "link": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "thehackernews.com",
+        "title": "Hackers Target OpenSSH SSHole Flaw Within Hours of Disclosure, Gain Root on Honeypot",
+        "link": "https://thehackernews.com/2026/11/hackers-exploited-openssh-sshole-flaw.html"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers exploit SSHole OpenSSH flaw to breach Linux systems",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "nfsec.pl",
+        "title": "Bunt maszyn. O 10-letniej luce w OpenSSH i nie tylko",
+        "link": "https://nfsec.pl/security/6737"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "sshhole.com",
+        "title": "Dlaczego luka w OpenSSH dawała dostęp do roota bez logowania w systemach Alpine Linux i OpenWRT",
+        "link": "https://sshhole.com/"
+      },
+      {
+        "date": "2026-11-10",
+        "source": "securityweek.com",
+        "title": "Hackers Exploiting ‘SSHole’ Authentication Bypass in OpenSSH",
+        "link": "https://www.securityweek.com/hackers-exploiting-sshole-authentication-bypass-in-openssh/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H154",
+      "H164",
+      "H166",
+      "H189",
+      "H240",
+      "H276",
+      "H327",
+      "H725"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 6,
+    "title": "Cyberatak na Komisję Europejską. W użyciu semi-autonomiczny system AI – ARTEX.",
+    "link": "https://sekurak.pl/cyberatak-na-komisje-europejska-w-uzyciu-semi-autonomiczny-system-ai-artex/",
+    "summary": "Komisja Europejska padła ofiarą cyberataku, w którym użyto systemu AI ARTEX. Odcięto część systemów od sieci i trwa analiza szkód. FBI wcześniej ostrzegało, że ARTEX jest wykorzystywany do automatyzacji ataków, co potwierdza ten incydent.",
+    "story_model": "",
+    "articles": 7,
+    "sources": 4,
+    "first_date": "2026-11-04",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://sekurak.pl/cyberatak-na-komisje-europejska-w-uzyciu-semi-autonomiczny-system-ai-artex/",
+      "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/",
+      "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
+      "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+      "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-04",
+        "source": "bleepingcomputer.com",
+        "title": "WorkOS says attacker used ARTEX AI to breach internal sales app",
+        "link": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "bleepingcomputer.com",
+        "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
+        "link": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/"
+      },
+      {
+        "date": "2026-11-16",
+        "source": "bleepingcomputer.com",
+        "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "bleepingcomputer.com",
+        "title": "Barracuda links cloud breach to ARTEX AI-powered cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+      },
+      {
+        "date": "2026-11-17",
+        "source": "securityweek.com",
+        "title": "Barracuda Hacked Amid Surge in Artex-Powered Cyberattacks",
+        "link": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "sekurak.pl",
+        "title": "Cyberatak na Komisję Europejską. W użyciu semi-autonomiczny system AI – ARTEX.",
+        "link": "https://sekurak.pl/cyberatak-na-komisje-europejska-w-uzyciu-semi-autonomiczny-system-ai-artex/"
+      },
+      {
+        "date": "2026-11-20",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na Komisję Europejską. Sprawcy wykorzystali narzędzie AI",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-komisje-europejska-sprawcy-wykorzystali-narzedzie-ai"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H473",
+      "H614"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 7,
+    "title": "GPT-6 Cyber odkrywa setki luk i tworzy exploity. OpenAI ogranicza dostęp do nowego modelu",
+    "link": "https://kapitanhack.pl/gpt-6-cyber-odkrywa-setki-luk-i-tworzy-exploity-openai-ogranicza-dostep-do-nowego-modelu/",
+    "summary": "Model AI GPT-6 Cyber od OpenAI wykrył 81 krytycznych luk w Firefoksie i opracował 948 exploitów dla jądra Linuksa, w tym 1200 luk podwyższenia uprawnień. Jedną z odkrytych luk, CVE-2026-111497 w dekoderze Brotli, dodano do katalogu CISA KEV z powodu aktywnego wykorzystywania. OpenAI ograniczyło dostęp do modelu, który osiągnął 48,5% skuteczności w benchmarku ExploitGym.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 6,
+    "sources": 6,
+    "first_date": "2026-11-03",
+    "kev": [
+      "CVE-2026-111497"
+    ],
+    "cves": [
+      "CVE-2026-111497"
+    ],
+    "links": [
+      "https://kapitanhack.pl/gpt-6-cyber-odkrywa-setki-luk-i-tworzy-exploity-openai-ogranicza-dostep-do-nowego-modelu/",
+      "https://www.wiz.io/blog/cve-2026-111497-brotli-rce-node-js",
+      "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
+      "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/",
+      "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
+      "https://sekurak.pl/nadchodzacy-model-openai-gpt-6-cyber-starl-na-miazge-jadro-linux-a-dokladniej/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-03",
+        "source": "wiz.io",
+        "title": "Broccoli2shell: co warto wiedzieć o krytycznej luce w dekoderze Brotli",
+        "link": "https://www.wiz.io/blog/cve-2026-111497-brotli-rce-node-js"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "thehackernews.com",
+        "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
+        "link": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "securityweek.com",
+        "title": "OpenAI Says New GPT-6 Cyber Model Hunts Flaws Without Crossing the Line",
+        "link": "https://www.securityweek.com/openai-says-new-gpt-6-cyber-model-hunts-flaws-without-crossing-the-line/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "bleepingcomputer.com",
+        "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
+        "link": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/"
+      },
+      {
+        "date": "2026-11-07",
+        "source": "sekurak.pl",
+        "title": "Nadchodzący model OpenAI – GPT 6 Cyber starł na miazgę jądro Linux, a dokładniej…",
+        "link": "https://sekurak.pl/nadchodzacy-model-openai-gpt-6-cyber-starl-na-miazge-jadro-linux-a-dokladniej/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "kapitanhack.pl",
+        "title": "GPT-6 Cyber odkrywa setki luk i tworzy exploity. OpenAI ogranicza dostęp do nowego modelu",
+        "link": "https://kapitanhack.pl/gpt-6-cyber-odkrywa-setki-luk-i-tworzy-exploity-openai-ogranicza-dostep-do-nowego-modelu/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H164",
+      "H166",
+      "H411"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 8,
+    "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+    "summary": "W listopadzie 2026 roku hakerzy zaczęli aktywnie wykorzystywać krytyczną lukę CVE-2026-132165 w Drupalu, umożliwiającą przejęcie witryn przez niezalogowanych użytkowników. Następnie ujawniono drugą krytyczną lukę, CVE-2026-136716, również wykorzystywaną w atakach. Oba błędy pozwalają na zdalne wykonanie kodu przez instalator install.php.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 6,
+    "sources": 3,
+    "first_date": "2026-11-26",
+    "kev": [
+      "CVE-2026-132165",
+      "CVE-2026-136716"
+    ],
+    "cves": [
+      "CVE-2026-132165",
+      "CVE-2026-136716"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-26",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
+      },
+      {
+        "date": "2026-11-26",
+        "source": "thehackernews.com",
+        "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+        "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+      },
+      {
+        "date": "2026-11-26",
+        "source": "securityweek.com",
+        "title": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
+        "link": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-11-27",
+        "source": "thehackernews.com",
+        "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+        "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+      },
+      {
+        "date": "2026-11-27",
+        "source": "securityweek.com",
+        "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+        "link": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
+      },
+      {
+        "date": "2026-11-28",
+        "source": "bleepingcomputer.com",
+        "title": "Drupal warns of new site takeover flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H133",
+      "H150",
+      "H153",
+      "H164"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 9,
+    "title": "ConnectWise investigates ScreenConnect breaches after reports of incidents at nearly 50 organizations",
+    "link": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
+    "summary": "W listopadzie 2026 roku hakerzy zainfekowali narzędzie ScreenConnect firmy ConnectWise, instalując złośliwe rozszerzenie RMM+, które dotknęło 47 organizacji i 286 punktów końcowych. Firma wyłączyła rozszerzenie w 400 środowiskach i zaleciła klientom jego samodzielne wyłączenie. Ataki wykorzystywały złośliwe klienty zdalnego dostępu, instalowane podczas sesji wsparcia.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 5,
+    "sources": 4,
+    "first_date": "2026-11-12",
+    "kev": [
+      "CVE-2026-84869"
+    ],
+    "cves": [
+      "CVE-2026-84869"
+    ],
+    "links": [
+      "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool",
+      "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-12",
+        "source": "bleepingcomputer.com",
+        "title": "Active ScreenConnect attacks breach MSPs, impact dozens of organizations",
+        "link": "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "thehackernews.com",
+        "title": "ScreenConnect Attacks Target at Least 288 Endpoints Across 48 Organizations With Rogue Clients",
+        "link": "https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "therecord.media",
+        "title": "ConnectWise investigates ScreenConnect breaches after reports of incidents at nearly 50 organizations",
+        "link": "https://therecord.media/connectwise-screenconnect-breaches-third-party-tool"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "thehackernews.com",
+        "title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
+        "link": "https://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html"
+      },
+      {
+        "date": "2026-11-13",
+        "source": "securityweek.com",
+        "title": "Hackers Deploy Malware in Fresh ScreenConnect Campaign",
+        "link": "https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign/"
+      }
+    ],
+    "terms": [
+      "H028",
+      "H133",
+      "H267",
+      "H358"
+    ]
+  },
+  {
+    "period": "2026-11",
+    "kind": "month",
+    "rank": 10,
+    "title": "Niezależny badacz ujawnił 33 krytyczne luki w platformie N-central",
+    "link": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
+    "summary": "Niezależny badacz ujawnił 33 krytyczne luki zero-day w platformie N-central, w tym RCE, XSS, XXE i wyciek poświadczeń, które mogły dać dostęp administracyjny bez uwierzytelnienia. Firma N-able wyłączyła środowisko N-central Hosted i wydała awaryjne hotfixy w wersji 2026.4 HF3, naprawiające 17 luk. Publiczny PoC dla wszystkich CVE został udostępniony 16 listopada, co zwiększa ryzyko ataków.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 5,
+    "sources": 3,
+    "first_date": "2026-11-11",
+    "kev": [],
+    "cves": [
+      "CVE-2026-129271",
+      "CVE-2026-129272",
+      "CVE-2026-129273",
+      "CVE-2026-129274",
+      "CVE-2026-129275",
+      "CVE-2026-129276",
+      "CVE-2026-129277",
+      "CVE-2026-129280",
+      "CVE-2026-129281",
+      "CVE-2026-129282",
+      "CVE-2026-129286",
+      "CVE-2026-129287"
+    ],
+    "links": [
+      "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains",
+      "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
+      "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-11",
+        "source": "thehackernews.com",
+        "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
+        "link": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html"
+      },
+      {
+        "date": "2026-11-11",
+        "source": "securityweek.com",
+        "title": "N-able Takes N-central Offline as Researcher Drops Over 30 Zero-Days",
+        "link": "https://www.securityweek.com/n-able-takes-n-central-offline-as-researcher-drops-over-30-zero-days/"
+      },
+      {
+        "date": "2026-11-18",
+        "source": "securityweek.com",
+        "title": "N-able Kills Legacy APIs, Patches 17 N-central Zero-Days",
+        "link": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/"
+      },
+      {
+        "date": "2026-11-18",
+        "source": "thehackernews.com",
+        "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
+        "link": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html"
+      },
+      {
+        "date": "2026-11-28",
+        "source": "huntress.com",
+        "title": "Niezależny badacz ujawnił 33 krytyczne luki w platformie N-central",
+        "link": "https://www.huntress.com/blog/n-able-disables-cloud-services-following-disclosure-of-able2shell-exploit-chains"
+      }
+    ],
+    "terms": [
+      "H064",
+      "H089",
+      "H090",
+      "H150",
+      "H152",
+      "H159",
+      "H462",
+      "H647"
+    ]
+  }
+]

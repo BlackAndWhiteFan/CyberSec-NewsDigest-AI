@@ -560,5 +560,316 @@
       "H166"
     ],
     "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Podatność w Drupal aktywnie wykorzystywana – w pewnych warunkach można przejąć stronę",
+    "link": "https://sekurak.pl/podatnosc-w-drupal-aktywnie-wykorzystywana-w-pewnych-warunkach-mozna-przejac-strone/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "W Drupalie wykryto krytyczną podatność CVE-2026-136716 w pliku install.php, którą sprawcy aktywnie wykorzystują w rzeczywistych atakach. Po aktualizacji do najnowszej wersji twórcy zalecają uruchomienie skryptu update.php, aby naprawić witryny pozostające w podatnym stanie instalacji.",
+    "cves": [
+      "CVE-2026-132165",
+      "CVE-2026-136716"
+    ],
+    "kev": [
+      "CVE-2026-132165",
+      "CVE-2026-136716"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W Drupal wykryto krytyczną podatność CVE-2026-136716 w pliku install.php, którą sprawcy aktywnie wykorzystują w rzeczywistych atakach. Po aktualizacji do aktualnej wersji twórcy zalecają uruchomienie skryptu update.php, aby naprawić witryny w podatnym stanie instalacji.",
+        "after": "W Drupalie wykryto krytyczną podatność CVE-2026-136716 w pliku install.php, którą sprawcy aktywnie wykorzystują w rzeczywistych atakach. Po aktualizacji do najnowszej wersji twórcy zalecają uruchomienie skryptu update.php, aby naprawić witryny pozostające w podatnym stanie instalacji.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "ARTEX. Automatyczne włamania za pomocą AI. Pokazy, praktyka, rekomendacje ochrony. Wbijajcie na darmowy event od sekuraka.",
+    "link": "https://sekurak.pl/artex-automatyczne-wlamania-za-pomoca-ai-pokazy-praktyka-rekomendacje-ochrony-wbijajcie-na-darmowy-event-od-sekuraka/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Firma Securitum organizuje bezpłatny event omawiający praktyczne aspekty automatycznych włamań z wykorzystaniem AI, w tym analizę logów i rekomendacje ochrony. Wydarzenie nawiązuje do niedawnego ataku na Komisję Europejską, w którym wykorzystano lukę w systemie ARTEX.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Firma securitum organizuje bezpłatny event omawiający praktyczne aspekty automatycznych włamań z użyciem AI, w tym analizę logów i rekomendacje ochrony. Wydarzenie nawiązuje do niedawnego ataku na Komisję Europejską, w którym wykorzystano system ARTEX.",
+        "after": "Firma Securitum organizuje bezpłatny event omawiający praktyczne aspekty automatycznych włamań z wykorzystaniem AI, w tym analizę logów i rekomendacje ochrony. Wydarzenie nawiązuje do niedawnego ataku na Komisję Europejską, w którym wykorzystano lukę w systemie ARTEX.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H359"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Wyciek z aplikacji Livespace CRM. Część haseł przechowywanych było w formie jawnej.",
+    "link": "https://sekurak.pl/wyciek-z-aplikacji-livespace-crm-czesc-hasel-przechowywanych-bylo-w-formie-jawnej/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Wyciek z Livespace CRM. Zagrożone hasła polskich użytkowników",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-livespace-crm-zagrozone-hasla-polskich-uzytkownikow",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "W aplikacji Livespace CRM doszło do wycieku danych, w wyniku którego ujawniono hashe (skróty haseł) przechowywane w formie jawnej w systemie rejestracji. Firma potwierdziła, że od 30 października 2026 r. nie przechowuje już hashy (skrótów haseł) użytkowników po zakończeniu rejestracji. Po wykryciu incydentu usunięto lukę, zmieniono sposób przetwarzania haseł oraz unieważniono zagrożone poświadczenia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W aplikacji Livespace CRM doszło do wycieku danych, w którym ujawniono hasła przechowywane w formie jawnej w systemie rejestracji. Firma potwierdziła, że od 30 października 2026 r. nie przechowuje już rzeczywistych haseł użytkowników po zakończeniu rejestracji. Po wykryciu incydentu usunięto podatność, zmieniono sposób przetwarzania haseł oraz unieważniono zagrożone poświadczenia.",
+        "after": "W aplikacji Livespace CRM doszło do wycieku danych, w wyniku którego ujawniono hashe (skróty haseł) przechowywane w formie jawnej w systemie rejestracji. Firma potwierdziła, że od 30 października 2026 r. nie przechowuje już hashy (skrótów haseł) użytkowników po zakończeniu rejestracji. Po wykryciu incydentu usunięto lukę, zmieniono sposób przetwarzania haseł oraz unieważniono zagrożone poświadczenia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H207"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Co najmniej 22 organizacje dotknięte cyberatakiem na Check Point Security Management (CVE-2026-16232). Kulisy kampanii GT13",
+    "link": "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Grupa GT13 skutecznie zaatakowała co najmniej 22 organizacje, wykorzystując lukę w serwerach Check Point Security Management. Aktywność zaobserwowano między 17 października a 2 listopada 2026 r., a atakujący używali 99 adresów IP oraz narzędzi opartych na sztucznej inteligencji. Celem kampanii była eksfiltracja danych oraz zapewnienie stałego dostępu do infrastruktury.",
+    "cves": [
+      "CVE-2026-16232"
+    ],
+    "kev": [
+      "CVE-2026-16232"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa GT13 skutecznie zaatakowała co najmniej 22 organizacje, wykorzystując serwery Check Point Security Management. Aktywność odnotowano między 17 października a 2 listopada 2026 roku, a atakujący używali 99 adresów IP oraz modeli sztucznej inteligencji. Celem kampanii była eksfiltracja danych oraz zapewnienie stałego dostępu do infrastruktury.",
+        "after": "Grupa GT13 skutecznie zaatakowała co najmniej 22 organizacje, wykorzystując lukę w serwerach Check Point Security Management. Aktywność zaobserwowano między 17 października a 2 listopada 2026 r., a atakujący używali 99 adresów IP oraz narzędzi opartych na sztucznej inteligencji. Celem kampanii była eksfiltracja danych oraz zapewnienie stałego dostępu do infrastruktury.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Jedno kliknięcie może wystarczyć do przejęcia konta Google. Na czarnym rynku pojawiają się także exploity zero-day dla Windows",
+    "link": "https://kapitanhack.pl/jedno-klikniecie-moze-wystarczyc-do-przejecia-konta-google-na-czarnym-rynku-pojawiaja-sie-takze-exploity-zero-day-dla-windows/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Na forach darknetowych pojawiły się oferty narzędzi umożliwiających przejęcie aktywnych sesji Google po kliknięciu w odnośnik. Badacze z firmy BI.ZONE opisali również sprzedaż exploitów zero-day dla systemu Windows oraz komponentów Microsoft Office.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Na forach darknetowych pojawiły się oferty narzędzi umożliwiających przejęcie aktywnych sesji Google po jednym kliknięciu w odnośnik. Badacze z BI.ZONE opisali również sprzedaż exploitów zero-day dla Windows oraz komponentów Microsoft Office.",
+        "after": "Na forach darknetowych pojawiły się oferty narzędzi umożliwiających przejęcie aktywnych sesji Google po kliknięciu w odnośnik. Badacze z firmy BI.ZONE opisali również sprzedaż exploitów zero-day dla systemu Windows oraz komponentów Microsoft Office.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Niemal 4 na 10 mniejszych firm w Polsce zetknęło się z oszustwem. Cyberataki też rosną",
+    "link": "https://cyberdefence24.pl/biznes-i-finanse/niemal-4-na-10-mniejszych-firm-w-polsce-zetknelo-sie-z-oszustwem-cyberataki-tez-rosna",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Raport BIK z 2026 roku wskazał, że 38 % polskich mikro-, małych i średnich przedsiębiorstw zetknęło się z oszustwem lub próbą oszustwa, a 39 % było celem cyberataków. Najczęściej firmy otrzymywały e-maile z podejrzanymi linkami lub z załącznikami zawierającymi wirusy (36,6 % badanych).",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Raport BIK 2026 wskazał, że 38 % polskich MŚP zetknęło się z oszustwem lub próbą oszustwa, a 39 % było celem cyberataków. Najczęściej firmy otrzymywały e-maile z podejrzanymi linkami lub wirusami (36,6 % badanych).",
+        "after": "Raport BIK z 2026 roku wskazał, że 38 % polskich mikro-, małych i średnich przedsiębiorstw zetknęło się z oszustwem lub próbą oszustwa, a 39 % było celem cyberataków. Najczęściej firmy otrzymywały e-maile z podejrzanymi linkami lub z załącznikami zawierającymi wirusy (36,6 % badanych).",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Chińscy hakerzy automatyzują ataki. Firmom kurczy się czas na reakcję",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/chinscy-hakerzy-automatyzuja-ataki-firmom-kurczy-sie-czas-na-reakcje",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT-EU w raporcie z grudnia 2026 opisuje, że chińscy hakerzy wykorzystują narzędzia do testów penetracyjnych wspomagane sztuczną inteligencją, m.in. w kampanii przeciwko europejskiemu dostawcy telekomunikacji. W 25 autonomicznych operacjach uzyskano niezalogowany dostęp lub wyciek danych w 10 organizacjach, w tym w sektorze półprzewodnikowym.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT-EU w raporcie z grudnia 2026 opisuje, że chińscy hakerzy używają narzędzi do testów penetracyjnych opartych na AI, m.in. w kampanii wymierzonej w europejskiego dostawcę telekomunikacji. W 25 autonomicznych operacjach uzyskano nieautoryzowany dostęp lub dane w 10 organizacjach, w tym w sektorze półprzewodników.",
+        "after": "CERT-EU w raporcie z grudnia 2026 opisuje, że chińscy hakerzy wykorzystują narzędzia do testów penetracyjnych wspomagane sztuczną inteligencją, m.in. w kampanii przeciwko europejskiemu dostawcy telekomunikacji. W 25 autonomicznych operacjach uzyskano niezalogowany dostęp lub wyciek danych w 10 organizacjach, w tym w sektorze półprzewodnikowym.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H434"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Zhakowano brytyjski system wypłat emerytur. Atak wspomagany AI",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/zhakowano-brytyjski-system-wyplat-emerytur-atak-wspomagany-ai",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Premier Wielkiej Brytanii potwierdził, że cyberatak na system emerytalny DWP z listopada 2026 roku był wspomagany sztuczną inteligencją. Atak spowodował zamknięcie części usług, jednak wypłaty emerytur i świadczeń nie zostały zakłócone.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Premier Wielkiej Brytanii potwierdził, że cyberatak na system emerytalny DWP w listopadzie 2026 był wspomagany sztuczną inteligencją. Atak spowodował zamknięcie części usług, ale wypłaty emerytur i świadczeń nie zostały zakłócone.",
+        "after": "Premier Wielkiej Brytanii potwierdził, że cyberatak na system emerytalny DWP z listopada 2026 roku był wspomagany sztuczną inteligencją. Atak spowodował zamknięcie części usług, jednak wypłaty emerytur i świadczeń nie zostały zakłócone.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+        "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Osaic Wealth poinformowało o wycieku danych osobowych 3 336 120 osób po niezalogowanym dostępie do systemów w dniach 1–9 listopada 2026 roku. Wśród ujawnionych danych znalazły się numery kont oraz informacje o kartach kredytowych i debetowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Osaic Wealth poinformowało o wycieku danych osobowych 3 336 120 osób po nieautoryzowanym dostępie do systemów w dniach 1-9 listopada 2026. Wśród ujawnionych danych znalazły się numery kont oraz informacje o kartach kredytowych i debetowych.",
+        "after": "Osaic Wealth poinformowało o wycieku danych osobowych 3 336 120 osób po niezalogowanym dostępie do systemów w dniach 1–9 listopada 2026 roku. Wśród ujawnionych danych znalazły się numery kont oraz informacje o kartach kredytowych i debetowych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+        "link": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Foxconn potwierdził naruszenie bezpieczeństwa po tym, jak grupa WhiteArmor stwierdziła, że ukradła 55 GB danych, w tym 30 120 plików z rekordami pracowników i dostawcami. Grupa żąda 15 mln USD okupu, a firma zabezpieczyła zainfekowane serwery i załatała wykryte luki.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Foxconn potwierdziło naruszenie bezpieczeństwa po tym, jak grupa WhiteArmor twierdzi, że ukradła 55 GB danych, w tym 30 120 plików z rekordami pracowników i dostawcami. Grupa żąda 15 mln USD okupu, a firma zabezpieczyła zainfekowane serwery i załatała wykryte luki.",
+        "after": "Foxconn potwierdził naruszenie bezpieczeństwa po tym, jak grupa WhiteArmor stwierdziła, że ukradła 55 GB danych, w tym 30 120 plików z rekordami pracowników i dostawcami. Grupa żąda 15 mln USD okupu, a firma zabezpieczyła zainfekowane serwery i załatała wykryte luki.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash-lite"
   }
 ]

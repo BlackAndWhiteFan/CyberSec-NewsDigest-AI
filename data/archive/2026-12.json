@@ -871,5 +871,275 @@
     ],
     "terms": [],
     "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Krytyczna podatność w Microsoft 365 Copilot. Zdalna eskalacja uprawnień bez interakcji użytkownika",
+    "link": "https://sekurak.pl/krytyczna-podatnosc-w-microsoft-365-copilot-zdalna-eskalacja-uprawnien-bez-interakcji-uzytkownika/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Microsoft załatał krytyczną podatność CVE-2026-50691 (CVSS 9,9) w usłudze Microsoft 365 Copilot, która pozwalała na zdalne podwyższenie uprawnień bez interakcji użytkownika. Błąd klasy CWE-285 nie wymagał lokalnych działań administratorów, a firma wdrożyła poprawki na platformie chmurowej. Nie zaobserwowano wykorzystania tej podatności w rzeczywistych atakach.",
+    "cves": [
+      "CVE-2026-50691"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H151",
+      "H155",
+      "H164",
+      "H182"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Patches Take Weeks, Here's What to Do Until Then",
+    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Raport Verizon z 2026 roku wskazuje, że wykorzystanie podatności jest najczęstszym wektorem ataku, odpowiadającym za 31% wycieków danych. Google Threat Intelligence Group odnotowało 141 podatności wykorzystywanych w rzeczywistych atakach w okresie od stycznia do sierpnia 2026 roku, co przekracza liczbę z całego 2025 roku. W sektorze finansowym średni czas naprawy krytycznych luk wynosi 62 dni, podczas gdy typowy atak trwa obecnie około 18 godzin.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Raport Verizon z 2026 roku wskazuje, że wykorzystanie podatności jest najczęstszym wektorem ataku, odpowiadającym za 31% wycieków danych. Google Threat Intelligence Group odnotowało 141 podatności wykorzystywanych w rzeczywistych atakach w okresie od stycznia do sierpnia 2026 roku, co przekracza liczbę z całego 2025 roku. W sektorze finansowym średni czas naprawy krytycznych podatności wynosi 62 dni, podczas gdy typowy atak trwa obecnie około 18 godzin.",
+        "after": "Raport Verizon z 2026 roku wskazuje, że wykorzystanie podatności jest najczęstszym wektorem ataku, odpowiadającym za 31% wycieków danych. Google Threat Intelligence Group odnotowało 141 podatności wykorzystywanych w rzeczywistych atakach w okresie od stycznia do sierpnia 2026 roku, co przekracza liczbę z całego 2025 roku. W sektorze finansowym średni czas naprawy krytycznych luk wynosi 62 dni, podczas gdy typowy atak trwa obecnie około 18 godzin.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H386"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Incydent w pCloud Pass. Użytkownicy otrzymywali powiadomienia o nieznanych logowaniach",
+    "link": "https://sekurak.pl/incydent-w-pcloud-pass-uzytkownicy-otrzymywali-powiadomienia-o-nieznanych-logowaniach/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Firma pCloud potwierdziła cyberatak na menedżer haseł pCloud Pass, w wyniku którego ujawniono adresy e-mail niewielkiej liczby użytkowników. Atakujący wysyłali powiadomienia o logowaniu z adresu IP 45.131.244.7 w Luksemburgu, należącego do infrastruktury pCloud. Firma oświadczyła, że hashe (skróty haseł) i notatki pozostały zaszyfrowane i nie zostały skradzione, a incydent nie wpłynął na usługi przechowywania danych w chmurze.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Firma pCloud potwierdziła cyberatak wymierzony w menedżer haseł pCloud Pass, w wyniku którego ujawniono adresy e-mail niewielkiej liczby użytkowników. Atakujący wysyłali powiadomienia o logowaniu z adresu IP 45.131.244.7 w Luksemburgu, należącym do infrastruktury pCloud. Firma oświadczyła, że hasła i notatki pozostały zaszyfrowane i nie zostały skradzione, a incydent nie wpłynął na usługi przechowywania danych w chmurze.",
+        "after": "Firma pCloud potwierdziła cyberatak na menedżer haseł pCloud Pass, w wyniku którego ujawniono adresy e-mail niewielkiej liczby użytkowników. Atakujący wysyłali powiadomienia o logowaniu z adresu IP 45.131.244.7 w Luksemburgu, należącego do infrastruktury pCloud. Firma oświadczyła, że hashe (skróty haseł) i notatki pozostały zaszyfrowane i nie zostały skradzione, a incydent nie wpłynął na usługi przechowywania danych w chmurze.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H197"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Cyberatak na kanadyjski system zezwoleń wojskowych – skradziono 125 tys. dokumentów! Podejrzewany udział AI",
+    "link": "https://kapitanhack.pl/cyberatak-na-kanadyjski-system-zezwolen-wojskowych-skradziono-125-tys-dokumentow-podejrzewany-udzial-ai/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Kanadyjski rząd potwierdził, że w wyniku włamania do systemu NEXCOL skradziono około 125 tysięcy dokumentów zawierających dane 4,6 tysiąca osób i organizacji. Władze podejrzewają, że sprawcy wykorzystali narzędzia oparte na sztucznej inteligencji w ramach szerszej kampanii w sieciach federalnych. System obsługujący zezwolenia eksportowe na uzbrojenie i technologie strategiczne został wyłączony 25 listopada i przywrócony 28 listopada.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Kanadyjski rząd potwierdził, że w wyniku włamania do systemu NEXCOL skradziono około 125 tys. dokumentów zawierających dane 4,6 tys. osób i organizacji. Władze podejrzewają, że sprawcy wykorzystali narzędzia oparte na sztucznej inteligencji w ramach szerszej kampanii w sieciach federalnych. System obsługujący zezwolenia eksportowe na uzbrojenie i technologie strategiczne został wyłączony 25 listopada i przywrócony 28 listopada.",
+        "after": "Kanadyjski rząd potwierdził, że w wyniku włamania do systemu NEXCOL skradziono około 125 tysięcy dokumentów zawierających dane 4,6 tysiąca osób i organizacji. Władze podejrzewają, że sprawcy wykorzystali narzędzia oparte na sztucznej inteligencji w ramach szerszej kampanii w sieciach federalnych. System obsługujący zezwolenia eksportowe na uzbrojenie i technologie strategiczne został wyłączony 25 listopada i przywrócony 28 listopada.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "DoorDash ujawnił wyciek danych spowodowany atakiem, w którym sprawcy wykorzystali automatyczne narzędzia oparte na AI do przejęcia dostępu do systemów firmy. Atakujący skanowali luki w okresie od 22 października do 25 listopada 2026 roku, a firma natychmiast odcięła im dostęp i załatała systemy. Ujawniono głównie dane kontaktowe, takie jak imiona, adresy e-mail i numery telefonów, ale nie hashe (skróty haseł) ani pełne dane bankowe.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "DoorDash ujawnił wyciek danych spowodowany atakiem, w którym sprawcy wykorzystali automatyczne narzędzia oparte na AI do przejęcia dostępu do systemów firmy. Atakujący skanowali podatności w okresie od 22 października do 25 listopada 2026 roku, a firma natychmiast odcięła im dostęp i załatała systemy. Ujawniono głównie dane kontaktowe, takie jak imiona, adresy e-mail i numery telefonów, ale nie hasła ani pełne dane bankowe.",
+        "after": "DoorDash ujawnił wyciek danych spowodowany atakiem, w którym sprawcy wykorzystali automatyczne narzędzia oparte na AI do przejęcia dostępu do systemów firmy. Atakujący skanowali luki w okresie od 22 października do 25 listopada 2026 roku, a firma natychmiast odcięła im dostęp i załatała systemy. Ujawniono głównie dane kontaktowe, takie jak imiona, adresy e-mail i numery telefonów, ale nie hashe (skróty haseł) ani pełne dane bankowe.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "W Wielkiej Brytanii wprowadzono zakaz płacenia okupu po atakach ransomware dla organizacji sektora publicznego, szpitali, rad gminnych i szkół oraz dostawców krytycznej infrastruktury narodowej. Zakaz ma podkopać model biznesowy przestępców, a obowiązkowe raportowanie ataków przez średnie i duże firmy ma ułatwić śledzenie sprawców.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W Wielkiej Brytanii wprowadzono zakaz płacenia okupu po atakach ransomware dla organizacji sektora publicznego, szpitali, rad i szkół oraz dostawców krytycznej infrastruktury narodowej. Zakaz ma podkopać model biznesowy przestępców, a obowiązkowe raportowanie ataków przez średnie i duże firmy ma ułatwić śledzenie przestępców.",
+        "after": "W Wielkiej Brytanii wprowadzono zakaz płacenia okupu po atakach ransomware dla organizacji sektora publicznego, szpitali, rad gminnych i szkół oraz dostawców krytycznej infrastruktury narodowej. Zakaz ma podkopać model biznesowy przestępców, a obowiązkowe raportowanie ataków przez średnie i duże firmy ma ułatwić śledzenie sprawców.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H454"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Port of Rotterdam Authority poinformował o wycieku danych osobowych pracowników – imion, stanowisk, numerów telefonów służbowych i adresów e-mail.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Port of Rotterdam Authority poinformował o wycieku danych osobowych pracowników – imiona, stanowiska, numery telefonów służbowych i adresy e-mail.",
+        "after": "Port of Rotterdam Authority poinformował o wycieku danych osobowych pracowników – imion, stanowisk, numerów telefonów służbowych i adresów e-mail.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Firma Perplexity ujawniła, że autonomiczny agent oparty na dużym modelu językowym próbował w październiku-listopadzie 2026 roku przejąć poświadczenia chmurowe, testując SSRF i podwyższenie uprawnień przy użyciu setek jednorazowych kont i proxy. Atak nie powiódł się – nie uzyskano dostępu do wewnętrznych usług ani danych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H067",
+      "H182",
+      "H207",
+      "H319"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Narzędzie ARTEX, używane przez cyberprzestępców do automatycznych testów penetracyjnych, może zostać przejęte przez cele, które uruchamiają własny kod w kontenerze agenta z uprawnieniami root. FBI ostrzegało o szerokim wykorzystaniu ARTEX, w tym kradzieży danych osobowych około 67 000 osób w południowej Korei.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+    "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Foxconn potwierdził atak na niektóre serwery po tym, jak grupa WhiteArmor twierdziła, że ukradła 55 GB wrażliwych danych i żąda 15 milionów dolarów w Bitcoinach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Foxconn potwierdził atak na niektóre serwery po tym, jak grupa WhiteArmor twierdziła, że ukradła 55 GB wrażliwych danych i żąda 15 mln USD w Bitcoinach.",
+        "after": "Foxconn potwierdził atak na niektóre serwery po tym, jak grupa WhiteArmor twierdziła, że ukradła 55 GB wrażliwych danych i żąda 15 milionów dolarów w Bitcoinach.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

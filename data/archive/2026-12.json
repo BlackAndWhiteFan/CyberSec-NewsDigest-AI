@@ -1141,5 +1141,341 @@
     ],
     "terms": [],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "W oprogramowaniu JetBrains TeamCity On-Premises ujawniono krytyczną lukę CVE-2026-136858, dzięki której atakujący mogą przejąć agenta builda. Wykorzystanie luki w rzeczywistych atakach zaobserwowano już dzień po ujawnieniu.",
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W firmie JetBrains ujawniono krytyczną lukę CVE-2026-136858 w TeamCity On-Premises, której atakujący mogą przejąć agenta builda. Exploitacja w rzeczywistych atakach została zaobserwowana już dzień po ujawnieniu.",
+        "after": "W oprogramowaniu JetBrains TeamCity On-Premises ujawniono krytyczną lukę CVE-2026-136858, dzięki której atakujący mogą przejąć agenta builda. Wykorzystanie luki w rzeczywistych atakach zaobserwowano już dzień po ujawnieniu.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H469"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "W Veeam Service Provider Console występują dwie krytyczne podatności CVE-2026-58072 i CVE-2026-58073, które są aktywnie wykorzystywane w atakach. Firma wydała aktualizację do wersji 9.3.0.35057, usuwającą oba błędy.",
+    "cves": [
+      "CVE-2026-58072",
+      "CVE-2026-58073"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Veeam Service Provider Console posiada dwie krytyczne podatności CVE-2026-58072 i CVE-2026-58073, które są aktywnie wykorzystywane w atakach. Firma wydała aktualizację do wersji 9.3.0.35057, usuwającą oba błędy.",
+        "after": "W Veeam Service Provider Console występują dwie krytyczne podatności CVE-2026-58072 i CVE-2026-58073, które są aktywnie wykorzystywane w atakach. Firma wydała aktualizację do wersji 9.3.0.35057, usuwającą oba błędy.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+        "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Wtyczka Acronis Backup dla cPanel, WHM i Plesk ma lukę CVE-2026-87887, wykorzystywaną na ograniczoną skalę w rzeczywistych atakach. Dostępna jest poprawka w wersji 1.9.3 oraz zaleca się przejście na wersję 1.9.3.1031 (lub downgrade z 1.9.4).",
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "kev": [
+      "CVE-2026-87887"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "w dziczy",
+        "form": "w dziczy",
+        "suggestion": "w rzeczywistych atakach",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Acronis Backup plugin dla cPanel, WHM i Plesk ma lukę CVE-2026-87887, wykorzystywaną w ograniczonych atakach w rzeczywistych atakach. Dostępna jest poprawka w wersji 1.9.3 oraz zalecane jest przejście na wersję 1.9.3.1031 (lub downgrade z 1.9.4).",
+        "after": "Wtyczka Acronis Backup dla cPanel, WHM i Plesk ma lukę CVE-2026-87887, wykorzystywaną na ograniczoną skalę w rzeczywistych atakach. Dostępna jest poprawka w wersji 1.9.3 oraz zaleca się przejście na wersję 1.9.3.1031 (lub downgrade z 1.9.4).",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H164",
+      "H284"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Narodowy Instytut Zdrowia Publicznego zhackowany.",
+    "link": "https://sekurak.pl/narodowy-instytut-zdrowia-publicznego-zhackowany/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Incydent cyberbezpieczeństwa w Narodowym Instytutcie Zdrowia Publicznego PZH",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/incydent-cyberbezpieczenstwa-w-narodowym-instytutcie-zdrowia-publicznego-pzh",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Narodowy Instytut Zdrowia Publicznego poinformował o incydencie bezpieczeństwa dotyczącym jego infrastruktury teleinformatycznej.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Narodowy Instytut Zdrowia Publicznego poinformował o incydencie cyberbezpieczeństwa dotyczącym jego infrastruktury teleinformatycznej.",
+        "after": "Narodowy Instytut Zdrowia Publicznego poinformował o incydencie bezpieczeństwa dotyczącym jego infrastruktury teleinformatycznej.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Brytyjski sektor publiczny otrzyma zakaz płacenia okupów cyberprzestępcom",
+    "link": "https://cyberdefence24.pl/polityka-i-prawo/brytyjski-sektor-publiczny-otrzyma-zakaz-placenia-okupow-cyberprzestepcom",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupów w atakach ransomware dla sektora publicznego i infrastruktury krytycznej oraz obowiązek zgłaszania ataków.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupów ransomware dla sektora publicznego i krytycznej infrastruktury oraz obowiązek raportowania ataków.",
+        "after": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupów w atakach ransomware dla sektora publicznego i infrastruktury krytycznej oraz obowiązek zgłaszania ataków.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "SAP potwierdził cyberatak, kod źródłowy może być zagrożony",
+    "link": "https://kapitanhack.pl/sap-potwierdzil-cyberatak-kod-zrodlowy-moze-byc-zagrozony/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "SAP potwierdził incydent, w którym hakerzy uzyskali dostęp do tokenów uwierzytelniających pracowników i mogli kopiować oraz modyfikować kod źródłowy w serwisie GitHub. Firma nie znalazła dowodów na nieautoryzowany dostęp do danych biznesowych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Oficjalna strona G.SKILL została zhakowana, a zmodyfikowane odnośniki do pobrania kierują na zewnętrzną domenę rozprowadzającą malware z backdoorem dla systemów Windows. Użytkownicy zgłaszali nieznane aplikacje w autostarcie po instalacji oprogramowania oświetleniowego.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Oficjalna strona G.SKILL została zhakowana, a zmodyfikowane odnośniki do pobrań kierują na zewnętrzną domenę rozprowadzającą malware z backdoorem na systemy Windows. Użytkownicy zgłaszali nieznane aplikacje w autostarcie po instalacji oprogramowania oświetleniowego.",
+        "after": "Oficjalna strona G.SKILL została zhakowana, a zmodyfikowane odnośniki do pobrania kierują na zewnętrzną domenę rozprowadzającą malware z backdoorem dla systemów Windows. Użytkownicy zgłaszali nieznane aplikacje w autostarcie po instalacji oprogramowania oświetleniowego.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H028"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupu grupom ransomware dla podmiotów sektora publicznego i infrastruktury krytycznej. Ustawa przewiduje obowiązkowe zgłaszanie ataków w ciągu 72 godzin oraz pełny raport po 28 dniach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupu grupom ransomware dla podmiotów sektora publicznego i krytycznej infrastruktury narodowej. Ustawa przewiduje obowiązkowe zgłaszanie ataków w ciągu 72 godzin oraz pełny raport po 28 dniach.",
+        "after": "Rząd Wielkiej Brytanii wprowadzi zakaz płacenia okupu grupom ransomware dla podmiotów sektora publicznego i infrastruktury krytycznej. Ustawa przewiduje obowiązkowe zgłaszanie ataków w ciągu 72 godzin oraz pełny raport po 28 dniach.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H404"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Podatność w oprogramowaniu proCertum SmartSign",
+    "link": "https://cert.pl/posts/2026/12/CVE-2026-113585/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska otrzymał zgłoszenie o luce CVE-2026-113585 w oprogramowaniu proCertum SmartSign dla Windows, która powoduje wyciek poświadczeń NTLM przy otwieraniu spreparowanego dokumentu XAdES z odnośnikiem UNC.",
+    "cves": [
+      "CVE-2026-113585"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "eksploatacji",
+        "form": "eksploatacj*",
+        "suggestion": "wykorzystanie (luki)",
+        "fixed_by": "ai"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Krytyczna luka w jądrze Linuksa (CVE-2026-139281) umożliwia zdalnemu atakującemu obejście reguł zapory stanowej przy użyciu spreparowanych pakietów IPv6 bez uwierzytelnienia. Łatka jest dostępna w aktualizacjach stabilnych gałęzi, ale pakiety dla Debiana Stable i Ubuntu wciąż czekają na poprawkę.",
+    "cves": [
+      "CVE-2026-139281"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Krytyczna luka w jądrze Linux (CVE-2026-139281) umożliwia zdalnemu atakującemu obejście reguł zapory stateful przy użyciu spreparowanych pakietów IPv6 bez uwierzytelnienia. Łatka jest dostępna w aktualizacjach stabilnych gałęzi, ale pakiety dla Debiana stable i Ubuntu wciąż czekają na poprawkę.",
+        "after": "Krytyczna luka w jądrze Linuksa (CVE-2026-139281) umożliwia zdalnemu atakującemu obejście reguł zapory stanowej przy użyciu spreparowanych pakietów IPv6 bez uwierzytelnienia. Łatka jest dostępna w aktualizacjach stabilnych gałęzi, ale pakiety dla Debiana Stable i Ubuntu wciąż czekają na poprawkę.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H166",
+      "H464"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

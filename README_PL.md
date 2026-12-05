@@ -58,6 +58,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 40 | Podpowiedź dla korektora: kalki i anglicyzmy z listy stylu trafiają do korekty językowej jako uwagi (v54) | zakończony; zweryfikowany testami jednostkowymi |
 | 41 | Oś czasu: każda sprawa w `data/tops/` ma oś czasu artykułów (`timeline`) i hasła glosariusza (`terms`) dla Mostu (v55) | zakończony; zweryfikowany testami jednostkowymi |
 | 42 | Osobne CVE: tytuł z numerem CVE sam decyduje o sprawie, więc CVE z linków „zobacz też” nie sklejają różnych luk (v56) | zakończony; zweryfikowany testami jednostkowymi |
+| 43 | Własna wersja: Karton pokazuje tylko wersję Prasówki; wersje pliku-matki i Mostu są w Raporcie Mostu (v57) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 
@@ -199,7 +200,7 @@ Dane i narzędzia:
 - `data/archive/RRRR-MM.json` — miesięczne archiwum dostarczonych artykułów; od v38 z hasłami glosariusza (`terms`), od v39 z modelem korekty językowej (`proofread`, pusty tekst = bez korekty).
 - `data/last_digest.json`, `data/last_top.json` — znaczniki ostatniej prasówki i zestawień.
 - `data/tops/RRRR-Www.json`, `data/tops/RRRR-MM.json` — wysłane zestawienia tygodniowe i miesięczne z historiami wydarzeń (od v38; materiał dla mostu do CyberSec Mozaika); od v55 każda sprawa ma `timeline` (wszystkie artykuły od najstarszego) i `terms` (`H###`).
-- `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (plik-matka v105, 6 kolumn). Eksportuje go prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
+- `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (6 kolumn; wersja pliku-matki w nagłówku pliku). Eksportuje go prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
 - `data/styl_unikaj.csv` — lista stylu: kalki i anglicyzmy z propozycjami, edytowana ręcznie (`*` = dowolna końcówka).
 - `data/reguly_jezyka.md` — Reguły języka Prasówki, edytowane przez JW: sekcja „Nakazy dla modeli” trafia do promptów (od v46).
 - `data/slowa_angielskie_ok.csv` — angielskie słowa, które mogą zostać w streszczeniach bez przekładu, edytowane ręcznie (`*` = dowolna końcówka; od v42).
@@ -233,7 +234,7 @@ Kontrola słów potrzebuje Morfeusza 2 (`pip install morfeusz2`; workflow instal
 
 Dokumentacja jest prowadzona po angielsku i po polsku; każda zmiana techniczna trafia do obu wersji README i do pliku [CHANGELOG_PL_EN.md](CHANGELOG_PL_EN.md).
 
-**Karton Prasówki** (`docs/karton.html`) to interaktywna mapa prasówki. Od v41 każda wersja aktualizuje go w tej samej rundzie (zasada 9 ekosystemu „Karton zawsze aktualny”): znaczniki `prasowka-wersja` i `plik-matka-wersja`, widoczny stan i liczbę testów. `src/test_v41.py` zapala się na czerwono, gdy Karton nie zgadza się z changelogiem, mirrorem albo liczbą testów.
+**Karton Prasówki** (`docs/karton.html`) to interaktywna mapa prasówki. Od v41 każda wersja aktualizuje go w tej samej rundzie (zasada 9 ekosystemu „Karton zawsze aktualny”): znacznik `prasowka-wersja`, widoczny stan i liczbę testów. Od v57 pokazuje tylko własną wersję Prasówki; wersje pliku-matki i Mostu są w Raporcie Mostu. `src/test_v41.py` zapala się na czerwono, gdy Karton nie zgadza się z changelogiem albo liczbą testów.
 
 ## Licencja słowniczka
 

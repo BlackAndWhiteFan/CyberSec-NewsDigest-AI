@@ -58,6 +58,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 40 | A hint for the corrector: calques and anglicisms from the style list reach the language correction as hints (v54) | completed; verified by unit tests |
 | 41 | Timeline: every case in `data/tops/` has a timeline of its articles (`timeline`) and its glossary entries (`terms`) for the bridge (v55) | completed; verified by unit tests |
 | 42 | Separate CVEs: a title that names CVE ids decides the case on its own, so "see also" CVEs no longer join different vulnerabilities (v56) | completed; verified by unit tests |
+| 43 | Own version: the Karton shows only the digest's version; mother workbook and bridge versions are in the Bridge Report (v57) | completed; verified by unit tests |
 
 ## Current Implementation
 
@@ -199,7 +200,7 @@ Data and tools:
 - `data/archive/YYYY-MM.json` — monthly archive of delivered articles; since v38 with glossary entries (`terms`), since v39 with the language correction model (`proofread`, empty text = no correction).
 - `data/last_digest.json`, `data/last_top.json` — markers of the last digest and tops.
 - `data/tops/YYYY-Www.json`, `data/tops/YYYY-MM.json` — delivered weekly and monthly tops with their event stories (since v38; material for the bridge to CyberSec Mozaika); since v55 each case has `timeline` (all articles, oldest first) and `terms` (`H###`).
-- `data/glosariusz_mirror.csv` — mirror of the CyberSec Mozaika glossary (mother workbook v105, six columns). Exported by the private bridge repository `cybersec-most` (since v38; before that by `tools/eksport_mirrora.py` in this repository).
+- `data/glosariusz_mirror.csv` — mirror of the CyberSec Mozaika glossary (six columns; the mother workbook version is in the file header). Exported by the private bridge repository `cybersec-most` (since v38; before that by `tools/eksport_mirrora.py` in this repository).
 - `data/styl_unikaj.csv` — style list: calques and anglicisms with suggestions, edited by hand (`*` = any ending).
 - `data/reguly_jezyka.md` — Prasówka language rules, edited by JW: the section "Nakazy dla modeli" goes to the prompts (since v46).
 - `data/slowa_angielskie_ok.csv` — English words that may stay untranslated in summaries, edited by hand (`*` = any ending; since v42).
@@ -233,7 +234,7 @@ The word checks need Morfeusz 2 (`pip install morfeusz2`; the workflows install 
 
 The documentation is kept in English and Polish; every technical change is reflected in both README versions and in [CHANGELOG_PL_EN.md](CHANGELOG_PL_EN.md).
 
-**Karton Prasówki** (`docs/karton.html`) is the interactive map of the digest. Since v41 every version updates it in the same round (ecosystem rule 9 "Karton always up to date"): the markers `prasowka-wersja` and `plik-matka-wersja`, the visible state and the test count. `src/test_v41.py` turns red when the Karton is out of step with the changelog, the mirror or the test suite.
+**Karton Prasówki** (`docs/karton.html`) is the interactive map of the digest. Since v41 every version updates it in the same round (ecosystem rule 9 "Karton always up to date"): the marker `prasowka-wersja`, the visible state and the test count. Since v57 it shows only the digest's own version; the mother workbook and bridge versions are in the Bridge Report. `src/test_v41.py` turns red when the Karton is out of step with the changelog or the test suite.
 
 ## Glossary licence
 

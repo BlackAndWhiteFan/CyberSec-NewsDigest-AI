@@ -24,6 +24,32 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v57 · Własna wersja --- 05.12.2026
+
+**Karton Prasówki pokazuje tylko wersję Prasówki.**
+
+Powód: decyzja autora z 29.11.2026 (Partytura 12 Mostu, plan Mostu:
+„Kartony i kontrakty”), zasada 9 ekosystemu w README Mostu §6.8: „Karton
+pokazuje przepływy, raport pokazuje wersje, strażnik pokazuje kontrakty”.
+Wersje Mozaiki i Mostu są w nagłówku Raportu Mostu, czytane ze źródła, a
+zgodność danych sprawdza Strażnik kontraktów Mostu.
+
+Zmiany:
+
+- **Karton** (`docs/karton.html`): bez znacznika `plik-matka-wersja` i bez
+  „mirror plik-matka vNNN” w widocznym stanie i w opisach. Przepływy całego
+  ekosystemu (Mozaika → mirror → Prasówka → Most) zostają.
+- **Strażnik Kartonu** (`src/test_v41.py`): pilnuje tylko własnej wersji i
+  liczby testów; sprawdza też, że znacznika pliku-matki już nie ma. Krok K5
+  (nowy mirror do Prasówki) nie musi już ruszać Kartonu.
+- **README**: bez numeru pliku-matki przy mirrorze (wersja jest w
+  nagłówku pliku); opis Kartonu zaktualizowany.
+- **Testy**: razem 521 (jeden test porównania z mirrorem usunięty).
+
+Zmienione pliki: `docs/karton.html`, `src/test_v41.py`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v56 · Osobne CVE --- 29.11.2026
 
 **Tytuł z numerem CVE sam decyduje o sprawie; CVE z linków „zobacz też”
@@ -2849,6 +2875,32 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v57 · Own version --- 2026-12-05
+
+**The Karton Prasówki shows only the digest's own version.**
+
+Reason: author decision of 29 Nov 2026 (bridge Partytura 12, bridge plan
+"Kartons and contracts"), ecosystem rule 9 in the bridge README §6.8: "the
+Karton shows flows, the report shows versions, the guard shows contracts".
+Mozaika and bridge versions are in the Bridge Report header, read from the
+source; data agreement is checked by the bridge's contract guard.
+
+Changes:
+
+- **Karton** (`docs/karton.html`): no `plik-matka-wersja` marker and no
+  "mirror plik-matka vNNN" in the visible state or descriptions. Flows of
+  the whole ecosystem stay.
+- **Karton guard** (`src/test_v41.py`): checks only the own version and the
+  test count, and that the mother workbook marker is gone. Step K5 (new
+  mirror for the digest) no longer touches the Karton.
+- **READMEs**: no mother workbook number next to the mirror (it is in the
+  file header); Karton description updated.
+- **Tests**: 521 in total (the mirror comparison test removed).
+
+Changed files: `docs/karton.html`, `src/test_v41.py`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

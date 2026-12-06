@@ -20,7 +20,9 @@ A note is a small dict with "type":
 The first three come from the first AI draft and get "fixed_by": "ai" (the
 AI correction removed the problem), "code" (code removed the sentence),
 "remains" (still in the delivered summary; only calques can stay) or
-"dropped" (the summary was dropped). Notes describe AI output only; they
+"dropped" (the summary was dropped). Since v60 a "remains" note that the
+language correction removed becomes "ai" too (the corrector is an AI model;
+the value set read by the bridge stays the same). Notes describe AI output only; they
 never change the summary and never write to the glossary.
 """
 
@@ -61,6 +63,18 @@ def settle(notes, final_text, path):
             note["fixed_by"] = "remains"
         else:
             note["fixed_by"] = path
+
+    return notes
+
+
+def after_proofreading(notes, final_text):
+    """v60: a note that "remains" after the draft but is gone from the text the
+    language correction accepted gets "fixed_by": "ai" (Report W48
+    counted "nieautoryzowanemu atakującemu" of 26 and 28.11 as left in the
+    digest, although the corrector had already replaced it)."""
+    for note in notes:
+        if note.get("fixed_by") == "remains" and note.get("used", "").lower() not in final_text.lower():
+            note["fixed_by"] = "ai"
 
     return notes
 

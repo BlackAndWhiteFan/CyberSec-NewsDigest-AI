@@ -597,6 +597,10 @@ def quality_problems(text, source=None, soft=True):
         problems.extend(readability_problems(text))
         # v46: Morfeusz 2 grammar checks (numerals, product names, genders).
         problems.extend(grammar_problems(text))
+        # v60: an observer named as the perpetrator ("grupa GreyNoise").
+        from roles import role_problems
+
+        problems.extend(role_problems(text))
 
     if looks_english(text):
         problems.append("streszczenie nie jest po polsku – napisz je po polsku")

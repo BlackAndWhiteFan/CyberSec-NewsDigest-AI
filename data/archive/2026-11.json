@@ -2521,14 +2521,14 @@
         "used": "eksploatacją",
         "form": "eksploatacj*",
         "suggestion": "wykorzystanie (luki)",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "style",
         "used": "kompromisem",
         "form": "kompromis*",
         "suggestion": "włamanie, przejęcie",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -5005,7 +5005,7 @@
         "used": "emergency",
         "form": "emergency",
         "suggestion": "awaryjny",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "autofix",
@@ -5255,7 +5255,7 @@
         "used": "AI-napędzany",
         "form": "AI-napędzan*",
         "suggestion": "oparty na AI",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "style",
@@ -5758,7 +5758,7 @@
         "used": "nieautoryzowanemu atakującemu",
         "form": "nieautoryzowan* atakując*",
         "suggestion": "atakujący bez uwierzytelnienia, niezalogowany atakujący",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -5805,7 +5805,7 @@
         "used": "zero-dayów",
         "form": "zero-dayów",
         "suggestion": "luk zero-day",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -6871,7 +6871,7 @@
         "used": "eksploatacji",
         "form": "eksploatacj*",
         "suggestion": "wykorzystanie (luki)",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -8472,7 +8472,7 @@
         "used": "skompromitowany",
         "form": "skompromitowa*",
         "suggestion": "przejęty, zaatakowany",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -8718,7 +8718,7 @@
         "used": "nieautoryzowanemu atakującemu",
         "form": "nieautoryzowan* atakując*",
         "suggestion": "atakujący bez uwierzytelnienia, niezalogowany atakujący",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",
@@ -8765,7 +8765,7 @@
         "used": "eksploatowana",
         "form": "eksploatowa*",
         "suggestion": "wykorzystywał, wykorzystywano",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",

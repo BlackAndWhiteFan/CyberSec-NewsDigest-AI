@@ -1,0 +1,30 @@
+# Role nazw w streszczeniach Prasówki (v60, kontrola „kto co zrobił”): firmy i zespoły, które opisują,
+# obserwują albo łatają ataki – nie są sprawcami. Uzupełnia data/nazwy_wlasne.csv z mirrora pojęciowego Mozaiki.
+nazwa;typ
+GreyNoise;firma obserwująca skany
+Check Point;firma bezpieczeństwa
+Check Point Research;zespół badaczy
+Kaspersky;firma bezpieczeństwa
+ESET;firma bezpieczeństwa
+Sophos;firma bezpieczeństwa
+CrowdStrike;firma bezpieczeństwa
+SentinelOne;firma bezpieczeństwa
+Palo Alto Networks;firma bezpieczeństwa
+Unit 42;zespół badaczy
+Cisco Talos;zespół badaczy
+Talos;zespół badaczy
+Proofpoint;firma bezpieczeństwa
+Trend Micro;firma bezpieczeństwa
+Recorded Future;firma bezpieczeństwa
+Insikt Group;zespół badaczy
+Wiz;firma bezpieczeństwa
+Huntress;firma bezpieczeństwa
+Rapid7;firma bezpieczeństwa
+Tenable;firma bezpieczeństwa
+Qualys;firma bezpieczeństwa
+Shadowserver;organizacja badawcza
+Microsoft Threat Intelligence;zespół badaczy
+Google Threat Intelligence Group;zespół badaczy
+Bitdefender;firma bezpieczeństwa
+Symantec;firma bezpieczeństwa
+Elastic Security Labs;zespół badaczy

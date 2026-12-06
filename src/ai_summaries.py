@@ -37,7 +37,7 @@ from polish_words import english_leftovers, grammar_problems, invented_words
 from language_rules import prompt_rules
 from languagetool import grammar_hints
 from glossary import autofix, convention_violations, is_acronym, prompt_glossary
-from language_notes import findings, log_line, settle, unique
+from language_notes import after_proofreading, findings, log_line, settle, unique
 from summary_quality import (
     STYLE_RULES,
     fix_sentence_case,
@@ -842,6 +842,11 @@ def proofread_summaries(articles, providers, environ, opener=urllib.request.urlo
         # stayed, because the corrector never saw them).
         hints.setdefault(index, []).extend(style_problems(article["summary"]))
 
+        # v60: an observer named as the perpetrator goes to the corrector too.
+        from roles import role_problems
+
+        hints.setdefault(index, []).extend(role_problems(article["summary"]))
+
         if not hints[index]:
             del hints[index]
     items = []
@@ -889,7 +894,7 @@ def proofread_summaries(articles, providers, environ, opener=urllib.request.urlo
         ):
             article["summary"] = new
             # v32: the change is kept for the reports to Mozaika.
-            article["language"] = unique(article.get("language", []) + changes.get(number, []) + [
+            article["language"] = unique(after_proofreading(article.get("language", []), new) + changes.get(number, []) + [
                 {"type": "proofreading", "before": old, "after": new, "model": models[number]}
             ])
             changed += 1

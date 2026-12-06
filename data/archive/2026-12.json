@@ -85,7 +85,7 @@
         "used": "eksploatacji",
         "form": "eksploatacj*",
         "suggestion": "wykorzystanie (luki)",
-        "fixed_by": "remains"
+        "fixed_by": "ai"
       },
       {
         "type": "proofreading",

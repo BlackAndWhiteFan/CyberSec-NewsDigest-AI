@@ -24,6 +24,45 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v60 · Kto co zrobił --- 06.12.2026
+
+**Firma, która obserwuje albo opisuje atak, nie zostaje w streszczeniu
+jego sprawcą; dziennik języka liczy kalki poprawione przez korektor.**
+
+Powód: plan Mostu (cybersec-most) – PW4 · Kontrola „kto co zrobił” (List
+45) ze słownikiem ról z nazw własnych (List 57). 25.11 streszczenie
+SecurityWeek mówiło o kampanii „prowadzonej przez grupę GreyNoise Threat
+13” – GreyNoise to firma obserwująca skany. Drugi punkt planu: Raport W48
+pokazał „nieautoryzowanemu atakującemu” (26.11, 28.11) jako kalkę, która
+przeszła do prasówki, choć korektor już ją zamienił na „atakującemu bez
+uwierzytelnienia” – dziennik nie odnotowywał poprawek korektora.
+
+Zmiany:
+
+- **Kontrola ról** (`src/roles.py`): nazwa firmy, zespołu badaczy albo
+  serwisu po słowach „grupa”, „gang”, „sprawca”, „hakerzy” itp. (także z
+  przymiotnikiem: „grupa hakerska Mandiant”) to problem miękki: model
+  piszący i korektor dostają prośbę o poprawkę. Nazwy i typy z
+  `data/nazwy_wlasne.csv` (mirror pojęciowy Mozaiki) oraz nowej listy
+  Prasówki `data/role_nazw.csv` (27 firm i zespołów: GreyNoise, Check
+  Point, Mandiant, Unit 42, Talos, Insikt Group…). „Według GreyNoise
+  grupa X…” i „Hakerzy zaatakowali Check Point” przechodzą. Na całym
+  archiwum kontrola łapie tylko przypadek GreyNoise.
+- **Dziennik języka** (`src/language_notes.py`): uwaga z wynikiem
+  „remains”, której nie ma już w tekście po przyjętej korekcie, dostaje
+  „ai” (korektor to model AI; zestaw wartości czytany przez Most bez
+  zmian). W archiwum poprawione 11 takich uwag (10 z listopada, 1 z
+  grudnia).
+- **Karton Prasówki** odświeżony do v60. **Testy**: `src/test_v60.py`;
+  razem 539.
+
+Zmienione pliki: `src/roles.py` (nowy), `src/summary_quality.py`,
+`src/ai_summaries.py`, `src/language_notes.py`, `data/role_nazw.csv`
+(nowy), `data/archive/2026-11.json`, `data/archive/2026-12.json`,
+`src/test_v60.py` (nowy), `docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v59 · Mapa pojęć --- 06.12.2026
 
 **Top 5 tygodnia i top 10 miesiąca mają przy każdej sprawie linijkę z
@@ -2942,6 +2981,41 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v60 · Who did what --- 2026-12-06
+
+**A company that observes or reports an attack is no longer named its
+perpetrator; the language log counts calques fixed by the corrector.**
+
+Reason: the bridge plan (cybersec-most) – PW4 · who-did-what check
+(Letter 45) with a role dictionary from proper names (Letter 57). On 25
+Nov a SecurityWeek summary said a campaign was "run by the GreyNoise
+Threat 13 group" – GreyNoise is the company that watches scans. Second
+plan item: Report W48 showed "nieautoryzowanemu atakującemu" (26 and 28
+Nov) as a calque that reached the digest, although the corrector had
+already replaced it – the log did not record corrector fixes.
+
+Changes:
+
+- **Role check** (`src/roles.py`): the name of a firm, research team or
+  service after "grupa", "gang", "sprawca", "hakerzy" and similar (also
+  with an adjective) is a soft problem: the writer and the corrector are
+  asked to fix it. Names and types from `data/nazwy_wlasne.csv` (Mozaika
+  concept mirror) and the digest's new list `data/role_nazw.csv` (27 firms
+  and teams). On the whole archive the check finds only the GreyNoise case.
+- **Language log** (`src/language_notes.py`): a "remains" note that is gone
+  from the text after an accepted correction gets "ai" (the corrector is an
+  AI model; the value set read by the bridge is unchanged). 11 such notes
+  corrected in the archive.
+- **Karton Prasówki** refreshed to v60. **Tests**: `src/test_v60.py`; 539
+  in total.
+
+Changed files: `src/roles.py` (new), `src/summary_quality.py`,
+`src/ai_summaries.py`, `src/language_notes.py`, `data/role_nazw.csv` (new),
+`data/archive/2026-11.json`, `data/archive/2026-12.json`, `src/test_v60.py`
+(new), `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

@@ -61,6 +61,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 43 | Własna wersja: Karton pokazuje tylko wersję Prasówki; wersje pliku-matki i Mostu są w Raporcie Mostu (v57) | zakończony; zweryfikowany testami jednostkowymi |
 | 44 | Głos wielu serwisów: sprawa opisana jednego dnia przez co najmniej 3 serwisy przechodzi dobór; zalecenia agencji i kryptografia postkwantowa mają własną kategorię (v58) | zakończony; zweryfikowany testami jednostkowymi |
 | 45 | Mapa pojęć: zestawienia pokazują przy każdej sprawie kategorię, krok Unified Kill Chain i typ CWE z mirrora pojęciowego CyberSec Mozaika (v59) | zakończony; zweryfikowany testami jednostkowymi |
+| 46 | Kto co zrobił: firma, która obserwuje albo opisuje atak, nie zostaje sprawcą; dziennik języka liczy kalki poprawione przez korektor (v60) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

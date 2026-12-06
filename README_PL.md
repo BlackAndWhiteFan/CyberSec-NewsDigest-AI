@@ -59,6 +59,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 41 | Oś czasu: każda sprawa w `data/tops/` ma oś czasu artykułów (`timeline`) i hasła glosariusza (`terms`) dla Mostu (v55) | zakończony; zweryfikowany testami jednostkowymi |
 | 42 | Osobne CVE: tytuł z numerem CVE sam decyduje o sprawie, więc CVE z linków „zobacz też” nie sklejają różnych luk (v56) | zakończony; zweryfikowany testami jednostkowymi |
 | 43 | Własna wersja: Karton pokazuje tylko wersję Prasówki; wersje pliku-matki i Mostu są w Raporcie Mostu (v57) | zakończony; zweryfikowany testami jednostkowymi |
+| 44 | Głos wielu serwisów: sprawa opisana jednego dnia przez co najmniej 3 serwisy przechodzi dobór; zalecenia agencji i kryptografia postkwantowa mają własną kategorię (v58) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

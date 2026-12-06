@@ -24,6 +24,39 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v58 · Głos wielu serwisów --- 06.12.2026
+
+**Sprawa opisana tego samego dnia przez co najmniej 3 serwisy trafia do
+doboru nawet bez słów kluczowych; zalecenia agencji i kryptografia
+postkwantowa mają własną kategorię.**
+
+Powód: 3–4.12.2026 cztery serwisy (CyberDefence24, The Hacker News, The
+Record, SecurityWeek) opisały ostrzeżenie NSA i CISA oraz wspólny apel
+Amazona, Anthropic, Apple, Google, Microsoftu, OpenAI i innych o szybkie
+przejście na kryptografię postkwantową. Wszystkie cztery dostały 0
+punktów (próg: 2) i żaden nie trafił do prasówki – kod znał tylko słowa o
+lukach, atakach, wyciekach i KEV.
+
+Zmiany:
+
+- **Szerokie pokrycie** (`src/article_selection.py`, `widely_covered`):
+  artykuł, którego sprawę tego samego dnia opisują co najmniej 3 różne
+  serwisy (tytuły porównywane jak w grupowaniu), przechodzi próg. Log:
+  `SZEROKO OPISANE`. Na archiwum listopada reguła dodałaby tylko duże
+  sprawy (GPT-6 Cyber, krytyczna luka Apache HTTP/2, ScreenConnect,
+  Optimizely), bez śmieci.
+- **Kategoria „guidance”** (+2 punkty): „post-quantum”,
+  „quantum-resistant”, „postkwantowa”, „CNSA” oraz tytuły, w których
+  agencja (CISA, NSA, FBI, NCSC, ENISA, NASK, CERT, CSIRT) ostrzega, wzywa
+  albo wydaje zalecenia.
+- **Karton Prasówki** odświeżony do v58. **Testy**: `src/test_v58.py`;
+  razem 527.
+
+Zmienione pliki: `src/article_selection.py`, `src/test_v58.py` (nowy),
+`docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v57 · Własna wersja --- 05.12.2026
 
 **Karton Prasówki pokazuje tylko wersję Prasówki.**
@@ -2875,6 +2908,37 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v58 · The voice of many services --- 2026-12-06
+
+**A story covered on the same day by at least 3 services reaches the
+selection even without keywords; agency guidance and post-quantum
+cryptography get their own category.**
+
+Reason: on 3–4 Dec 2026 four services (CyberDefence24, The Hacker News,
+The Record, SecurityWeek) covered the NSA and CISA warning and the joint
+call of Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others to
+move quickly to post-quantum cryptography. All four scored 0 (threshold:
+2) and none reached the digest – the code knew only words about
+vulnerabilities, attacks, leaks and KEV.
+
+Changes:
+
+- **Wide coverage** (`src/article_selection.py`, `widely_covered`): an
+  article whose story at least 3 different services cover on the same day
+  (titles compared as in grouping) passes the threshold. Log: `SZEROKO
+  OPISANE`. On the November archive the rule would add only big stories
+  (GPT-6 Cyber, critical Apache HTTP/2 flaw, ScreenConnect, Optimizely).
+- **"guidance" category** (+2 points): "post-quantum", "quantum-resistant",
+  "postkwantowa", "CNSA" and titles in which an agency (CISA, NSA, FBI,
+  NCSC, ENISA, NASK, CERT, CSIRT) warns, urges or issues guidance.
+- **Karton Prasówki** refreshed to v58. **Tests**: `src/test_v58.py`; 527
+  in total.
+
+Changed files: `src/article_selection.py`, `src/test_v58.py` (new),
+`docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

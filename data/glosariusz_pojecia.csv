@@ -1,0 +1,750 @@
+# Mirror pojęciowy CyberSec Mozaika · plik-matka v107 · 2026-12-05 · CC BY-NC-ND 4.0 · © Jan Wolski.
+id;kategoria;etap_ukc;technika_mitre;cwe;ciag
+H001;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;Z1
+H002;Złośliwe oprogramowanie;;;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
+H003;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;Z1
+H004;Złośliwe oprogramowanie;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);T1583.005 – Acquire Infrastructure: Botnet;;Z1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H005;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1657 – Financial Theft;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
+H006;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H007;Złośliwe oprogramowanie;;;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
+H008;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1056.001 – Input Capture: Keylogging;;Z1
+H009;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1496 – Resource Hijacking;;Z1
+H010;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H011;Złośliwe oprogramowanie;I (Wejście) · 2 – Uzbrojenie (Weaponization);T1588.001 – Obtain Capabilities: Malware;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
+H012;Złośliwe oprogramowanie;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;Z1
+H013;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1448 – Carrier Billing Fraud;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: eksfiltracja, wykradanie danych)
+H014;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
+H015;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1486 – Data Encrypted for Impact;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U10 – Robak ransomware przez lukę SMB (WannaCry)
+H016;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;Z1, U10 – Robak ransomware przez lukę SMB (WannaCry)
+H017;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1014 – Rootkit;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H018;Złośliwe oprogramowanie;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;Z1
+H019;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U7 – Od dostawcy do terminali płatniczych (Target)
+H020;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H021;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;Z1
+H022;Złośliwe oprogramowanie;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H023;Złośliwe oprogramowanie;I (Wejście) · 6 – Utrwalenie (Persistence);;CWE-506: Embedded Malicious Code;Z1 – Zoo złośliwego oprogramowania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H024;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H025;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;Z1
+H026;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1027 – Obfuscated Files or Information;;L1
+H027;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
+H028;Złośliwe oprogramowanie;;;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H029;Złośliwe oprogramowanie;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1176 – Browser Extensions;;A6
+H030;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1189 – Drive-by Compromise;;S3
+H031;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1204 – User Execution;;S1
+H032;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H033;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H034;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H035;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566.002 – Phishing: Spearphishing Link;;S1
+H036;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H037;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H038;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1566.001 – Phishing: Spearphishing Attachment;;A2 – Phishing krok po kroku, U1 – Kill chain ransomware (LockBit 3.0)
+H039;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H040;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H041;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1656 – Impersonation;;A2 – Phishing krok po kroku
+H042;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;A2 – Phishing krok po kroku, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD)
+H043;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566.004 – Phishing: Spearphishing Voice;;S1, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H044;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S1
+H045;Socjotechnika i oszustwa;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1557 – Adversary-in-the-Middle;;A2 – Phishing krok po kroku
+H046;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;S1
+H047;Socjotechnika i oszustwa;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;→ A2 – Phishing krok po kroku (najbliżej: SPF)
+H048;Socjotechnika i oszustwa;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;S3
+H049;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1656 – Impersonation;;S1
+H050;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1656 – Impersonation;;S1
+H051;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S1
+H052;Socjotechnika i oszustwa;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;S3
+H053;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S1
+H054;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1660 – Phishing (Mobile);;S1
+H055;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H056;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ A2 – Phishing krok po kroku (najbliżej: symulacja phishingu)
+H057;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1583.001 – Acquire Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H058;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S3
+H059;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);;;S1
+H060;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;S1
+H061;Socjotechnika i oszustwa;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1451 – SIM Card Swap;;S2
+H062;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1583.008 – Acquire Infrastructure: Malvertising;;S3
+H063;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195 – Supply Chain Compromise;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, G2 – Dostawcy i łańcuch dostaw, U4 – Atak na łańcuch dostaw (SolarWinds), U7 – Od dostawcy do terminali płatniczych (Target), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H064;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-611: XXE;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: IDOR (niezabezpieczone odwołanie do obiektu))
+H065;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: RCE (zdalne wykonanie kodu))
+H066;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-352: CSRF;W2 – Kontrola dostępu w aplikacjach
+H067;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-918: SSRF;W2 – Kontrola dostępu w aplikacjach
+H068;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-502: Deserialization of Untrusted Data;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: IDOR (niezabezpieczone odwołanie do obiektu))
+H069;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-434: Unrestricted File Upload;U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H070;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-284: Improper Access Control;W2 – Kontrola dostępu w aplikacjach
+H071;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-639: Authorization Bypass (IDOR);W2 – Kontrola dostępu w aplikacjach
+H072;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-601: Open Redirect;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
+H073;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: dependency confusion (pomylenie zależności))
+H074;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H075;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-22: Path Traversal;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: Broken Access Control (nieprawidłowa kontrola dostępu))
+H076;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-1021: Clickjacking (UI Layers);→ W2 – Kontrola dostępu w aplikacjach (najbliżej: CSRF (fałszowanie żądań między witrynami))
+H077;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: SSRF (fałszowanie żądań po stronie serwera))
+H078;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-444: HTTP Request Smuggling;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: SSRF (fałszowanie żądań po stronie serwera))
+H079;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: walidacja danych wejściowych)
+H080;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-120: Classic Buffer Overflow;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: podpisywanie kodu)
+H081;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-362: Race Condition;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: walidacja danych wejściowych)
+H082;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-98: PHP File Inclusion;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
+H083;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1055.001 – Process Injection: Dynamic-link Library Injection;;L2
+H084;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;CWE-117: Log Injection;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
+H085;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1055 – Process Injection;;L2
+H086;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-78: OS Command Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H087;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-1427: LLM Prompt Injection;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H088;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-89: SQL Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, N1 – Model OSI: mapa, na której dzieje się atak, U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H089;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-79: XSS;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H090;Ataki na aplikacje i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;CWE-94: Code Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax), U10 – Robak ransomware przez lukę SMB (WannaCry)
+H091;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U4 – Atak na łańcuch dostaw (SolarWinds), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H092;Techniki ataku: sieć, hasła, fizyczne;;;;A6
+H093;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;A6
+H094;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110 – Brute Force;CWE-307: Excessive Authentication Attempts;T1
+H095;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498 – Network Denial of Service;CWE-400: Uncontrolled Resource Consumption;P1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H096;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
+H097;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1499 – Endpoint Denial of Service;CWE-400: Uncontrolled Resource Consumption;P1
+H098;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: ARP spoofing / ARP poisoning (zatruwanie ARP))
+H099;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: typosquatting (domeny z literówką))
+H100;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;CWE-203: Observable Discrepancy (side channel);→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: eksfiltracja, wykradanie danych)
+H101;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H102;Techniki ataku: sieć, hasła, fizyczne;;;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: ARP spoofing / ARP poisoning (zatruwanie ARP))
+H103;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-323: Reusing a Nonce/Key Pair;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: ARP spoofing / ARP poisoning (zatruwanie ARP))
+H104;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1562.010 – Impair Defenses: Downgrade Attack;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: SSL stripping (usuwanie szyfrowania))
+H105;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A6
+H106;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: podsłuch (podsłuch łącza))
+H107;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T2
+H108;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.002 – Password Cracking;;T1
+H109;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498.002 – Reflection Amplification;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS / NTP / ICMP amplification (wzmocniony DDoS))
+H110;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1557 – Adversary-in-the-Middle;;A6
+H111;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: Golden Ticket (złoty bilet))
+H112;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
+H113;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS spoofing / cache poisoning (zatruwanie pamięci DNS))
+H114;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H115;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;N1 – Model OSI: mapa, na której dzieje się atak
+H116;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A6
+H117;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);T1593.002 – Search Open Websites/Domains: Search Engines;;S3
+H118;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
+H119;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 2 – Uzbrojenie (Weaponization);;;A1 – Anatomia ataku: od rozpoznania do celu
+H120;Techniki ataku: sieć, hasła, fizyczne;;;;A1 – Anatomia ataku: od rozpoznania do celu
+H121;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1565 – Data Manipulation;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: eksfiltracja, wykradanie danych)
+H122;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;P1
+H123;Techniki ataku: sieć, hasła, fizyczne;;;;A6
+H124;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;L1
+H125;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: eksfiltracja, wykradanie danych)
+H126;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A6 – Włamanie bez malware: tożsamość, MITM i zdalny dostęp, U3 – Od rozpoznania do RCE (Log4Shell)
+H127;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;T2, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H128;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1040 – Network Sniffing;;N1 – Model OSI: mapa, na której dzieje się atak
+H129;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1584.001 – Compromise Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H130;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A2 – Phishing krok po kroku
+H131;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);T1584.001 – Compromise Infrastructure: Domains;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS spoofing / cache poisoning (zatruwanie pamięci DNS))
+H132;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 9 – Pivot / przeskok (Pivoting);;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: MAC flooding (zalewanie przełącznika))
+H133;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu
+H134;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.003 – Password Spraying;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H135;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H136;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);T1595 – Active Scanning;;A1 – Anatomia ataku: od rozpoznania do celu, U3 – Od rozpoznania do RCE (Log4Shell)
+H137;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: eksfiltracja, wykradanie danych)
+H138;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N1 – Model OSI: mapa, na której dzieje się atak
+H139;Techniki ataku: sieć, hasła, fizyczne;;;;K1
+H140;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.004 – Credential Stuffing;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H141;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498.002 – Reflection Amplification;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H142;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
+H143;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498.001 – Direct Network Flood;;N1 – Model OSI: mapa, na której dzieje się atak
+H144;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498.001 – Direct Network Flood;;P1
+H145;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N1 – Model OSI: mapa, na której dzieje się atak
+H146;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1557.002 – Adversary-in-the-Middle: ARP Cache Poisoning;;N1 – Model OSI: mapa, na której dzieje się atak
+H147;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H148;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U4 – Atak na łańcuch dostaw (SolarWinds), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H149;Podatności i ich obsługa;;;;X2 – Chmura i wirtualizacja
+H150;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H151;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H152;Podatności i ich obsługa;I (Wejście) · 2 – Uzbrojenie (Weaponization);;;V1
+H153;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;A1 – Anatomia ataku: od rozpoznania do celu, U1 – Kill chain ransomware (LockBit 3.0), U10 – Robak ransomware przez lukę SMB (WannaCry), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H154;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H155;Podatności i ich obsługa;;;;V1
+H156;Podatności i ich obsługa;;;;V1
+H157;Podatności i ich obsługa;;;;V1
+H158;Podatności i ich obsługa;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: CISA KEV (katalog luk wykorzystywanych w atakach))
+H159;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;V1 – Zarządzanie podatnościami: od katalogu słabości do zero-day, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H160;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;V1, U10 – Robak ransomware przez lukę SMB (WannaCry), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H161;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H162;Podatności i ich obsługa;;;;V1, U8 – Niezałatane RCE i wyciek danych (Equifax), U10 – Robak ransomware przez lukę SMB (WannaCry)
+H163;Podatności i ich obsługa;;;;V1
+H164;Podatności i ich obsługa;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H165;Podatności i ich obsługa;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: poprawka, łatka)
+H166;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H167;Podatności i ich obsługa;;;;X2 – Chmura i wirtualizacja
+H168;Podatności i ich obsługa;;;;V1
+H169;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H170;Tożsamość i uwierzytelnianie;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H171;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1557.001 – LLMNR/NBT-NS Poisoning and SMB Relay;;T2
+H172;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;W2 – Kontrola dostępu w aplikacjach
+H173;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
+H174;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: kontrola dostępu)
+H175;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku
+H176;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H177;Tożsamość i uwierzytelnianie;;;;T2
+H178;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
+H179;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T1
+H180;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: MAC (obowiązkowa kontrola dostępu))
+H181;Tożsamość i uwierzytelnianie;;;CWE-1392: Use of Default Credentials;T1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H182;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;CWE-269: Improper Privilege Management;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U3 – Od rozpoznania do RCE (Log4Shell)
+H183;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H184;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-1004: Cookie Without HttpOnly;W2 – Kontrola dostępu w aplikacjach
+H185;Tożsamość i uwierzytelnianie;;;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: Kerberoasting)
+H186;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1558.003 – Kerberoasting;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U2 – Od phishingu do domeny (AD)
+H187;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
+H188;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H189;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
+H190;Tożsamość i uwierzytelnianie;;;;T2
+H191;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H192;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H193;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H194;Tożsamość i uwierzytelnianie;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H195;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: IAM (zarządzanie tożsamością i dostępem))
+H196;Tożsamość i uwierzytelnianie;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H197;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T1
+H198;Tożsamość i uwierzytelnianie;;;;I3 – API i tożsamość w chmurze
+H199;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: potwierdzanie tożsamości)
+H200;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
+H201;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-384: Session Fixation;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
+H202;Tożsamość i uwierzytelnianie;;;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: OpenID Connect)
+H203;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H204;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H205;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H206;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
+H207;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H208;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H209;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
+H210;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T2
+H211;Tożsamość i uwierzytelnianie;;;;T2
+H212;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-916: Weak Password Hash;T1
+H213;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
+H214;Tożsamość i uwierzytelnianie;;;;T2
+H215;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: zasada najmniejszych uprawnień)
+H216;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H217;Tożsamość i uwierzytelnianie;;;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: stale credentials (porzucone poświadczenia))
+H218;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
+H219;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1558.002 – Silver Ticket (+ T1550.003 Pass the Ticket);;T2 – Active Directory od środka: bilety, przekaźniki, trwałość, U2 – Od phishingu do domeny (AD), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H220;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: kontrola dostępu)
+H221;Tożsamość i uwierzytelnianie;;;;T2
+H222;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T1
+H223;Tożsamość i uwierzytelnianie;;;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: Kerberoasting)
+H224;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: potwierdzanie tożsamości)
+H225;Tożsamość i uwierzytelnianie;;;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: SSO (pojedyncze logowanie))
+H226;Tożsamość i uwierzytelnianie;I (Wejście) · 6 – Utrwalenie (Persistence);;;T2
+H227;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;T2
+H228;Tożsamość i uwierzytelnianie;;;;T2
+H229;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H230;Tożsamość i uwierzytelnianie;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
+H231;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
+H232;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H233;Tożsamość i uwierzytelnianie;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
+H234;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;W2 – Kontrola dostępu w aplikacjach
+H235;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H236;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
+H237;Tożsamość i uwierzytelnianie;;;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: blokada konta)
+H238;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1187 – Forced Authentication;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: SAML)
+H239;Tożsamość i uwierzytelnianie;;;CWE-798: Hard-coded Credentials;T1
+H240;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I2 – Uprawnienia: modele i ich pielęgnacja
+H241;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;W2 – Kontrola dostępu w aplikacjach
+H242;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
+H243;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;F1 – Po co to wszystko: triada CIA i zabezpieczenia, I2 – Uprawnienia: modele i ich pielęgnacja
+H244;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: zasada najmniejszych uprawnień)
+H245;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1558.001 – Golden Ticket;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U2 – Od phishingu do domeny (AD)
+H246;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H247;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H248;Infrastruktura i obrona;;;;O4
+H249;Infrastruktura i obrona;;;;O5
+H250;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SOAR)
+H251;Infrastruktura i obrona;;;;O5
+H252;Infrastruktura i obrona;;;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: kwarantanna)
+H253;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
+H254;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;→ R1 – Odporność i ciągłość działania (najbliżej: wysoka dostępność / klastrowanie)
+H255;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H256;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;O4
+H257;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;S2
+H258;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;X2 – Chmura i wirtualizacja
+H259;Infrastruktura i obrona;;;;O6
+H260;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: threat intelligence, TI (rozpoznanie zagrożeń))
+H261;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ R1 – Odporność i ciągłość działania (najbliżej: DR (odtwarzanie po awarii))
+H262;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
+H263;Infrastruktura i obrona;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: inwentaryzacja zasobów)
+H264;Infrastruktura i obrona;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H265;Infrastruktura i obrona;;;CWE-532: Sensitive Info in Log File;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
+H266;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: firewall (zapora sieciowa))
+H267;Infrastruktura i obrona;;;;G2 – Dostawcy i łańcuch dostaw
+H268;Infrastruktura i obrona;;;;O6
+H269;Infrastruktura i obrona;;;;O4
+H270;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H271;Infrastruktura i obrona;;;;V1
+H272;Infrastruktura i obrona;;;;A5 – Ransomware od wejścia do odzyskania, O2 – Reagowanie na incydent: od wykrycia do wniosków
+H273;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H274;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H275;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H276;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: jump server, jump box (serwer przesiadkowy))
+H277;Infrastruktura i obrona;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H278;Infrastruktura i obrona;;;;P1
+H279;Infrastruktura i obrona;;;;O6
+H280;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H281;Infrastruktura i obrona;;;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: powiadamianie i zgłaszanie incydentu)
+H282;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: segmentacja sieci)
+H283;Infrastruktura i obrona;;;;O5
+H284;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;A5 – Ransomware od wejścia do odzyskania, R1 – Odporność i ciągłość działania, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H285;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SOAR)
+H286;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H287;Infrastruktura i obrona;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H288;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 6 – Utrwalenie (Persistence);;;O6
+H289;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: etapy reagowania na incydent)
+H290;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;O6
+H291;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;O5
+H292;Infrastruktura i obrona;;;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: etapy reagowania na incydent)
+H293;Infrastruktura i obrona;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H294;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
+H295;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;P1
+H296;Infrastruktura i obrona;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H297;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: zdarzenie / incydent bezpieczeństwa)
+H298;Infrastruktura i obrona;;;CWE-757: Algorithm Downgrade;→ R1 – Odporność i ciągłość działania (najbliżej: redundancja (nadmiarowość))
+H299;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji, O2 – Reagowanie na incydent: od wykrycia do wniosków
+H300;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H301;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;O5
+H302;Infrastruktura i obrona;;;;D2 – Prywatność i RODO w praktyce, O2 – Reagowanie na incydent: od wykrycia do wniosków
+H303;Infrastruktura i obrona;III (Działania na celu) · 18 – Realizacja celu (Objectives);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
+H304;Infrastruktura i obrona;;;;O5
+H305;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;O5
+H306;Infrastruktura i obrona;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1040 – Network Sniffing;;O5
+H307;Infrastruktura i obrona;;;;O6
+H308;Infrastruktura i obrona;;;;O4
+H309;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H310;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
+H311;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
+H312;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H313;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;O6
+H314;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
+H315;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;O5
+H316;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
+H317;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy, U7 – Od dostawcy do terminali płatniczych (Target)
+H318;Infrastruktura i obrona;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A1 – Anatomia ataku: od rozpoznania do celu, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H319;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: jump server, jump box (serwer przesiadkowy))
+H320;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
+H321;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);;;O5
+H322;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline)
+H323;Infrastruktura i obrona;II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);T1046 – Network Service Discovery;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U1 – Kill chain ransomware (LockBit 3.0), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H324;Infrastruktura i obrona;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: CVE)
+H325;Infrastruktura i obrona;III (Działania na celu) · 18 – Realizacja celu (Objectives);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
+H326;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H327;Infrastruktura i obrona;;;;L1
+H328;Infrastruktura i obrona;;;;O4
+H329;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
+H330;Infrastruktura i obrona;;;;O4
+H331;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;N2 – Obrona sieci: segmentacja i strefy, N5 – Flagi: od pakietu do alertu
+H332;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: IDS / IPS (system wykrywania / zapobiegania włamaniom))
+H333;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H334;Infrastruktura i obrona;;;;O6
+H335;Infrastruktura i obrona;;;;O4
+H336;Infrastruktura i obrona;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: IDS / IPS (system wykrywania / zapobiegania włamaniom))
+H337;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;U10 – Robak ransomware przez lukę SMB (WannaCry)
+H338;Infrastruktura i obrona;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: rozmieszczenie urządzeń i strefy bezpieczeństwa)
+H339;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;O6
+H340;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;L1
+H341;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H342;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: kwarantanna)
+H343;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: threat intelligence, TI (rozpoznanie zagrożeń))
+H344;Infrastruktura i obrona;;;;O4
+H345;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;O6
+H346;Infrastruktura i obrona;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: zabezpieczenie kompensujące)
+H347;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
+H348;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H349;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H350;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;N2 – Obrona sieci: segmentacja i strefy
+H351;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;N2 – Obrona sieci: segmentacja i strefy
+H352;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: firewall (zapora sieciowa))
+H353;Infrastruktura i obrona;;;;O4
+H354;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: IOC (wskaźnik włamania))
+H355;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
+H356;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;X2 – Chmura i wirtualizacja
+H357;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SOAR)
+H358;Infrastruktura i obrona;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);T1219 – Remote Access Software;;L1
+H359;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji, O2 – Reagowanie na incydent: od wykrycia do wniosków
+H360;Infrastruktura i obrona;;;;O4
+H361;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: NGFW (zapora nowej generacji))
+H362;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
+H363;Aktorzy i rynek przestępczy;;;;K1
+H364;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: OSINT (biały wywiad))
+H365;Aktorzy i rynek przestępczy;;;;A5 – Ransomware od wejścia do odzyskania
+H366;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: etapy reagowania na incydent)
+H367;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H368;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H369;Aktorzy i rynek przestępczy;;;;K1
+H370;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: etapy reagowania na incydent)
+H371;Aktorzy i rynek przestępczy;;;;K1, U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H372;Aktorzy i rynek przestępczy;;;;K1
+H373;Aktorzy i rynek przestępczy;;;;K1
+H374;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: kopia zapasowa)
+H375;Aktorzy i rynek przestępczy;;;;K1
+H376;Aktorzy i rynek przestępczy;;;;K1
+H377;Aktorzy i rynek przestępczy;;;;K1
+H378;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: etapy reagowania na incydent)
+H379;Aktorzy i rynek przestępczy;;;;K1
+H380;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: IAB (broker dostępu początkowego))
+H381;Aktorzy i rynek przestępczy;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1090.003 – Proxy: Multi-hop Proxy;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H382;Aktorzy i rynek przestępczy;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;A5 – Ransomware od wejścia do odzyskania, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H383;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H384;Aktorzy i rynek przestępczy;;;;O5
+H385;Aktorzy i rynek przestępczy;;;;K1
+H386;Aktorzy i rynek przestępczy;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H387;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
+H388;Aktorzy i rynek przestępczy;;;;K1
+H389;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H390;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H391;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: dyrektywa NIS2)
+H392;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawo do bycia zapomnianym / podmiot danych)
+H393;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H394;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H395;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H396;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawa osób w zakresie prywatności)
+H397;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
+H398;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H399;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H400;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: NDA (umowa o zachowaniu poufności))
+H401;Prawo, standardy i instytucje;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H402;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: dyrektywa NIS2)
+H403;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H404;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H405;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H406;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawo do bycia zapomnianym / podmiot danych)
+H407;Prawo, standardy i instytucje;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H408;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H409;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H410;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
+H411;Prawo, standardy i instytucje;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;D2 – Prywatność i RODO w praktyce
+H412;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H413;Prawo, standardy i instytucje;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: MSP (dostawca usług zarządzanych))
+H414;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H415;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: DPIA / PIA (ocena skutków dla ochrony danych))
+H416;Prawo, standardy i instytucje;;;;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H417;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H418;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: dyrektywa NIS2)
+H419;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: C-SCRM (zarządzanie ryzykiem w łańcuchu dostaw))
+H420;Prawo, standardy i instytucje;;;;V1
+H421;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H422;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H423;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: C-SCRM (zarządzanie ryzykiem w łańcuchu dostaw))
+H424;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: zgodność)
+H425;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
+H426;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: RODO)
+H427;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H428;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: RODO)
+H429;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: zgodność)
+H430;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawa osób w zakresie prywatności)
+H431;Prawo, standardy i instytucje;;;;G2 – Dostawcy i łańcuch dostaw
+H432;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H433;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H434;Prawo, standardy i instytucje;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H435;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H436;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: AI w operacjach bezpieczeństwa)
+H437;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H438;AI w cyberbezpieczeństwie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: manipulacja modelem i zatruwanie danych)
+H439;AI w cyberbezpieczeństwie;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S3
+H440;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: shadow AI)
+H441;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H442;AI w cyberbezpieczeństwie;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: shadow AI)
+H443;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H444;AI w cyberbezpieczeństwie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H445;AI w cyberbezpieczeństwie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: LLM (duży model językowy))
+H446;AI w cyberbezpieczeństwie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H447;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: AI w operacjach bezpieczeństwa)
+H448;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H449;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: jailbreak modelu AI)
+H450;AI w cyberbezpieczeństwie;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H451;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H452;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: model współdzielonej odpowiedzialności)
+H453;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 6 – Utrwalenie (Persistence);;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: kodowanie danych wyjściowych)
+H454;Aplikacje, wirtualizacja i kod;;;;I3 – API i tożsamość w chmurze
+H455;Aplikacje, wirtualizacja i kod;;;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H456;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H457;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: VM escape (ucieczka z maszyny wirtualnej))
+H458;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
+H459;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: IaaS (infrastruktura jako usługa))
+H460;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
+H461;Aplikacje, wirtualizacja i kod;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: WAF (zapora aplikacji webowych))
+H462;Aplikacje, wirtualizacja i kod;;;;I3 – API i tożsamość w chmurze
+H463;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ X2 – Chmura i wirtualizacja (najbliżej: błędna konfiguracja)
+H464;Aplikacje, wirtualizacja i kod;;;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
+H465;Aplikacje, wirtualizacja i kod;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: DAST (dynamiczne testowanie bezpieczeństwa))
+H466;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-116: Improper Output Encoding;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H467;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: hypervisor)
+H468;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H469;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: IaaS (infrastruktura jako usługa))
+H470;Aplikacje, wirtualizacja i kod;;;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: SCA (analiza składu oprogramowania))
+H471;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
+H472;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: publiczne repozytoria i publiczne zasobniki danych)
+H473;Aplikacje, wirtualizacja i kod;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;L2
+H474;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: IaaS (infrastruktura jako usługa))
+H475;Aplikacje, wirtualizacja i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H476;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);T1059.001 – Command and Scripting Interpreter: PowerShell;;L1
+H477;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);T1059.004 – Command and Scripting Interpreter: Unix Shell;CWE-78: OS Command Injection;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
+H478;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);T1059 – Command and Scripting Interpreter;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H479;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H480;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
+H481;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H482;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: SAST (statyczna analiza bezpieczeństwa kodu))
+H483;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H484;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: IaaS (infrastruktura jako usługa))
+H485;Aplikacje, wirtualizacja i kod;;;CWE-489: Active Debug Code;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: WAF (zapora aplikacji webowych))
+H486;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 9 – Pivot / przeskok (Pivoting);T1611 – Escape to Host;;X2 – Chmura i wirtualizacja
+H487;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H488;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: przetwarzanie w chmurze)
+H489;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-89: SQL Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H490;Aplikacje, wirtualizacja i kod;;;CWE-209: Error Message with Sensitive Info;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: zapytania parametryzowane)
+H491;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H492;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H493;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
+H494;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: 802.1X / EAP (uwierzytelnianie dostępu do sieci))
+H495;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: HTTPS/TLS)
+H496;Urządzenia, sieci i telekomunikacja;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H497;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: bezpieczne protokoły i porty)
+H498;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: bezpieczne protokoły i porty)
+H499;Urządzenia, sieci i telekomunikacja;;;;U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H500;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H501;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: segmentacja sieci)
+H502;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H503;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy, U7 – Od dostawcy do terminali płatniczych (Target)
+H504;Urządzenia, sieci i telekomunikacja;;;;N1 – Model OSI: mapa, na której dzieje się atak
+H505;Urządzenia, sieci i telekomunikacja;;;;N1 – Model OSI: mapa, na której dzieje się atak
+H506;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H507;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: 802.1X / EAP (uwierzytelnianie dostępu do sieci))
+H508;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: mikrosegmentacja)
+H509;Urządzenia, sieci i telekomunikacja;;;;X2 – Chmura i wirtualizacja
+H510;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
+H511;Urządzenia, sieci i telekomunikacja;;;;U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H512;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H513;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: bezpieczne protokoły i porty)
+H514;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: IPsec)
+H515;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H516;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS / NTP / ICMP amplification (wzmocniony DDoS))
+H517;Urządzenia, sieci i telekomunikacja;;;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: model OSI)
+H518;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: sieć VPN)
+H519;Urządzenia, sieci i telekomunikacja;;;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: podsłuch (podsłuch łącza))
+H520;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: rozmieszczenie urządzeń i strefy bezpieczeństwa)
+H521;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: IDS / IPS (system wykrywania / zapobiegania włamaniom))
+H522;Urządzenia, sieci i telekomunikacja;;;;P1
+H523;Urządzenia, sieci i telekomunikacja;;;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H524;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: SASE)
+H525;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: VLAN (wirtualna sieć lokalna))
+H526;Urządzenia, sieci i telekomunikacja;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H527;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
+H528;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: typosquatting (domeny z literówką))
+H529;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
+H530;Urządzenia, sieci i telekomunikacja;;;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H531;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
+H532;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
+H533;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H534;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: DMZ (strefa zdemilitaryzowana, podsieć ekranowana))
+H535;Urządzenia, sieci i telekomunikacja;;;;N1 – Model OSI: mapa, na której dzieje się atak
+H536;Urządzenia, sieci i telekomunikacja;;;;L1
+H537;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
+H538;Urządzenia, sieci i telekomunikacja;;;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: model OSI)
+H539;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;CWE-323: Reusing a Nonce/Key Pair;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
+H540;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H541;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
+H542;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
+H543;Urządzenia, sieci i telekomunikacja;;;;A5 – Ransomware od wejścia do odzyskania
+H544;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H545;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: AES)
+H546;Prywatność i kryptografia;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H547;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: DLP (zapobieganie wyciekom danych))
+H548;Prywatność i kryptografia;;;CWE-295: Improper Certificate Validation;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: CSR (wniosek o podpisanie certyfikatu))
+H549;Prywatność i kryptografia;;;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: CA (urząd certyfikacji))
+H550;Prywatność i kryptografia;;;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: protokół OCSP)
+H551;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: retencja danych)
+H552;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: fizyczne niszczenie nośników / demagnetyzacja)
+H553;Prywatność i kryptografia;;;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H554;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: maskowanie danych)
+H555;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: wymiana kluczy (w paśmie / poza pasmem))
+H556;Prywatność i kryptografia;;;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: PKI (infrastruktura klucza publicznego))
+H557;Prywatność i kryptografia;;;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: PKI (infrastruktura klucza publicznego))
+H558;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H559;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: HSM (sprzętowy moduł bezpieczeństwa))
+H560;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: funkcja skrótu (hash))
+H561;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;CWE-125: Out-of-bounds Read;N4 – Bezpieczna łączność: od Wi-Fi do VPN, C2 – PKI i certyfikaty: komu ufać w internecie
+H562;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H563;Prywatność i kryptografia;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H564;Prywatność i kryptografia;;;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H565;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: key stretching (rozciąganie klucza))
+H566;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H567;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie asymetryczne (kryptografia klucza publicznego))
+H568;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie asymetryczne (kryptografia klucza publicznego))
+H569;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H570;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie asymetryczne (kryptografia klucza publicznego))
+H571;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H572;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: PII / PHI (dane osobowe / dane o zdrowiu))
+H573;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;A5 – Ransomware od wejścia do odzyskania
+H574;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;L2
+H575;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: fizyczne niszczenie nośników / demagnetyzacja)
+H576;Prywatność i kryptografia;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: sól kryptograficzna)
+H577;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: AES)
+H578;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: HTTPS/TLS)
+H579;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H580;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H581;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;CWE-494: Download of Code Without Integrity Check;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H582;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: FDE (pełne szyfrowanie dysku))
+H583;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: retencja danych)
+H584;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H585;Prywatność i kryptografia;;;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: HSM (sprzętowy moduł bezpieczeństwa))
+H586;Prywatność i kryptografia;;;CWE-338: Weak PRNG;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: tokenizacja)
+H587;Prywatność i kryptografia;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H588;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie asymetryczne (kryptografia klucza publicznego))
+H589;Prywatność i kryptografia;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-759: Hash without a Salt;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H590;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H591;Prywatność i kryptografia;;;;N4 – Bezpieczna łączność: od Wi-Fi do VPN, D1 – Ochrona danych: od klasyfikacji do usunięcia
+H592;Prywatność i kryptografia;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1027.003 – Obfuscated Files or Information: Steganography;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: maskowanie danych)
+H593;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie asymetryczne (kryptografia klucza publicznego))
+H594;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H595;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H596;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H597;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H598;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H599;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H600;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: podpis cyfrowy)
+H601;Prywatność i kryptografia;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: dane osobowe)
+H602;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H603;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H604;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H605;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: tokenizacja)
+H606;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: szyfrowanie symetryczne)
+H607;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
+H608;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: BIA (analiza wpływu na działalność))
+H609;Architektura, procesy i dobre praktyki;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H610;Architektura, procesy i dobre praktyki;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H611;Architektura, procesy i dobre praktyki;;;;R1 – Odporność i ciągłość działania
+H612;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H613;Architektura, procesy i dobre praktyki;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia, N2 – Obrona sieci: segmentacja i strefy, U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H614;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H615;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: niezaprzeczalność)
+H616;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: obrona w głąb (defense in depth))
+H617;Architektura, procesy i dobre praktyki;;;CWE-636: Failing Open;→ R1 – Odporność i ciągłość działania (najbliżej: DR (odtwarzanie po awarii))
+H618;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: triada CIA)
+H619;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H620;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: zabezpieczenia (środki kontroli))
+H621;Architektura, procesy i dobre praktyki;;;;R1 – Odporność i ciągłość działania
+H622;Architektura, procesy i dobre praktyki;;;;R1 – Odporność i ciągłość działania
+H623;Architektura, procesy i dobre praktyki;;;;P1, U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya), U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
+H624;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: triada CIA)
+H625;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: atak na łańcuch dostaw)
+H626;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: triada CIA)
+H627;Architektura, procesy i dobre praktyki;;;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: rejestr ryzyka)
+H628;Architektura, procesy i dobre praktyki;;;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: ryzyko resztkowe (szczątkowe))
+H629;Architektura, procesy i dobre praktyki;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: ryzyko resztkowe (szczątkowe))
+H630;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H631;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: Zero Trust (architektura zerowego zaufania))
+H632;Architektura, procesy i dobre praktyki;przeciwdziała: II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;;L1
+H633;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H634;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H635;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ R1 – Odporność i ciągłość działania (najbliżej: kopia zapasowa)
+H636;Architektura, procesy i dobre praktyki;;;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: zagrożenie)
+H637;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: prawo do audytu / zasady testów)
+H638;Architektura, procesy i dobre praktyki;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia, C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
+H639;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 6 – Utrwalenie (Persistence);;;→ R1 – Odporność i ciągłość działania (najbliżej: kopia zapasowa)
+H640;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: zgodność)
+H641;Architektura, procesy i dobre praktyki;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
+H642;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H643;Architektura, procesy i dobre praktyki;;;;G2 – Dostawcy i łańcuch dostaw
+H644;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;R1 – Odporność i ciągłość działania
+H645;Architektura, procesy i dobre praktyki;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: zagrożenie)
+H646;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
+H647;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;R1 – Odporność i ciągłość działania
+H648;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: BIA (analiza wpływu na działalność))
+H649;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H650;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: DR (odtwarzanie po awarii))
+H651;Architektura, procesy i dobre praktyki;;;;P1
+H652;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: DR (odtwarzanie po awarii))
+H653;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: Zero Trust (architektura zerowego zaufania))
+H654;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RPO (docelowy punkt odtworzenia))
+H655;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: polityka, standard, procedura, wytyczne)
+H656;Architektura, procesy i dobre praktyki;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H657;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: SLA (umowa o poziomie usług))
+H658;Architektura, procesy i dobre praktyki;;;;G2 – Dostawcy i łańcuch dostaw
+H659;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: C-SCRM (zarządzanie ryzykiem w łańcuchu dostaw))
+H660;Architektura, procesy i dobre praktyki;;;;R1 – Odporność i ciągłość działania
+H661;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H662;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
+H663;Architektura, procesy i dobre praktyki;;;;P1
+H664;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: triada CIA)
+H665;Architektura, procesy i dobre praktyki;;;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: podatność, luka)
+H666;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: AAA (uwierzytelnienie, autoryzacja, rozliczalność))
+H667;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ R1 – Odporność i ciągłość działania (najbliżej: wysoka dostępność / klastrowanie)
+H668;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
+H669;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H670;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RPO (docelowy punkt odtworzenia))
+H671;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: AUP (zasady dopuszczalnego użytkowania))
+H672;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H673;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ R1 – Odporność i ciągłość działania (najbliżej: hot / warm / cold site (ośrodek zapasowy))
+H674;Architektura, procesy i dobre praktyki;;;CWE-1395: Vulnerable Third-Party Component;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H675;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: polityka, standard, procedura, wytyczne)
+H676;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
+H677;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;G1 – Dokumenty i zgodność: od polityki do audytu
+H678;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: AAA (uwierzytelnienie, autoryzacja, rozliczalność))
+H679;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H680;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: RTO (docelowy czas odtworzenia))
+H681;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: testy penetracyjne)
+H682;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: testy penetracyjne)
+H683;Architektura, procesy i dobre praktyki;;;;R1 – Odporność i ciągłość działania
+H684;Architektura, procesy i dobre praktyki;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
+H685;Architektura, procesy i dobre praktyki;;;;→ F2 – Ryzyko w pigułce: od zagrożenia do decyzji (najbliżej: rejestr ryzyka)
+H686;Architektura, procesy i dobre praktyki;;;;G2 – Dostawcy i łańcuch dostaw
+H687;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: SLA (umowa o poziomie usług))
+H688;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: SLA (umowa o poziomie usług))
+H689;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: zgodność)
+H690;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;R1 – Odporność i ciągłość działania
+H691;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H692;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: zabezpieczenia (środki kontroli))
+H693;Architektura, procesy i dobre praktyki;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
+H694;Architektura, procesy i dobre praktyki;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
+H695;Architektura, procesy i dobre praktyki;;;;→ F1 – Po co to wszystko: triada CIA i zabezpieczenia (najbliżej: Zero Trust (architektura zerowego zaufania))
+H696;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
+H697;Architektura, procesy i dobre praktyki;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: C-SCRM (zarządzanie ryzykiem w łańcuchu dostaw))
+H698;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;G2 – Dostawcy i łańcuch dostaw
+H699;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągłość działania (najbliżej: BIA (analiza wpływu na działalność))
+H700;Architektura, procesy i dobre praktyki;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H701;Architektura, procesy i dobre praktyki;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
+H702;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: testy penetracyjne)
+H703;Architektura, procesy i dobre praktyki;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H704;Branża, edukacja i wydarzenia;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H705;Branża, edukacja i wydarzenia;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: zdarzenie / incydent bezpieczeństwa)
+H706;Branża, edukacja i wydarzenia;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu
+H707;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H708;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H709;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
+H710;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H711;Branża, edukacja i wydarzenia;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: testy penetracyjne)
+H712;Branża, edukacja i wydarzenia;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
+H713;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: testy penetracyjne)
+H714;Branża, edukacja i wydarzenia;;;;G1 – Dokumenty i zgodność: od polityki do audytu
+H715;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1574.001 – Hijack Execution Flow: DLL Search Order Hijacking;;L2
+H716;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1620 – Reflective Code Loading;;L2
+H717;Urządzenia, sieci i telekomunikacja;;;;N5 – Flagi: od pakietu do alertu
+H718;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;N5 – Flagi: od pakietu do alertu
+H719;Infrastruktura i obrona;;;;N5 – Flagi: od pakietu do alertu
+H720;Infrastruktura i obrona;;;;N5 – Flagi: od pakietu do alertu
+H721;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;L2
+H722;Ataki na aplikacje i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: flagi ochronne ciasteczek)
+H723;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1485 – Data Destruction;;U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H724;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: poprawka, łatka)
+H725;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-287, CWE-288;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: Broken Access Control (nieprawidłowa kontrola dostępu))
+H726;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1574.002 – Hijack Execution Flow: DLL Side-Loading;;→ L2 – Kod w cudzym procesie: wstrzykiwanie i porywanie DLL (najbliżej: DLL hijacking (porwanie biblioteki DLL))
+H727;Ataki na aplikacje i kod;I (Wejście) · 6 – Utrwalenie (Persistence);T1505.003 – Web Shell;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
+H728;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1053.005 – Scheduled Task;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
+H729;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1547.001 – Registry Run Keys / Startup Folder;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
+H730;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1543.003 – Windows Service;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
+H731;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);T1087 – Account Discovery (+ T1482 Domain Trust Discovery);;→ U2 – Od phishingu do domeny (AD) (najbliżej: Kerberoasting)
+H732;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 9 – Pivot / przeskok (Pivoting);T1090 – Proxy (+ T1572 Protocol Tunneling);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: lateral movement (ruch boczny, pivot))
+H733;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);T1021.002 – SMB / Windows Admin Shares (+ T1570 Lateral Tool Transfer);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: lateral movement (ruch boczny, pivot))
+H734;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);T1550.002 – Pass the Hash;;→ U2 – Od phishingu do domeny (AD) (najbliżej: Silver Ticket, Pass-the-Ticket (srebrny bilet))
+H735;Złośliwe oprogramowanie;I (Wejście) · 2 – Uzbrojenie (Weaponization);T1027.002 – Software Packing;;→ Z1 – Zoo złośliwego oprogramowania (najbliżej: backdoor (tylna furtka))
+H736;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);T1047 – Windows Management Instrumentation;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: lateral movement (ruch boczny, pivot))
+H737;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1204.002 – User Execution: Malicious File (+ T1137 Office App Startup);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: fałszywy załącznik)
+H738;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);T1048.003 – Exfiltration Over Unencrypted Non-C2 Protocol (+ T1071.004 DNS);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: eksfiltracja, wykradanie danych)
+H739;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);T1134.001 – Access Token Manipulation: Token Impersonation/Theft;;→ T2 – Active Directory od środka: bilety, przekaźniki, trwałość (najbliżej: token)
+H740;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1003.006 – OS Credential Dumping: DCSync;;→ U2 – Od phishingu do domeny (AD) (najbliżej: Golden Ticket (złoty bilet))
+H741;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.002 – Password Cracking;;T1
+H742;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);T1557 – Adversary-in-the-Middle;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
+H743;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H744;Infrastruktura i obrona;;;;O4 – Od logu do reguły: jak powstaje alert
+H745;Infrastruktura i obrona;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
+H746;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
+H747;Infrastruktura i obrona;;;;N2 – Obrona sieci: segmentacja i strefy
+H748;Infrastruktura i obrona;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory

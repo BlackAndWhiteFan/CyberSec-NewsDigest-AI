@@ -358,6 +358,15 @@ def format_event_line(number, event):
         f"{event['articles']} {articles}, {event['sources']} {sources} · od {day}.{month}"
     )
 
+    # v59 · Mapa pojęć: category, Unified Kill Chain step and CWE type from
+    # the concept mirror of CyberSec Mozaika (Letter 57).
+    from concepts import event_tags
+
+    tags = event_tags(event)
+
+    if tags:
+        line += f"\n{tags}"
+
     # The summary stays in the same entry, so it is never separated from
     # its title when the message is split.
     if event.get("summary"):

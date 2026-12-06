@@ -60,6 +60,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 42 | Osobne CVE: tytuł z numerem CVE sam decyduje o sprawie, więc CVE z linków „zobacz też” nie sklejają różnych luk (v56) | zakończony; zweryfikowany testami jednostkowymi |
 | 43 | Własna wersja: Karton pokazuje tylko wersję Prasówki; wersje pliku-matki i Mostu są w Raporcie Mostu (v57) | zakończony; zweryfikowany testami jednostkowymi |
 | 44 | Głos wielu serwisów: sprawa opisana jednego dnia przez co najmniej 3 serwisy przechodzi dobór; zalecenia agencji i kryptografia postkwantowa mają własną kategorię (v58) | zakończony; zweryfikowany testami jednostkowymi |
+| 45 | Mapa pojęć: zestawienia pokazują przy każdej sprawie kategorię, krok Unified Kill Chain i typ CWE z mirrora pojęciowego CyberSec Mozaika (v59) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 
@@ -201,6 +202,7 @@ Dane i narzędzia:
 - `data/archive/RRRR-MM.json` — miesięczne archiwum dostarczonych artykułów; od v38 z hasłami glosariusza (`terms`), od v39 z modelem korekty językowej (`proofread`, pusty tekst = bez korekty).
 - `data/last_digest.json`, `data/last_top.json` — znaczniki ostatniej prasówki i zestawień.
 - `data/tops/RRRR-Www.json`, `data/tops/RRRR-MM.json` — wysłane zestawienia tygodniowe i miesięczne z historiami wydarzeń (od v38; materiał dla mostu do CyberSec Mozaika); od v55 każda sprawa ma `timeline` (wszystkie artykuły od najstarszego) i `terms` (`H###`).
+- `data/glosariusz_pojecia.csv` i `data/nazwy_wlasne.csv` — mirror pojęciowy CyberSec Mozaika (od v59, List 57): kategoria, krok Unified Kill Chain, technika MITRE, CWE i ciąg pojęć dla każdego `H###` oraz nazwy własne z typem. Generuje je most `cybersec-most`; służą do linijki z tagami w zestawieniach.
 - `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (6 kolumn; wersja pliku-matki w nagłówku pliku). Eksportuje go prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
 - `data/styl_unikaj.csv` — lista stylu: kalki i anglicyzmy z propozycjami, edytowana ręcznie (`*` = dowolna końcówka).
 - `data/reguly_jezyka.md` — Reguły języka Prasówki, edytowane przez JW: sekcja „Nakazy dla modeli” trafia do promptów (od v46).

@@ -1,0 +1,88 @@
+# Mirror pojęciowy CyberSec Mozaika · plik-matka v107 · 2026-12-05 · CC BY-NC-ND 4.0 · © Jan Wolski.
+nazwa;typ
+MikroTrick;zbiorcza nazwa podatności
+MikroTik RouterOS;system urządzeń sieciowych
+EvilTokens;usługa phishingowa
+ClosedQuorum;implant
+GhostCode;zestaw phishingowy
+TeamPCP;grupa
+Mandiant;firma
+ShinyHunters;grupa
+Ryuk;gang ransomware
+Storm-2570;grupa (oznaczenie Microsoftu)
+Vidar;stealer
+Koktevrat;RAT na Androida
+Cyclops Blink;malware
+DoppelCart;sieć fałszywych sklepów
+PamStealer;stealer na macOS
+TraderTraitor;grupa
+APT36;grupa APT (Pakistan)
+Red Heron;grupa (Chiny)
+FamousSparrow;grupa
+Psychedelic Stealer;kampania malware
+Heapjack, Overpatch;podatności
+CoSnitch (CVE-2026-24301);podatność
+Shodan;wyszukiwarka urządzeń
+Fortigate;zapora Fortinet
+MyDr, Medyc;systemy medyczne
+Scattered Spider;grupa
+CyberLeek;grupa
+Global Device ID (GDID);identyfikator Windows
+GrapheneOS;system mobilny
+OpenClaw;agent AI
+Zimbra;serwer poczty
+Dahua;producent kamer IP
+Hotres;system rezerwacji hotelowych
+Citizen Lab;organizacja badawcza
+Revolut;fintech
+BlueKeep (CVE-2019-0708);podatność w RDP
+JADEPUFFER;kampania ataków w Azure
+NeedyMantis;malware
+Carbonato;malware/kampania
+RatHat;trojan na Androida
+Poper Blocker;rozszerzenie Chrome
+Citrix NetScaler;brama/ADC
+Roundcube (CVE-2026-48842);webmail
+Kiteworks Advanced Forms;produkt
+TDengine (CVE-2026-42542);baza danych szeregów czasowych
+Supabase;platforma baz danych
+Bitget;giełda kryptowalut
+CrowdStrike Global Threat Report 2026;raport
+Dragos (raport 2026);raport OT/ICS
+n6;system CERT Polska
+Artemis;skaner CERT Polska
+MWDB;serwis CERT Polska
+Karton;narzędzie open source CERT Polska
+DRAKVUF Sandbox;narzędzie open source
+moje.cert.pl;serwis CERT Polska
+Bezpieczna Poczta;serwis CERT Polska
+Lista Ostrzeżeń;usługa CERT Polska
+incydent.cert.pl;formularz zgłoszeń
+S46;system zgłoszeń
+UNC1151 / Ghostwriter;grupa
+CSIRT GOV;zespół krajowy
+CSIRT MON;zespół krajowy
+LDAPNightmare;exploit
+Nightmare Eclipse;pseudonim badacza
+Ledger;portfele sprzętowe
+Google Project Zero;zespół badaczy
+OWASP NHI Top 10;lista zagrożeń
+LastPass (fałszywy instalator);kampania malware
+wiedza.cert.pl;portal CERT Polska
+Cyber24 DAYS;konferencja
+CVE-2026-73570 (Zimbra Collaboration);podatność – OS command injection
+CVE-2026-48282 (Adobe ColdFusion);podatność – path traversal → RCE
+CVE-2026-94127 (F5 BIG-IP APM);podatność – pre-auth RCE
+CVE-2026-104286 (FortiMail);podatność – zapis plików → RCE
+CVE-2026-48908 (JoomShaper SP Page Builder);podatność – unrestricted file upload → web shell
+CVE-2026-55255 (Langflow);podatność – cross-tenant authz bypass / IDOR
+CVE-2021-22054 (VMware/Omnissa Workspace ONE UEM);podatność – SSRF
+CVE-2025-26399 (SolarWinds Web Help Desk);podatność – niebezpieczna deserializacja
+CVE-2026-1603 (Ivanti Endpoint Manager);podatność – obejście uwierzytelniania
+CVE-2026-11645 (Google Chrome, silnik V8);podatność – zapis/odczyt poza zakresem
+CVE-2026-102489 (Zammad);podatność – narzucenie sesji
+CVE-2026-85046 (Chromium);podatność – ucieczka z piaskownicy
+CVE-2022-0492 (jądro Linuksa, cgroups);podatność – ucieczka z kontenera
+CVE-2026-0257 (Palo Alto PAN-OS);podatność – obejście uwierzytelniania
+CVE-2026-42271 (BerriAI LiteLLM);podatność – wstrzyknięcie poleceń
+CVE-2026-28318 (SolarWinds Serv-U);podatność – odmowa usługi

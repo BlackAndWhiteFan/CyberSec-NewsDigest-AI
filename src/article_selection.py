@@ -244,6 +244,22 @@ CRITICAL_PATTERNS = compile_keywords(CRITICAL_KEYWORDS)
 TITLE_ONLY_CRITICAL_PATTERNS = compile_keywords(TITLE_ONLY_CRITICAL_KEYWORDS)
 VULNERABILITY_PATTERNS = compile_keywords(VULNERABILITY_KEYWORDS)
 POLAND_PATTERNS = compile_keywords(POLAND_KEYWORDS)
+
+# v58: official guidance and post-quantum cryptography. 3–4.12.2026 four
+# services covered the NSA/CISA warning and the tech giants' call to move to
+# post-quantum cryptography; all four scored 0 and none reached the digest.
+GUIDANCE_KEYWORDS = (
+    "post-quantum",
+    "quantum-resistan",
+    "postkwant",
+    "cnsa",
+)
+GUIDANCE_PATTERNS = compile_keywords(GUIDANCE_KEYWORDS)
+AGENCY_GUIDANCE = re.compile(
+    r"\b(?:cisa|nsa|fbi|ncsc|enisa|nask|cert(?: polska)?|csirt)\b.{0,80}?"
+    r"\b(?:urg\w*|warn\w*|guidance|advisor\w*|ostrzeg\w*|zaleca\w*|apel\w*|wytyczn\w*)",
+    re.IGNORECASE,
+)
 EXCLUDED_TITLE_PATTERNS = compile_keywords(EXCLUDED_TITLE_KEYWORDS)
 ROUNDUP_TITLE_PATTERNS = compile_keywords(ROUNDUP_TITLE_KEYWORDS)
 CONTEXT_TITLE_PATTERNS = compile_keywords(CONTEXT_TITLE_KEYWORDS)
@@ -272,6 +288,9 @@ def categorize_article(article):
     if matches_any(text, POLAND_PATTERNS):
         categories.append("poland")
 
+    if matches_any(text, GUIDANCE_PATTERNS) or AGENCY_GUIDANCE.search(title):
+        categories.append("guidance")
+
     return categories
 
 
@@ -288,6 +307,9 @@ def prioritize_article(article):
 
     if "poland" in categories:
         score += 1
+
+    if "guidance" in categories:
+        score += 2
 
     if has_context_title(article):
         score -= CONTEXT_PENALTY
@@ -368,13 +390,49 @@ def source_limit(domain):
     return SOURCE_LIMITS.get(domain, DEFAULT_SOURCE_LIMIT)
 
 
+# v58 · The voice of many services: a story that at least this many different
+# services cover on the same day reaches the digest even without keywords.
+WIDE_COVERAGE_SOURCES = 3
+# Words of a widely covered story appear in several titles of the day, so they
+# still count as rare up to this many titles (grouping uses 2 for a pair).
+WIDE_RARE_LIMIT = 5
+
+
 def relevant_articles(articles, min_score=MIN_PRIORITY_SCORE):
-    """Return articles that are not promotional and reach min_score."""
+    """Return articles that are not promotional and reach min_score, plus
+    articles of a story covered by WIDE_COVERAGE_SOURCES services (v58)."""
+    candidates = [article for article in articles if not is_excluded(article)]
+    wide = widely_covered(candidates)
     return [
         article
-        for article in articles
-        if not is_excluded(article) and prioritize_article(article) >= min_score
+        for article in candidates
+        if prioritize_article(article) >= min_score or id(article) in wide
     ]
+
+
+def widely_covered(articles):
+    """ids of articles whose story appears in WIDE_COVERAGE_SOURCES or more
+    different services in this batch (titles compared like in grouping)."""
+    from event_grouping import document_frequency, same_event
+
+    titles = [article.get("title", "") for article in articles]
+    frequency = document_frequency(titles)
+    wide = set()
+
+    for article in articles:
+        sources = {source_domain(article)}
+
+        for other in articles:
+            if other is not article and source_domain(other) not in sources and same_event(
+                article.get("title", ""), other.get("title", ""), frequency, rare_limit=WIDE_RARE_LIMIT
+            ):
+                sources.add(source_domain(other))
+
+        if len(sources) >= WIDE_COVERAGE_SOURCES:
+            wide.add(id(article))
+            print(f"SZEROKO OPISANE: {article.get('title', '')[:70]} ({len(sources)} serwisy)")
+
+    return wide
 
 
 # v45 · Less, but better: the daily digest has at most DAILY_ITEMS items.

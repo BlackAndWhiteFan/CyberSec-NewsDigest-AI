@@ -59,6 +59,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 41 | Timeline: every case in `data/tops/` has a timeline of its articles (`timeline`) and its glossary entries (`terms`) for the bridge (v55) | completed; verified by unit tests |
 | 42 | Separate CVEs: a title that names CVE ids decides the case on its own, so "see also" CVEs no longer join different vulnerabilities (v56) | completed; verified by unit tests |
 | 43 | Own version: the Karton shows only the digest's version; mother workbook and bridge versions are in the Bridge Report (v57) | completed; verified by unit tests |
+| 44 | The voice of many services: a story covered by at least 3 services on one day passes the selection; agency guidance and post-quantum cryptography have their own category (v58) | completed; verified by unit tests |
 
 ## Current Implementation
 

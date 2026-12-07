@@ -27,6 +27,7 @@ articles from the same source (The Hacker News wrote about PHP2Shell twice).
 """
 
 import re
+from collections import Counter
 
 from article_selection import is_roundup, prioritize_article, source_domain
 from kev import article_cves
@@ -603,10 +604,55 @@ def summary_names(text):
     return found
 
 
-def same_story(article_a, article_b):
+# v61: summary words that say nothing about which story it is.
+STORY_STOPWORDS = frozenset("""
+które który która którzy oraz został została zostały zostało może mogą przez także jednak firma
+firmy według wersji wersja luka luki lukę podatność podatności atakujący atakującym atakującemu
+atakujących ataków atakach ataku użytkowników danych dostęp dostępu systemu systemów aktualizacji
+aktualizację łatka łatki łatkę poprawkę poprawka umożliwia pozwala wykorzystywana wykorzystywane
+wykorzystanie sprawcy badacze dotyczy
+""".split())
+STORY_OVERLAP = 0.45
+STORY_SHARED_STEMS = 5
+
+
+def story_stems(summary):
+    """v61: six-letter stems of the longer words of a summary."""
+    return {
+        word[:6]
+        for word in re.findall(r"[a-ząćęłńóśźż0-9]{5,}", summary.lower())
+        if word not in STORY_STOPWORDS
+    }
+
+
+def story_frequency(articles):
+    return Counter(stem for article in articles for stem in story_stems(article.get("summary", "")))
+
+
+def same_story_words(summary_a, summary_b, frequency, count):
+    """v61: two Polish summaries share the core of their content – at least
+    STORY_SHARED_STEMS stems that are not common that day, covering
+    STORY_OVERLAP of the shorter summary. Catches the same story from a
+    Polish and an English source, whose titles share no words (the UK ban
+    on ransomware payments twice on 5.12.2026). On the archive since
+    19.10.2026 it finds only real echoes (Chainalysis, CERT Polska bug
+    bounty, GPT-6 Cyber, Canada's export permits, the UK ban)."""
+    limit = max(2, count * 0.3)
+    stems_a = {stem for stem in story_stems(summary_a) if frequency[stem] <= limit}
+    stems_b = {stem for stem in story_stems(summary_b) if frequency[stem] <= limit}
+
+    if not stems_a or not stems_b:
+        return False
+
+    shared = len(stems_a & stems_b)
+    return shared >= STORY_SHARED_STEMS and shared / min(len(stems_a), len(stems_b)) >= STORY_OVERLAP
+
+
+def same_story(article_a, article_b, frequency=None, count=0):
     """v44: two summaries tell the same story when they share two amounts,
     or one amount and one name (checked on the archive since 19.10.2026:
-    only the bug bounty articles of 4.11 match)."""
+    only the bug bounty articles of 4.11 match). v61: or the core of their
+    words (same_story_words), when the day's frequency is given."""
     def text(article):
         return f"{article.get('title', '')}. {article.get('summary', '')}"
 
@@ -615,17 +661,27 @@ def same_story(article_a, article_b):
     if len(shared) >= 2:
         return True
 
-    return bool(shared) and bool(summary_names(article_a.get("summary", "")) & summary_names(article_b.get("summary", "")))
+    if shared and summary_names(article_a.get("summary", "")) & summary_names(article_b.get("summary", "")):
+        return True
+
+    return frequency is not None and same_story_words(
+        article_a.get("summary", ""), article_b.get("summary", ""), frequency, count
+    )
 
 
 def merge_by_story(articles):
     """v44: merge selected articles whose summaries tell the same story
     (after the AI summaries), like merge_by_cves."""
     merged = []
+    frequency = story_frequency(articles)
 
     for article in articles:
         target = next(
-            (item for item in merged if not is_roundup(item) and not is_roundup(article) and same_story(item, article)),
+            (
+                item for item in merged
+                if not is_roundup(item) and not is_roundup(article)
+                and same_story(item, article, frequency, len(articles))
+            ),
             None,
         )
 

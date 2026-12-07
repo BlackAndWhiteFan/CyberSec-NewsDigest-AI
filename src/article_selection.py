@@ -167,6 +167,13 @@ ROUNDUP_SUMMARY = "Cotygodniowy przegląd linków Zaufanej Trzeciej Strony – w
 # Event, report and advice contexts: they lower the score instead of
 # excluding the article (see CONTEXT_PENALTY).
 CONTEXT_TITLE_KEYWORDS = (
+    # v61: advice and discussion pieces ("Sztuczna inteligencja weszła do
+    # energetyki. Jak nie stracić kontroli…?", "Patches Take Weeks, Here's
+    # What to Do Until Then", 4 and 7.12.2026).
+    "jak nie",
+    "dyskusj",
+    "here's what",
+    "what to do",
     # Polish
     "konferencj",
     "forum$",
@@ -442,6 +449,9 @@ DAILY_CANDIDATES = 14
 DAILY_ITEMS = 10
 
 
+THIN_SUMMARY = 150
+
+
 def daily_rank(article):
     """Rank for the final cut: keyword score, a vulnerability from the CISA
     KEV catalog (+3), a CVE id (+1), other sources on the same story (+1
@@ -455,6 +465,9 @@ def daily_rank(article):
         # v50: an item whose summary failed the checks goes last (Krebs on
         # Patch Tuesday, 11.11.2026, went out without a summary).
         - 3 * (not (article.get("summary") or "").strip())
+        # v61: a one-sentence summary (the article itself says little: Port
+        # of Rotterdam on 4.12, NIZP on 5.12.2026) gives way to a fuller one.
+        - (0 < len((article.get("summary") or "").strip()) < THIN_SUMMARY)
     )
 
 

@@ -62,6 +62,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 44 | The voice of many services: a story covered by at least 3 services on one day passes the selection; agency guidance and post-quantum cryptography have their own category (v58) | completed; verified by unit tests |
 | 45 | Concept map: the tops show category, Unified Kill Chain step and CWE type per case from the CyberSec Mozaika concept mirror (v59) | completed; verified by unit tests |
 | 46 | Who did what: an observing or reporting firm is not named the perpetrator; the language log counts calques fixed by the corrector (v60) | completed; verified by unit tests |
+| 47 | Less echo, more substance: Polish and English echoes of one story merge by summary content; thin summaries and advice pieces rank lower (v61) | completed; verified by unit tests |
 
 ## Current Implementation
 

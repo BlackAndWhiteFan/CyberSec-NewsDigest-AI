@@ -25,7 +25,7 @@ class TestPatchTuesday(unittest.TestCase):
 
 class TestDailyRankAndWindow(unittest.TestCase):
     def test_missing_summary_ranks_lower(self):
-        with_summary = {"title": "A", "link": "https://example.com/a", "description": "", "summary": "Tekst."}
+        with_summary = {"title": "A", "link": "https://example.com/a", "description": "", "summary": "Tekst. " * 30}
         without = {"title": "A", "link": "https://example.com/a", "description": "", "summary": ""}
         self.assertEqual(daily_rank(with_summary) - daily_rank(without), 3)
 

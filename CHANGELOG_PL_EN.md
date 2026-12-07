@@ -24,6 +24,45 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v61 · Mniej echa, więcej treści --- 07.12.2026
+
+**Ta sama sprawa z polskiego i angielskiego źródła to jedna pozycja;
+streszczenie z jednego zdania ustępuje pełniejszemu; poradniki i relacje
+z dyskusji idą niżej.**
+
+Powód: prasówki z 4–7.12.2026. Średnia długość streszczeń się nie
+zmieniła (tydzień 49: 264 znaki, tydzień 47: 266), ale część z 10 miejsc
+była zmarnowana: brytyjski zakaz płacenia okupu dwa razy 5.12
+(CyberDefence24 i The Hacker News – tytuły po polsku i po angielsku nie
+mają wspólnych słów), jednozdaniowe pozycje (Port Rotterdam 4.12, NIZP
+5.12), poradnik „Patches Take Weeks, Here's What to Do Until Then” i
+relacja z dyskusji o AI w energetyce w sekcji PODATNOŚCI.
+
+Zmiany:
+
+- **Echo po treści** (`src/event_grouping.py`, `same_story_words`): po
+  napisaniu streszczeń (już po polsku) dwa z nich to ta sama sprawa, gdy
+  mają co najmniej 5 wspólnych rdzeni słów rzadkich tego dnia,
+  pokrywających 45% krótszego. Na archiwum od 19.10 łączy tylko
+  prawdziwe powtórki (Chainalysis, bug bounty CERT Polska, GPT-6 Cyber,
+  kanadyjskie zezwolenia eksportowe, brytyjski zakaz), bez fałszywych
+  połączeń.
+- **Cienkie pozycje** (`src/article_selection.py`, `daily_rank`):
+  streszczenie krótsze niż 150 znaków −1 w kolejności.
+- **Poradniki i dyskusje**: tytuły z „jak nie”, „dyskusj”, „here's
+  what”, „what to do” traktowane jak tekst kontekstowy (−2).
+- **Reguły języka Prasówki**: „zdalne” i RCE tylko przez sieć (USB
+  i dostęp fizyczny to nie RCE; USB2Shell 7.12), liczebnik przy dużych
+  liczbach („257 063 zdjęcia”), „Korea Południowa”.
+- **Karton Prasówki** odświeżony do v61. **Testy**: `src/test_v61.py`;
+  razem 544.
+
+Zmienione pliki: `src/event_grouping.py`, `src/article_selection.py`,
+`data/reguly_jezyka.md`, `src/test_v50.py`, `src/test_v61.py` (nowy),
+`docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v60 · Kto co zrobił --- 06.12.2026
 
 **Firma, która obserwuje albo opisuje atak, nie zostaje w streszczeniu
@@ -2981,6 +3020,39 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v61 · Less echo, more substance --- 2026-12-07
+
+**The same story from a Polish and an English source is one item; a
+one-sentence summary gives way to a fuller one; advice and discussion
+pieces rank lower.**
+
+Reason: the digests of 4–7 Dec 2026. The average summary length did not
+change (week 49: 264 characters, week 47: 266), but some of the 10 slots
+were wasted: the UK ban on ransomware payments twice on 5 Dec (Polish and
+English titles share no words), one-sentence items, an advice piece and
+a report from a discussion on AI in energy under PODATNOŚCI.
+
+Changes:
+
+- **Echo by content** (`src/event_grouping.py`, `same_story_words`): after
+  the (Polish) summaries are written, two of them are the same story when
+  they share at least 5 stems that are rare that day, covering 45% of the
+  shorter one. On the archive since 19 Oct it finds only real echoes.
+- **Thin items** (`daily_rank`): a summary under 150 characters −1.
+- **Advice and discussion**: titles with "jak nie", "dyskusj", "here's
+  what", "what to do" count as context pieces (−2).
+- **Prasówka language rules**: "remote" and RCE only over the network
+  (USB and physical access are not RCE), numerals after large numbers,
+  "Korea Południowa".
+- **Karton Prasówki** refreshed to v61. **Tests**: `src/test_v61.py`; 544
+  in total.
+
+Changed files: `src/event_grouping.py`, `src/article_selection.py`,
+`data/reguly_jezyka.md`, `src/test_v50.py`, `src/test_v61.py` (new),
+`docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

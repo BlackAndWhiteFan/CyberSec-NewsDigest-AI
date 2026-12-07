@@ -39,6 +39,8 @@ promptów. Pisz krótko, z przykładem „błąd → poprawnie”.
 - *Unauthenticated* to „bez uwierzytelnienia” lub „niezalogowany”, nie „nieautoryzowany”: „luka pozwala atakującemu bez uwierzytelnienia wykonać kod”. „Niezalogowany” piszemy tylko o osobie (atakujący, użytkownik); o luce lub ataku: „podatność XXE dostępna bez logowania”, „obejście uwierzytelniania bez logowania”, a nie „niezalogowana podatność” ani „niezalogowane obejście”.
 - „Hash” to uzus branżowy: przy pierwszym wystąpieniu w streszczeniu „hashe (skróty haseł)”, dalej „hashe”. Pisownia „hash, hasha, hashe”, nie „hasz, hasze”. Odmieniaj oba człony: „wyciek hashy (skrótów haseł)”, „hashami (skrótami haseł)”, a nie „hashy (skróty haseł)”.
 - Liczba przy zero-day: „30 luk zero-day”, „dwie luki zero-day”, a nie „30 zero-day” ani „30 zero-dayów”.
+- „Zdalne wykonanie kodu” i RCE tylko przy ataku przez sieć. Atak przez podłączone urządzenie USB albo z fizycznym dostępem to „wykonanie kodu”, nie zdalne.
+- Liczebnik przy dużej liczbie zgodnie z ostatnią cyfrą: „257 063 zdjęcia”, „165 014 rekordów”; „Korea Południowa”, nie „południowa Korea”; bez pleonazmu „w atakach w rzeczywistości”.
 - RCE jest rodzaju nijakiego, jak „zdalne wykonanie kodu”: „potencjalne RCE”, „umożliwia RCE”, a nie „potencjalny RCE”.
 - Przypadek po przyimku i czasowniku: „przeciwko luce” (nie „przeciwko luki”), „ataki na klientów” (nie „ataki na klientach”), „u sześciu operatorów” (nie „w sześciu operatorach”), „na Tajwanie” (nie „w Tajwanie”), „dostarczanych Bundeswehrze” (nie „Bundeswehry”).
 - „Workflow” w GitHub Actions to uzus branżowy: „złośliwy workflow”, a nie „złośliwy przepływ pracy”. „Hotfix” też zostaje; angielskie „emergency” tłumacz: „awaryjne hotfixy”.
@@ -47,6 +49,7 @@ promptów. Pisz krótko, z przykładem „błąd → poprawnie”.
 ## Historia zmian reguł
 
 - v46 (07.11.2026): pierwsza wersja dokumentu; nakazy z przeglądu prasówek 31.10–7.11; „build” przeniesiony z zakazów do uzusu branżowego.
+- v61 (07.12.2026): „zdalne” tylko przez sieć, liczebnik przy dużych liczbach, „Korea Południowa” (prasówki z 4–7.12).
 - v53 (16.11.2026): rodzaj RCE, przypadki po przyimkach, „workflow” i „hotfix” jako uzus, „emergency” → „awaryjny” (prasówki z 14–16.11).
 - v52 (16.11.2026): decyzje autora z Listu 42 – „poprawka (bezpieczeństwa)”, „zdalne wykonanie kodu” i „rekordy” dopuszczone; „eksploatacja” podatności dalej zakazana.
 - v51 (12.11.2026): przy „hashe (skróty haseł)” odmieniaj oba człony (prasówka z 12.11: „wyciek hashy (skróty haseł)”).

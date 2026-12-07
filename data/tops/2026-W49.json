@@ -1,0 +1,229 @@
+[
+  {
+    "period": "2026-W49",
+    "kind": "week",
+    "rank": 1,
+    "title": "Włamanie do Cloud One. Co wiadomo o ataku na platformę chmurową US Air Force?",
+    "link": "https://kapitanhack.pl/wlamanie-do-cloud-one-co-wiadomo-o-ataku-na-platforme-chmurowa-us-air-force/",
+    "summary": "Włamanie do platformy Cloud One, wykorzystywanej przez US Air Force, ujawniono 27 listopada 2026 roku. Napastnicy wykorzystali nieujawnioną podatność, aby uzyskać dostęp do warstwy zarządzania. Skutkiem były wstrzymane migracje aplikacji, problemy z wdrażaniem aktualizacji i ograniczone uprawnienia administracyjne.",
+    "story_model": "",
+    "articles": 5,
+    "sources": 5,
+    "first_date": "2026-11-30",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://kapitanhack.pl/wlamanie-do-cloud-one-co-wiadomo-o-ataku-na-platforme-chmurowa-us-air-force/",
+      "https://sekurak.pl/cyberprzestepcy-wlamali-sie-na-platforme-chmurowa-cloud-one-sil-powietrznych-usa/",
+      "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "source": "sekurak.pl",
+        "title": "Cyberprzestępcy włamali się na platformę chmurową Cloud One Sił Powietrznych USA.",
+        "link": "https://sekurak.pl/cyberprzestepcy-wlamali-sie-na-platforme-chmurowa-cloud-one-sil-powietrznych-usa/"
+      },
+      {
+        "date": "2026-11-30",
+        "source": "cyberdefence24.pl",
+        "title": "Atak hakerski na US Air Force. Zagrożenie dla wrażliwych danych wojskowych",
+        "link": "https://cyberdefence24.pl/armia-i-sluzby/atak-hakerski-na-us-air-force-zagrozenie-dla-wrazliwych-danych-wojskowych"
+      },
+      {
+        "date": "2026-11-30",
+        "source": "bleepingcomputer.com",
+        "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+        "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/"
+      },
+      {
+        "date": "2026-12-02",
+        "source": "kapitanhack.pl",
+        "title": "Włamanie do Cloud One. Co wiadomo o ataku na platformę chmurową US Air Force?",
+        "link": "https://kapitanhack.pl/wlamanie-do-cloud-one-co-wiadomo-o-ataku-na-platforme-chmurowa-us-air-force/"
+      },
+      {
+        "date": "2026-12-02",
+        "source": "thehackernews.com",
+        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+      }
+    ],
+    "terms": [
+      "H164",
+      "H372",
+      "H386"
+    ]
+  },
+  {
+    "period": "2026-W49",
+    "kind": "week",
+    "rank": 2,
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "summary": "W oprogramowaniu JetBrains TeamCity On-Premises ujawniono krytyczną lukę CVE-2026-136858, która umożliwia atakującym przejęcie agenta builda. Wykorzystanie luki w rzeczywistych atakach zaobserwowano już dzień po ujawnieniu.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-05",
+    "kev": [],
+    "cves": [
+      "CVE-2026-136858"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "source": "bleepingcomputer.com",
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+      },
+      {
+        "date": "2026-12-05",
+        "source": "thehackernews.com",
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      },
+      {
+        "date": "2026-12-05",
+        "source": "securityweek.com",
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H469"
+    ]
+  },
+  {
+    "period": "2026-W49",
+    "kind": "week",
+    "rank": 3,
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "summary": "Wtyczka Acronis Backup dla cPanel, WHM i Plesk ma lukę CVE-2026-87887, która jest aktywnie wykorzystywana w atakach. Podatność znajduje się w katalogu CISA KEV. Łatka jest dostępna w wersji 1.9.3 oraz zaleca się aktualizację do wersji 1.9.3.1031 lub cofnięcie do wersji starszej niż 1.9.4.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-05",
+    "kev": [
+      "CVE-2026-87887"
+    ],
+    "cves": [
+      "CVE-2026-87887"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-05",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+        "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-05",
+        "source": "securityweek.com",
+        "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+        "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-05",
+        "source": "thehackernews.com",
+        "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+        "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H164",
+      "H284"
+    ]
+  },
+  {
+    "period": "2026-W49",
+    "kind": "week",
+    "rank": 4,
+    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+    "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+    "summary": "College Board zgłosiło atak wspomagany sztuczną inteligencją, w wyniku którego zablokowano tworzenie nowych kont i wyłączono usługę CSS Profile. Organizacja zresetowała hasła użytkowników i wprowadziła uwierzytelnianie dwuskładnikowe.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-11-30",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-11-30",
+        "source": "bleepingcomputer.com",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+      },
+      {
+        "date": "2026-12-01",
+        "source": "securityweek.com",
+        "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+        "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+      },
+      {
+        "date": "2026-12-01",
+        "source": "therecord.media",
+        "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+        "link": "https://therecord.media/cyberattack-college-board-ai"
+      }
+    ],
+    "terms": [
+      "H372",
+      "H411"
+    ]
+  },
+  {
+    "period": "2026-W49",
+    "kind": "week",
+    "rank": 5,
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "summary": "Foxconn potwierdził naruszenie bezpieczeństwa po tym, jak grupa WhiteArmor stwierdziła, że ukradła 55 GB danych, w tym 30 120 plików z rekordami pracowników i dostawców. Grupa żąda 15 mln USD okupu, a firma zabezpieczyła zainfekowane serwery i załatała wykryte luki.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-03",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "source": "bleepingcomputer.com",
+        "title": "Foxconn confirms security breach after hackers demand $15 million",
+        "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+      },
+      {
+        "date": "2026-12-03",
+        "source": "therecord.media",
+        "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+        "link": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+      },
+      {
+        "date": "2026-12-04",
+        "source": "securityweek.com",
+        "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+        "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+      }
+    ],
+    "terms": []
+  }
+]

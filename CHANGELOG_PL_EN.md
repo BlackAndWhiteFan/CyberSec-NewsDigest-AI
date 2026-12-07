@@ -24,6 +24,42 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v62 · Eksploatacja i fakty --- 07.12.2026
+
+**„Eksploatacja” podatności dozwolona; korektor nie dopisuje faktów;
+„Air Force” to nie „to Force”.**
+
+Powód: Raport Mostu W49 (plan Mostu, blok „Raport W49”).
+
+Zmiany:
+
+- **Decyzja autora 7.12** (zmienia decyzję z 16.11, List 42, v52):
+  „eksploatacja” podatności to uzus branżowy (CERT Polska, etap Unified
+  Kill Chain w pliku-matce). Wiersz `eksploatacj*` zdjęty z
+  `data/styl_unikaj.csv`, reguła w `data/reguly_jezyka.md` poprawiona.
+  Czasownik „eksploatować” dalej zastępujemy „wykorzystywać”.
+- **Korektor nie dopisuje faktów** (`src/summary_quality.py`,
+  `added_claims`): poprawka, która dodaje hashe, aktywne wykorzystywanie,
+  zero-day albo katalog KEV, a tekst przed nią nie mówił tego nawet innymi
+  słowami, jest odrzucana. Przypadek z raportu: Livespace CRM (3.12) –
+  Ministral zamienił „hasła przechowywane w formie jawnej” na „hashe
+  (skróty haseł) przechowywane w formie jawnej”. Log: `poprawka
+  odrzucona (dopisane fakty: …)`.
+- **Dwuczłonowe nazwy** (`src/event_grouping.py`, `part_of_other_name`):
+  słowo z nazwy „US Air Force” nie łączy się ze słowem po małym słowie
+  angielskiego tytułu („WhatsApp to Force iPhone Users…”, 2.12 – trafiło
+  na oś czasu sprawy Cloud One w top W49). Na archiwum reguła odcina
+  tylko ten przypadek i jedną inną błędną parę (ASUS / Drupal); prawdziwe
+  łączenia zostają.
+- **Karton Prasówki** odświeżony do v62. **Testy**: `src/test_v62.py`;
+  razem 550.
+
+Zmienione pliki: `data/styl_unikaj.csv`, `data/reguly_jezyka.md`,
+`src/summary_quality.py`, `src/ai_summaries.py`, `src/event_grouping.py`,
+`src/test_v62.py` (nowy), `docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v61 · Mniej echa, więcej treści --- 07.12.2026
 
 **Ta sama sprawa z polskiego i angielskiego źródła to jedna pozycja;
@@ -3020,6 +3056,36 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v62 · Exploitation and facts --- 2026-12-07
+
+**"Eksploatacja" of a vulnerability allowed; the corrector does not add
+facts; "Air Force" is not "to Force".**
+
+Reason: Bridge Report W49 (bridge plan, block "Raport W49").
+
+Changes:
+
+- **Author decision of 7 Dec** (changes the decision of 16 Nov, Letter 42,
+  v52): "eksploatacja" is industry usage. The `eksploatacj*` row removed
+  from `data/styl_unikaj.csv`, the rule in `data/reguly_jezyka.md`
+  updated. The verb "eksploatować" is still replaced.
+- **The corrector does not add facts** (`added_claims`): a correction
+  that adds hashes, active exploitation, zero-day or the KEV catalog not
+  stated before, even in other words, is rejected (Livespace CRM, 3 Dec:
+  "hasła" became "hashe (skróty haseł)").
+- **Two-word names** (`part_of_other_name`): a word of "US Air Force" does
+  not match the same word after a small word of an English headline
+  ("WhatsApp to Force iPhone Users…", 2 Dec, on the Cloud One timeline in
+  top W49). On the archive it cuts only this and one other wrong pair.
+- **Karton Prasówki** refreshed to v62. **Tests**: `src/test_v62.py`; 550
+  in total.
+
+Changed files: `data/styl_unikaj.csv`, `data/reguly_jezyka.md`,
+`src/summary_quality.py`, `src/ai_summaries.py`, `src/event_grouping.py`,
+`src/test_v62.py` (new), `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

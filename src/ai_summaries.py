@@ -44,6 +44,7 @@ from summary_quality import (
     quality_problems,
     remove_unsupported_labels,
     style_problems,
+    added_claims,
     looks_english,
     repair_summary,
     split_sentences,
@@ -885,6 +886,13 @@ def proofread_summaries(articles, providers, environ, opener=urllib.request.urlo
 
         if invented:
             print(f"KOREKTA: streszczenie {number} – poprawka odrzucona (nieznane słowa: {', '.join(invented)}).")
+            continue
+
+        # v62: the corrector fixes language, it does not add facts.
+        claims = added_claims(old, new)
+
+        if claims:
+            print(f"KOREKTA: streszczenie {number} – poprawka odrzucona (dopisane fakty: {', '.join(claims)}).")
             continue
 
         if (

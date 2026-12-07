@@ -301,6 +301,34 @@ PLACE_NAMES = frozenset(
 FREQUENT_NAME_LIMIT = 8
 
 
+def neighbour_before(title, word):
+    """The word right before `word` in a title ('' at the start)."""
+    match = re.search(rf"(\w[\w.-]*)\s+{re.escape(word)}\b", title, re.IGNORECASE)
+    return match.group(1) if match else ""
+
+
+# Small words that English Title Case leaves lowercase: after them a
+# capitalized word is an ordinary word of the headline ("to Force").
+TITLE_SMALL_WORDS = frozenset("to the a an of for and as in on by with from at or".split())
+
+
+def part_of_other_name(title_a, word_a, title_b, word_b):
+    """v62: True when the word ends a longer name in one title ("US Air Force")
+    and stands after a small word of an English headline in the other ("to
+    Force"). Narrow on purpose: Title Case capitalizes every other word, so
+    only the small words show that the word is not a name."""
+    before_a = neighbour_before(title_a, word_a)
+    before_b = neighbour_before(title_b, word_b)
+
+    def joins_name(before):
+        return len(before) > 1 and before[0].isupper() and before.casefold() not in TITLE_SMALL_WORDS
+
+    def small(before):
+        return before in TITLE_SMALL_WORDS
+
+    return (joins_name(before_a) and small(before_b)) or (joins_name(before_b) and small(before_a))
+
+
 def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
     """v44: one company or product named in both titles, even when it is in
     many titles of the day.
@@ -332,6 +360,11 @@ def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
             or not usable_name(word_a)
             or not usable_name(word_b)
         ):
+            continue
+
+        # v62: a word of a two-word name ("US Air Force") is not the same
+        # name as the word alone ("WhatsApp to Force iPhone Users…", 2.12.2026).
+        if part_of_other_name(title_a, word_a, title_b, word_b):
             continue
 
         in_texts = (word_a in names or word_b in names) and word_a in capitalized_a and word_b in capitalized_b

@@ -44,11 +44,12 @@ promptów. Pisz krótko, z przykładem „błąd → poprawnie”.
 - RCE jest rodzaju nijakiego, jak „zdalne wykonanie kodu”: „potencjalne RCE”, „umożliwia RCE”, a nie „potencjalny RCE”.
 - Przypadek po przyimku i czasowniku: „przeciwko luce” (nie „przeciwko luki”), „ataki na klientów” (nie „ataki na klientach”), „u sześciu operatorów” (nie „w sześciu operatorach”), „na Tajwanie” (nie „w Tajwanie”), „dostarczanych Bundeswehrze” (nie „Bundeswehry”).
 - „Workflow” w GitHub Actions to uzus branżowy: „złośliwy workflow”, a nie „złośliwy przepływ pracy”. „Hotfix” też zostaje; angielskie „emergency” tłumacz: „awaryjne hotfixy”.
-- Uzus branżowy, który jest poprawny: „łatka” i „poprawka (bezpieczeństwa)”, „RCE” i „zdalne wykonanie kodu”, „wyciek 2 mln rekordów”. Nie pisz „patchować” ani „remote code execution”. Podatności się „wykorzystuje”, a nie „eksploatuje”: „wykorzystanie podatności”, nie „eksploatacja podatności”.
+- Uzus branżowy, który jest poprawny: „łatka” i „poprawka (bezpieczeństwa)”, „RCE” i „zdalne wykonanie kodu”, „wyciek 2 mln rekordów”. Nie pisz „patchować” ani „remote code execution”. „Eksploatacja” podatności też jest poprawna (uzus branżowy: CERT Polska, etap Unified Kill Chain), obok „wykorzystania podatności”; czasownik „eksploatować” zastępuj „wykorzystywać”.
 
 ## Historia zmian reguł
 
 - v46 (07.11.2026): pierwsza wersja dokumentu; nakazy z przeglądu prasówek 31.10–7.11; „build” przeniesiony z zakazów do uzusu branżowego.
+- v62 (07.12.2026): decyzja autora (Raport Mostu W49) – „eksploatacja” podatności dozwolona; zmienia decyzję z 16.11 (List 42, v52).
 - v61 (07.12.2026): „zdalne” tylko przez sieć, liczebnik przy dużych liczbach, „Korea Południowa” (prasówki z 4–7.12).
 - v53 (16.11.2026): rodzaj RCE, przypadki po przyimkach, „workflow” i „hotfix” jako uzus, „emergency” → „awaryjny” (prasówki z 14–16.11).
 - v52 (16.11.2026): decyzje autora z Listu 42 – „poprawka (bezpieczeństwa)”, „zdalne wykonanie kodu” i „rekordy” dopuszczone; „eksploatacja” podatności dalej zakazana.

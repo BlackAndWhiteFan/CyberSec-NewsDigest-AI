@@ -1477,5 +1477,321 @@
       "H464"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Krytyczna luka w kliencie TLS 1.2 w Erlang/OTP. Klient akceptuje połączenia bez weryfikacji tożsamości serwera",
+    "link": "https://sekurak.pl/krytyczna-luka-w-kliencie-tls-1-2-w-erlang-otp-klient-akceptuje-polaczenia-bez-weryfikacji-tozsamosci-serwera/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Twórcy Erlang/Open Telecom Platform (OTP) ujawnili krytyczną lukę w kliencie TLS 1.2 oznaczoną CVE-2026-124286 z oceną CVSS 9,1, która pozwala atakującemu podszywać się pod serwery HTTPS i przechwytywać szyfrowany ruch.",
+    "cves": [
+      "CVE-2026-124286"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H151",
+      "H561"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Fail2Install - krytyczna luka w Drupalu aktywnie wykorzystywana w atakach",
+    "link": "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+    "source": "slcyber.io",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Badacze odkryli w Drupalu RCE bez uwierzytelnienia, które jest aktywnie wykorzystywane w atakach i dotyczy wersji 8.9, 9, 10 oraz 11. Poprawka nie została jeszcze opublikowana.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze odkryli w Drupalu pre-autoryzacyjne RCE, które jest aktywnie wykorzystywane w atakach i dotyczy wersji 8.9, 9, 10 oraz 11. Poprawka nie została jeszcze opublikowana.",
+        "after": "Badacze odkryli w Drupalu RCE bez uwierzytelnienia, które jest aktywnie wykorzystywane w atakach i dotyczy wersji 8.9, 9, 10 oraz 11. Poprawka nie została jeszcze opublikowana.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H090"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Włamanie do dostawcy internetu powiązane z instancją CyberStrikeAI",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "source": "microsoft.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Microsoft zgłosił włamanie do dostawcy internetu, w którym narzędzia wspomagane przez AI wykonały szybkie pobranie powłok PHP na trzy serwery i skonfigurowały wewnętrzny przekaźnik. Organizacje powinny niezwłocznie izolować podejrzane procesy powłokowe i wymienić ujawnione poświadczenia oraz tokeny.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft zgłosił włamanie do dostawcy internetu, w którym AI-asystowane narzędzia wykonały szybkie pobranie powłok PHP na trzy serwery i skonfigurowały wewnętrzny przekaźnik. Organizacje powinny niezwłocznie izolować podejrzane procesy powłokowe i wymienić ujawnione poświadczenia oraz tokeny.",
+        "after": "Microsoft zgłosił włamanie do dostawcy internetu, w którym narzędzia wspomagane przez AI wykonały szybkie pobranie powłok PHP na trzy serwery i skonfigurowały wewnętrzny przekaźnik. Organizacje powinny niezwłocznie izolować podejrzane procesy powłokowe i wymienić ujawnione poświadczenia oraz tokeny.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H207"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Mixpanel poinformował o incydencie, w którym sprawcy wykorzystali lukę w oprogramowaniu open-source i uzyskali nieuprawniony dostęp do systemu. Firma załatała podatność, wyłączyła uwierzytelnianie za pomocą sekretu API i wymusiła użycie kont serwisowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Mixpanel poinformował o incydencie, w którym sprawcy wykorzystali lukę w oprogramowaniu open-source i uzyskali nieautoryzowany dostęp do systemu. Firma załatała podatność, wyłączyła uwierzytelnianie API secret i wymusiła użycie kont serwisowych.",
+        "after": "Mixpanel poinformował o incydencie, w którym sprawcy wykorzystali lukę w oprogramowaniu open-source i uzyskali nieuprawniony dostęp do systemu. Firma załatała podatność, wyłączyła uwierzytelnianie za pomocą sekretu API i wymusiła użycie kont serwisowych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H164",
+      "H372",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "CISA dodała do katalogu KEV trzy krytyczne luki w PingIDM i Azure API Management, które są aktywnie wykorzystywane, a Microsoft potwierdził ich naprawę 19 listopada 2026. Nie ma dostępnej pobieralnej łatki, a naprawa nie unieważnia wcześniej wyciekłych poświadczeń.",
+    "cves": [
+      "CVE-2026-80325"
+    ],
+    "kev": [
+      "CVE-2026-80325"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "remediacja",
+        "form": "remediacj*",
+        "suggestion": "usunięcie, naprawa",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "CISA dodała do katalogu KEV trzy krytyczne luki w PingIDM i Azure API Management, które są aktywnie wykorzystywane, a Microsoft potwierdził ich naprawę 19 listopada 2026. Nie ma dostępnej pobieralnej łatki, a remediacja nie unieważnia wcześniej wyciekłych poświadczeń.",
+        "after": "CISA dodała do katalogu KEV trzy krytyczne luki w PingIDM i Azure API Management, które są aktywnie wykorzystywane, a Microsoft potwierdził ich naprawę 19 listopada 2026. Nie ma dostępnej pobieralnej łatki, a naprawa nie unieważnia wcześniej wyciekłych poświadczeń.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H133",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Sztuczna inteligencja weszła do energetyki. Jak nie stracić kontroli nad infrastrukturą krytyczną?",
+    "link": "https://cyberdefence24.pl/technologie/sztuczna-inteligencja-weszla-do-energetyki-jak-nie-stracic-kontroli-nad-infrastruktura-krytyczna",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "vulnerabilities",
+      "poland"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Generatywna sztuczna inteligencja jest coraz częściej wykorzystywana w systemach diagnostyki i zarządzania sieciami elektroenergetycznymi, co zwiększa atrakcyjność tego sektora dla cyberprzestępców i państwowych podmiotów. Podczas dyskusji na Kongresie Odporności Energetycznej podkreślono, że rosnąca zależność od sztucznej inteligencji podnosi ryzyko utraty kontroli nad infrastrukturą krytyczną.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Generatywna sztuczna inteligencja jest coraz częściej wykorzystywana w systemach diagnostyki i zarządzania sieciami elektroenergetycznymi, co zwiększa atrakcyjność sektora energetycznego dla cyberprzestępców i państwowych podmiotów. W dyskusji na Kongresie Odporności Energetycznej podkreślono, że rosnąca zależność od AI podnosi ryzyko utraty kontroli nad infrastrukturą krytyczną.",
+        "after": "Generatywna sztuczna inteligencja jest coraz częściej wykorzystywana w systemach diagnostyki i zarządzania sieciami elektroenergetycznymi, co zwiększa atrakcyjność tego sektora dla cyberprzestępców i państwowych podmiotów. Podczas dyskusji na Kongresie Odporności Energetycznej podkreślono, że rosnąca zależność od sztucznej inteligencji podnosi ryzyko utraty kontroli nad infrastrukturą krytyczną.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Liberty Mutual bada wyciek danych po tym, jak grupa Redwire rozesłała e-maile do klientów, twierdząc, że ukradła i opublikowała 165 014 rekordów ubezpieczeniowych oraz 257 063 zdjęć domów. Atak dotyczy podmiotu trzeciego, a wyciek o łącznej wielkości 47 GB został udostępniony w dark webie. Firma nie potwierdziła, czy integralność danych została naruszona.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Liberty Mutual bada wyciek danych po tym, jak grupa Redwire rozesłała e-maile do klientów, twierdząc, że ukradła i opublikowała 165 014 rekordów ubezpieczeniowych oraz 257 063 zdjęcia domów. Atak dotyczy podmiotu trzeciego, a wyciek o łącznej wielkości 47 GB został udostępniony w dark webie. Firma nie potwierdziła wpływu na integralność danych.",
+        "after": "Liberty Mutual bada wyciek danych po tym, jak grupa Redwire rozesłała e-maile do klientów, twierdząc, że ukradła i opublikowała 165 014 rekordów ubezpieczeniowych oraz 257 063 zdjęć domów. Atak dotyczy podmiotu trzeciego, a wyciek o łącznej wielkości 47 GB został udostępniony w dark webie. Firma nie potwierdziła, czy integralność danych została naruszona.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Principal Financial Group po wykryciu podejrzanej aktywności w swoim środowisku technologicznym 2 grudnia wyłączyła wszystkie systemy, co spowodowało przerwy w działaniu strony, portali i aplikacji mobilnej. Firma zapewniła, że nie odnotowano wpływu na dane klientów, a prace nad przywróceniem usług trwają.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Principal Financial Group po wykryciu podejrzanej aktywności w swoim środowisku technologicznym 2 grudnia wyłączył wszystkie systemy, co spowodowało przerwy w działaniu strony, portali i aplikacji mobilnej. Firma zapewniła, że nie odnotowano wpływu na dane klientów, a prace nad przywróceniem usług trwają.",
+        "after": "Principal Financial Group po wykryciu podejrzanej aktywności w swoim środowisku technologicznym 2 grudnia wyłączyła wszystkie systemy, co spowodowało przerwy w działaniu strony, portali i aplikacji mobilnej. Firma zapewniła, że nie odnotowano wpływu na dane klientów, a prace nad przywróceniem usług trwają.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "USB2Shell – błąd w jądrze Linuksa pozwala wykonać kod jako root po podłączeniu urządzenia USB",
+    "link": "https://sekurak.pl/usb2shell-blad-w-jadrze-linuksa-pozwala-wykonac-kod-jako-root-po-podlaczeniu-urzadzenia-usb/",
+    "source": "sekurak.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "USB2Shell pozwala uzyskać uprawnienia roota w Linuksie przez port USB",
+        "link": "https://usb2shell.com/",
+        "source": "usb2shell.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "W jądrze Linuksa wykryto podatność USB2Shell (CVE-2026-98232), która pozwala na zdalne wykonanie kodu z uprawnieniami root po podłączeniu złośliwego urządzenia USB. Luka w obsłudze SCSI Core umożliwia obejście KASLR i modyfikację pamięci stosu, co prowadzi do przejęcia kontroli nad systemem. Problem został już naprawiony przez dostawców dystrybucji.",
+    "cves": [
+      "CVE-2026-98232"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W jądrze Linuksa wykryto podatność USB2Shell (CVE-2026-98232), która pozwala na zdalne wykonanie kodu z uprawnieniami root po podłączeniu złośliwego urządzenia USB. Luka w obsłudze SCSI Core umożliwia obejście KASLR i modyfikację pamięci stosu, co prowadzi do przejęcia kontroli nad systemem. Problem został już załatany przez dostawców dystrybucji.",
+        "after": "W jądrze Linuksa wykryto podatność USB2Shell (CVE-2026-98232), która pozwala na zdalne wykonanie kodu z uprawnieniami root po podłączeniu złośliwego urządzenia USB. Luka w obsłudze SCSI Core umożliwia obejście KASLR i modyfikację pamięci stosu, co prowadzi do przejęcia kontroli nad systemem. Problem został już naprawiony przez dostawców dystrybucji.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Kanadyjskie Centrum Cyberbezpieczeństwa ostrzegło, że dwie podatności w Veeam Service Provider Console są aktywnie wykorzystywane w atakach w rzeczywistości. Luka CVE-2026-58072 i CVE-2026-58073 zostały dodane do katalogu KEV 23 listopada, a poprawka jest dostępna w wersji 9.3.0.35057. Sprawcy wykorzystują też osiem luk w OpenEMR, kradnąc poświadczenia i instalując backdoory przez SSH.",
+    "cves": [
+      "CVE-2026-58072",
+      "CVE-2026-58073"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Kanadyjskie Centrum Cyberbezpieczeństwa ostrzegło, że dwie podatności w Veeam Service Provider Console są aktywnie wykorzystywane w atakach w rzeczywistym świecie. Luka CVE-2026-58072 i CVE-2026-58073 zostały dodane do katalogu KEV 23 listopada, a poprawka jest dostępna w wersji 9.3.0.35057. Sprawcy wykorzystują też osiem luk w OpenEMR, kradnąc poświadczenia i instalując backdoory SSH.",
+        "after": "Kanadyjskie Centrum Cyberbezpieczeństwa ostrzegło, że dwie podatności w Veeam Service Provider Console są aktywnie wykorzystywane w atakach w rzeczywistości. Luka CVE-2026-58072 i CVE-2026-58073 zostały dodane do katalogu KEV 23 listopada, a poprawka jest dostępna w wersji 9.3.0.35057. Sprawcy wykorzystują też osiem luk w OpenEMR, kradnąc poświadczenia i instalując backdoory przez SSH.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H133",
+      "H150",
+      "H153",
+      "H207",
+      "H327",
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

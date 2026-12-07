@@ -548,6 +548,27 @@ def baseless_patch_problems(text, source):
             "artykuł nie mówi o łatce"]
 
 
+# v62: facts that only the writer may state – a correction must not add them.
+# Ministral turned "hasła przechowywane w formie jawnej" into "hashe (skróty
+# haseł) przechowywane w formie jawnej" (Livespace CRM, 3.12.2026), and a
+# correction turned an exploit into "aktywnie wykorzystywana" (Cacti, 28.11).
+CORRECTOR_CLAIMS = {
+    # name: (what the correction says, what in the text before means the same)
+    "hashe": (re.compile(r"\bhash\w*", re.IGNORECASE), re.compile(r"\bhash\w*|\bskrót\w* hase", re.IGNORECASE)),
+    "aktywne wykorzystywanie": (
+        re.compile(r"\baktywnie wykorzystyw\w*|\bw rzeczywistych atakach\b", re.IGNORECASE),
+        re.compile(r"\bwykorzystyw\w* (?:w atakach|przez)|\baktywnie\b|\bw rzeczywistych atakach\b", re.IGNORECASE),
+    ),
+    "zero-day": (re.compile(r"\bzero-?day\w*", re.IGNORECASE), re.compile(r"\bzero-?day|\b0-day|dnia zerowego", re.IGNORECASE)),
+    "katalog KEV": (re.compile(r"\bKEV\b"), re.compile(r"\bKEV\b|Known Exploited", re.IGNORECASE)),
+}
+
+
+def added_claims(old, new):
+    """v62: names of claims that a correction added (absent from the text before)."""
+    return [name for name, (said, before) in CORRECTOR_CLAIMS.items() if said.search(new) and not before.search(old)]
+
+
 def quality_problems(text, source=None, soft=True):
     """Return descriptions of quality problems (empty list = summary is fine).
 

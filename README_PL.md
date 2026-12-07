@@ -63,6 +63,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 45 | Mapa pojęć: zestawienia pokazują przy każdej sprawie kategorię, krok Unified Kill Chain i typ CWE z mirrora pojęciowego CyberSec Mozaika (v59) | zakończony; zweryfikowany testami jednostkowymi |
 | 46 | Kto co zrobił: firma, która obserwuje albo opisuje atak, nie zostaje sprawcą; dziennik języka liczy kalki poprawione przez korektor (v60) | zakończony; zweryfikowany testami jednostkowymi |
 | 47 | Mniej echa, więcej treści: polskie i angielskie echo tej samej sprawy łączy się po treści streszczeń; cienkie pozycje i poradniki idą niżej (v61) | zakończony; zweryfikowany testami jednostkowymi |
+| 48 | Eksploatacja i fakty: „eksploatacja” dozwolona, korektor nie dopisuje faktów, nazwy dwuczłonowe nie łączą się z pojedynczym słowem (v62) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

@@ -1793,5 +1793,355 @@
       "H372"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "VMware łata krytyczne błędy bezpieczeństwa w usłudze vmdir",
+    "link": "https://sekurak.pl/vmware-lata-krytyczne-bledy-bezpieczenstwa-w-usludze-vmdir/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Broadcom wydał poprawkę usuwającą krytyczną lukę CVE-2026-123903 w usłudze katalogowej VMware Directory Service w vCenter. Luka umożliwiała obejście uwierzytelniania i znajduje się w katalogu CISA KEV jako aktywnie wykorzystywana.",
+    "cves": [
+      "CVE-2026-123890",
+      "CVE-2026-123903"
+    ],
+    "kev": [
+      "CVE-2026-123890"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Broadcom wydał poprawkę usuwającą krytyczną lukę CVE-2026-123903 w usłudze VMware Directory Service (vmdir) w vCenter. Luka umożliwiała obejście uwierzytelnienia i była wymieniona w katalogu CISA KEV jako aktywnie wykorzystywana.",
+        "after": "Broadcom wydał poprawkę usuwającą krytyczną lukę CVE-2026-123903 w usłudze katalogowej VMware Directory Service w vCenter. Luka umożliwiała obejście uwierzytelniania i znajduje się w katalogu CISA KEV jako aktywnie wykorzystywana.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H725"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "NHN Cloud potwierdziła, że hakerzy włamali się do infrastruktury, wykorzystując luki w sterownikach GPU NVIDIA, i przejęli kontenery w regionie Gwangju. Firma zablokowała adresy IP atakujących, wyłączyła API zarządzania i odizolowała zainfekowane węzły.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "NHN Cloud potwierdziło, że hakerzy włamały się do infrastruktury, wykorzystując luki w sterownikach GPU NVIDIA i przejęli kontenery w regionie Gwangju. Firma zablokowała adresy IP atakujących, wyłączyła API zarządzania i odizolowała zainfekowane węzły.",
+        "after": "NHN Cloud potwierdziła, że hakerzy włamali się do infrastruktury, wykorzystując luki w sterownikach GPU NVIDIA, i przejęli kontenery w regionie Gwangju. Firma zablokowała adresy IP atakujących, wyłączyła API zarządzania i odizolowała zainfekowane węzły.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H153",
+      "H458",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+        "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "US Power Giant NRG Reveals Customer Data Theft",
+        "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "kev": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft ostrzegł o zerodayu CVE-2026-145693 w Exchange Server, który pozwala na XSS-owe ataki na użytkowników OWA i jest już wykorzystywany w atakach. Dostępna jest awaryjna mitigacja, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "after": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H089",
+      "H150",
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Firma TeamViewer wydała aktualizacje usuwające krytyczną lukę CVE-2026-125690, której wykorzystanie pozwala na zdalne wykonanie kodu przez sieć i ma ocenę CVSS 10,0. Firma wprowadziła tymczasową ochronę serwerową i zaleca natychmiastową aktualizację wszystkich platform.",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "TeamViewer wydał aktualizacje usuwające krytyczną lukę CVE-2026-125690, której wykorzystanie pozwala na zdalne wykonanie kodu przez sieć i ma ocenę CVSS 10,0. Firma wprowadziła tymczasową ochronę serwerową i zaleca natychmiastową aktualizację wszystkich platform.",
+        "after": "Firma TeamViewer wydała aktualizacje usuwające krytyczną lukę CVE-2026-125690, której wykorzystanie pozwala na zdalne wykonanie kodu przez sieć i ma ocenę CVSS 10,0. Firma wprowadziła tymczasową ochronę serwerową i zaleca natychmiastową aktualizację wszystkich platform.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H151",
+      "H746"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Operacja Endgame uderzyła w dystrybucję trzech rodzajów Malware-as-a-Service",
+    "link": "https://sekurak.pl/operacja-endgame-uderzyla-w-dystrybucje-trzech-rodzajow-malware-as-a-service/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Operacja Endgame, koordynowana przez Europol i Eurojust z udziałem Polski, uderzyła w infrastrukturę obsługującą trzy rodziny Malware-as-a-Service.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "glossary",
+        "id": "H028",
+        "used": "złośliwego oprogramowania",
+        "required": "malware",
+        "fixed_by": "code"
+      }
+    ],
+    "terms": [
+      "H028"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Atak hakerski na LG Energy Solution. Produkcja stanęła na całym świecie",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-hakerski-na-lg-energy-solution-produkcja-stanela-na-calym-swiecie",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "NRG Energy discloses data breach exposing customer information",
+        "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+        "link": "https://therecord.media/lg-energy-cyberattack-factories",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "LG Energy Solution potwierdziło atak hakerski wykorzystujący ransomware, w wyniku którego wyłączono systemy produkcyjne w zakładach w Korei Południowej, USA, Chinach, Indonezji i Polsce. Przerwa w produkcji wpływa na globalne łańcuchy dostaw, choć nie wykryto wycieku danych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+        "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "CISA nakazała agencjom rządowym załatać lukę w Microsoft Azure API Management (CVE-2026-139934), która była wykorzystywana w atakach na firmy energetyczne. Luka umożliwiała atakującemu bez uwierzytelnienia kradzież tajnych danych API i znajduje się w katalogu CISA KEV.",
+    "cves": [
+      "CVE-2026-139934"
+    ],
+    "kev": [
+      "CVE-2026-139934"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA nakazała agencjom rządowym złagodzić lukę w Microsoft Azure API Management (CVE-2026-139934), która była wykorzystywana w atakach na firmy energetyczne. Luka umożliwiała nieuprawnionemu atakującemu kradzież tajnych danych API, a jest wymieniona w katalogu CISA KEV.",
+        "after": "CISA nakazała agencjom rządowym załatać lukę w Microsoft Azure API Management (CVE-2026-139934), która była wykorzystywana w atakach na firmy energetyczne. Luka umożliwiała atakującemu bez uwierzytelnienia kradzież tajnych danych API i znajduje się w katalogu CISA KEV.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H164",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Cyberatak na amerykańskiego dostawcę jedzenia. Wielki wyciek danych",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-amerykanskiego-dostawce-jedzenia-wielki-wyciek-danych",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "DoorDash poinformowało o wycieku danych po ataku grupy The Cabal. Wykradziono imiona, nazwiska, numery telefonów i adresy e-mail oraz informacje o zamówieniach. Dane mogą zostać użyte do phishingu, choć firma nie potwierdziła skali wycieku podanej przez hakerów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "DoorDash ujawniło wyciek danych po ataku grupy The Cabal, w którym ujawniono imiona, nazwiska, numery telefonów i adresy e-mail oraz informacje o zamówieniach. Dane mogą zostać użyte do phishingu, choć firma nie potwierdziła skali wycieku podanej przez hakerów.",
+        "after": "DoorDash poinformowało o wycieku danych po ataku grupy The Cabal. Wykradziono imiona, nazwiska, numery telefonów i adresy e-mail oraz informacje o zamówieniach. Dane mogą zostać użyte do phishingu, choć firma nie potwierdziła skali wycieku podanej przez hakerów.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Analiza bazy danych BreachForums, która wyciekła do sieci",
+    "link": "https://socradar.io/blog/breachforums-database-leak-bf-st/",
+    "source": "socradar.io",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Zespół SOCRadar przeanalizował wyciek bazy danych BreachForums (bf.st), obejmujący 342 808 kont, ponad milion postów i 3 592 prywatne wiadomości. Wycieki udostępniają szczegóły rynku danych kradzionych, co może ułatwić dalsze ataki i sprzedaż dostępu.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "style",
+        "used": "BreachForums",
+        "form": "breach*",
+        "suggestion": "wyciek, włamanie",
+        "fixed_by": "remains"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "SAP bada incydent związany z jego repozytoriami na GitHubie",
+    "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "SAP potwierdziło incydent w swoich repozytoriach na GitHubie, w wyniku którego atakujący wykradli tokeny uwierzytelniania pracowników i zmodyfikowali kod źródłowy. Firma nie wykryła dowodów na nieautoryzowane naruszenie systemów ani danych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "SAP potwierdziło incydent w swoich repozytoriach na GitHubie, w wyniku którego atakujący wykradli tokeny uwierzytelniające pracowników i zmodyfikowali kod źródłowy. Firma nie wykryła dowodów na nieautoryzowane naruszenie systemów ani danych klientów.",
+        "after": "SAP potwierdziło incydent w swoich repozytoriach na GitHubie, w wyniku którego atakujący wykradli tokeny uwierzytelniania pracowników i zmodyfikowali kod źródłowy. Firma nie wykryła dowodów na nieautoryzowane naruszenie systemów ani danych klientów.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

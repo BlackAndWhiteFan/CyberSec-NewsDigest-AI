@@ -27,7 +27,10 @@ from article_pages import add_page_texts
 from kev import VIA_LEAD_CHARS, find_cves, load_kev, mark_kev
 from roundup_parts import VIA_LEKTURA, extract_parts
 from article_archive import append_to_archive, load_recent
-from event_grouping import CONTEXT_DAYS, CONTINUATION_DAYS, add_context, group_events, mark_continuations, merge_by_cves, merge_by_story
+from event_grouping import (
+    CONTEXT_DAYS, CONTINUATION_DAYS, add_context, continues_story, group_events, mark_continuations, merge_by_cves,
+    merge_by_story, story_frequency,
+)
 from run_guard import mark_done, should_skip
 import test_mode
 
@@ -104,6 +107,28 @@ def mark_continuations_by_cve(articles, recent_records):
             marked += 1
 
     print("Ciąg dalszy po numerach CVE ze streszczeń:", marked)
+    return marked
+
+
+def mark_continuations_by_story(articles, recent_records):
+    """v63: a story delivered in recent days is a continuation also when only
+    the content of the summaries matches – a Polish title today after an
+    English one earlier (SAP: kapitanhack.pl 5.12, BleepingComputer 8.12.2026)."""
+    earlier = [record for record in recent_records if record.get("summary") and not is_roundup(record)]
+    today = [article for article in articles if article.get("summary")]
+    frequency = story_frequency(today + earlier)
+    count = len(today) + len(earlier)
+    marked = 0
+
+    for article in today:
+        if article.get("continuation"):
+            continue
+
+        if any(continues_story(article["summary"], record["summary"], frequency, count) for record in earlier):
+            article["continuation"] = True
+            marked += 1
+
+    print("Ciąg dalszy po treści streszczeń:", marked)
     return marked
 
 
@@ -338,6 +363,7 @@ def run():
     # v45: at most DAILY_ITEMS items; the rest is not sent and not recorded.
     selected_articles = limit_daily(selected_articles)
     mark_continuations_by_cve(selected_articles, recent_records)
+    mark_continuations_by_story(selected_articles, recent_records)
 
     print()
     print("DISCORD")

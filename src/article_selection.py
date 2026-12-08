@@ -259,6 +259,7 @@ GUIDANCE_KEYWORDS = (
     "post-quantum",
     "quantum-resistan",
     "postkwant",
+    "pqc",
     "cnsa",
 )
 GUIDANCE_PATTERNS = compile_keywords(GUIDANCE_KEYWORDS)

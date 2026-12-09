@@ -2143,5 +2143,322 @@
     ],
     "terms": [],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "FBI ostrzega przed cyberatakami wykorzystującymi „superinteligencję”",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/fbi-ostrzega-przed-cyberatakami-wykorzystujacymi-superinteligencje",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "guidance"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "FBI ostrzegło 5 grudnia 2026 r., że kampanie cyberprzestępcze wykorzystują publicznie udostępnioną platformę AI ARTEX, opracowaną przez chińskiego programistę.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Krytyczna podatność w IIS / ASP.NET. Można przejmować serwery bez uwierzytelnienia. W domyślnej konfiguracji.",
+    "link": "https://sekurak.pl/krytyczna-podatnosc-w-iis-asp-net-mozna-przejmowac-serwery-bez-uwierzytelnienia-w-domyslnej-konfiguracji/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze z Slcyber odkryli krytyczną podatność w IIS/ASP.NET, pozwalającą wykonać kod w systemie przy użyciu jednego żądania HTTP bez uwierzytelnienia, nawet w domyślnej konfiguracji aplikacji. Luka umożliwia atakującym przejęcie serwera z uprawnieniami użytkownika aplikacji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Absolutnie krytyczna podatność w TeamViewer (10/10 w skali krytyczności CVSS). Łatajcie się!",
+    "link": "https://sekurak.pl/absolutnie-krytyczna-podatnosc-w-teamviewer-10-10-w-skali-krytycznosci-cvss-latajcie-sie/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Krytyczna luka w TeamViewerze. Pilna aktualizacja",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-luka-w-teamviewerze-pilna-aktualizacja",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "TeamViewer wydał poprawkę dla krytycznej luki CVE-2026-125690, która umożliwiała zdalne wykonanie kodu. Łatka znajduje się w wersjach 15.84.7 i 15.64.12, a tymczasowa ochrona blokuje połączenia z nowych urządzeń aż do aktualizacji.",
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "TeamViewer wydało poprawkę dla krytycznej luki CVE-2026-125690, która umożliwiała zdalne wykonanie kodu przez sieć. Łatka znajduje się w wersjach 15.84.7 i 15.64.12, a tymczasowa ochrona blokuje połączenia od nowych urządzeń aż do aktualizacji.",
+        "after": "TeamViewer wydał poprawkę dla krytycznej luki CVE-2026-125690, która umożliwiała zdalne wykonanie kodu. Łatka znajduje się w wersjach 15.84.7 i 15.64.12, a tymczasowa ochrona blokuje połączenia z nowych urządzeń aż do aktualizacji.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H151",
+      "H164",
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Krytyczna podatność w Microsoft Exchange. Zagrożona poczta elektroniczna",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Nowy zero-day w Microsoft Exchange. Luka CVE-2026-145693 jest aktywnie wykorzystywana, a poprawki nie ma",
+        "link": "https://kapitanhack.pl/nowy-zero-day-w-microsoft-exchange-luka-cve-2026-145693-jest-aktywnie-wykorzystywana-a-poprawki-nie-ma/",
+        "source": "kapitanhack.pl"
+      },
+      {
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "source": "krebsonsecurity.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+    "cves": [
+      "CVE-2026-145693"
+    ],
+    "kev": [
+      "CVE-2026-145693"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w rzeczywistych atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "after": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H089",
+      "H150",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Hakerzy uderzyli w centrum danych. Wykorzystali lukę w sterownikach procesorów Nvidii",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/hakerzy-uderzyli-w-centrum-danych-wykorzystali-luke-w-sterownikach-procesorow-nvidii",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "NHN Cloud poinformował, że 29 listopada 2026 r. hakerzy włamali się do centrum danych Gwangju National AI, wykorzystując podatność w sterownikach graficznych NVIDIA, co doprowadziło do instalacji złośliwego kodu i zakłócenia usług chmurowych. Incydent został zgłoszony lokalnym organom i spowodował spadek akcji Nvidii o 2%.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "NHN Cloud poinformował, że 29 listopada 2026 r. hakerzy włamały się do centrum danych Gwangju National AI, wykorzystując podatność w sterownikach graficznych NVIDIA, co doprowadziło do instalacji złośliwego kodu i zakłócenia usług chmurowych. Incydent został zgłoszony lokalnym organom i spowodował spadek akcji Nvidii o 2 %.",
+        "after": "NHN Cloud poinformował, że 29 listopada 2026 r. hakerzy włamali się do centrum danych Gwangju National AI, wykorzystując podatność w sterownikach graficznych NVIDIA, co doprowadziło do instalacji złośliwego kodu i zakłócenia usług chmurowych. Incydent został zgłoszony lokalnym organom i spowodował spadek akcji Nvidii o 2%.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Microsoft w ramach grudniowego Patch Tuesday 2026 wydał aktualizacje naprawiające 1 541 podatności, w tym cztery luki zero-day wykorzystywane w atakach. Dwie z nich są publicznie znane i już wykorzystywane, a poprawki zostały udostępnione w ramach aktualizacji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft w ramach grudniowego Patch Tuesday 2026 wydał aktualizacje naprawiające 1 541 podatności, w tym cztery zero-dayy wykorzystywane w atakach. Dwie z nich są publicznie znane i już wykorzystywane, a poprawki zostały udostępnione w ramach aktualizacji.",
+        "after": "Microsoft w ramach grudniowego Patch Tuesday 2026 wydał aktualizacje naprawiające 1 541 podatności, w tym cztery luki zero-day wykorzystywane w atakach. Dwie z nich są publicznie znane i już wykorzystywane, a poprawki zostały udostępnione w ramach aktualizacji.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H159",
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Urząd Transportu Kolejowego zhackowany (w tym system “Kolejowe e-Bezpieczeństwo”)",
+    "link": "https://sekurak.pl/urzad-transportu-kolejowego-zhackowany-w-tym-system-kolejowe-e-bezpieczenstwo/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Wyciekły dane tysięcy maszynistów. Zhakowano Urząd Transportu Kolejowego",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wyciekly-dane-maszynistow-zhakowano-utk",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Urząd Transportu Kolejowego potwierdził naruszenie bezpieczeństwa 26 listopada 2026 r., kiedy sprawca uzyskał dostęp do części zasobów i pobrał dane osobowe użytkowników systemu Kolejowe e-Bezpieczeństwo, korespondencję e-mail oraz listę użytkowników i dane maszynistów. Ze względów bezpieczeństwa aplikację KeB zawieszono i wprowadzono alternatywną metodę przesyłania sprawozdawczości.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Urząd Transportu Kolejowego potwierdził naruszenie 26 listopada 2026, kiedy sprawca uzyskał dostęp do części zasobów i pobrał dane osobowe użytkowników systemu Kolejowe e-Bezpieczeństwo, korespondencję e-mail oraz listę użytkowników i dane maszynistów. Z powodów bezpieczeństwa aplikację KeB zawieszono i wprowadzono alternatywną metodę przesyłania sprawozdawczości.",
+        "after": "Urząd Transportu Kolejowego potwierdził naruszenie bezpieczeństwa 26 listopada 2026 r., kiedy sprawca uzyskał dostęp do części zasobów i pobrał dane osobowe użytkowników systemu Kolejowe e-Bezpieczeństwo, korespondencję e-mail oraz listę użytkowników i dane maszynistów. Ze względów bezpieczeństwa aplikację KeB zawieszono i wprowadzono alternatywną metodę przesyłania sprawozdawczości.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H399"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Jak sprawdzić bezpieczeństwo dostawców dobrze wymierzonym… incydentem?",
+    "link": "https://sekurak.pl/jak-sprawdzic-bezpieczenstwo-dostawcow-dobrze-wymierzonym-incydentem/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Raport Verizon DBIR 2026 wskazuje, że w 48% incydentów naruszenia danych uczestniczył dostawca lub inny zewnętrzny partner, co stanowi wzrost w porównaniu z poprzednią edycją. W polskim sektorze finansowym w 2025 r. CSIRT KNF odnotował 274 zgłoszenia poważnych incydentów ICT, z czego 151 dotyczyło awarii u zewnętrznego dostawcy usług informatycznych lub telekomunikacyjnych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Raport Verizon DBIR 2026 wskazuje, że w 48 % incydentów naruszenia danych uczestniczył dostawca lub inny zewnętrzny partner, co stanowi wzrost w porównaniu z poprzednią edycją. W polskim sektorze finansowym w 2025 r. CSIRT KNF odnotował 274 zgłoszenia poważnych incydentów ICT, z czego 151 dotyczyło awarii u zewnętrznego dostawcy usług informatycznych lub telekomunikacyjnych.",
+        "after": "Raport Verizon DBIR 2026 wskazuje, że w 48% incydentów naruszenia danych uczestniczył dostawca lub inny zewnętrzny partner, co stanowi wzrost w porównaniu z poprzednią edycją. W polskim sektorze finansowym w 2025 r. CSIRT KNF odnotował 274 zgłoszenia poważnych incydentów ICT, z czego 151 dotyczyło awarii u zewnętrznego dostawcy usług informatycznych lub telekomunikacyjnych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H435"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Cyberatak na twórców Cobalt Strike. Unieważniono klucze licencyjne",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-tworcow-cobalt-strike-uniewazniono-klucze-licencyjne",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+        "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Fortra wyłączyła serwer udostępniający Cobalt Strike po wykryciu incydentu wspieranego przez sztuczną inteligencję i odcięła dostęp do usług zewnętrznych. Firma unieważniła wszystkie klucze licencyjne i zaleca migrację do wersji 4.13.1, która nie akceptuje starszych licencji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Nestlé bada incydent po tym, jak grupy Emperador i The CABAL twierdziły, że wykradły dane z Microsoft Entra ID oraz inne informacje firmowe. Firma nie potwierdziła wpływu na operacje, ale grupy opublikowały archiwa o łącznej wielkości ponad 62 MB zawierające setki tysięcy rekordów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H198"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

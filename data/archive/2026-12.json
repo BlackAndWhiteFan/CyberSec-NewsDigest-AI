@@ -2460,5 +2460,303 @@
       "H198"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+        "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia jedynie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana i Microsoft wydał poprawkę w aktualizacjach z grudnia Patch Tuesday.",
+        "after": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H093",
+      "H150",
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+    "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Google i Mozilla opublikowały aktualizacje zabezpieczeń dla Chrome i Firefoksa, które naprawiają łącznie 387 podatności, w tym 100 błędów typu użycie po zwolnieniu. Żadna z naprawianych podatności nie była zgłaszana jako wykorzystywana w atakach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Google i Mozilla opublikowały aktualizacje zabezpieczeń dla Chrome i Firefox, które naprawiają łącznie 387 podatności, w tym 100 błędów typu użycie po zwolnieniu. Żadna z naprawianych podatności nie była zgłaszana jako wykorzystywana w atakach.",
+        "after": "Google i Mozilla opublikowały aktualizacje zabezpieczeń dla Chrome i Firefoksa, które naprawiają łącznie 387 podatności, w tym 100 błędów typu użycie po zwolnieniu. Żadna z naprawianych podatności nie była zgłaszana jako wykorzystywana w atakach.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+    "link": "https://therecord.media/japan-cyberattack-political-party",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Japońska partia Democratic Party for the People poinformowała o wycieku danych osobowych prawie 900 członków po wykorzystaniu luki w nowym systemie zarządzania członkostwem. Skradzione dane obejmują imiona, daty urodzenia, adresy i numery telefonów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Cyberatak na UTK. Nowe ustalenia dotyczące bezpieczeństwa kolei",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-utk-nowe-ustalenia-dotyczace-bezpieczenstwa-kolei",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Cyberatak na systemy Urzędu Transportu Kolejowego doprowadził do wykradzenia danych około 4,5 tys. maszynistów oraz części korespondencji e-mail i listy użytkowników poczty. Incydent nie wpłynął na ciągłość funkcjonowania polskiej kolei.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Hasło można przechwycić z kilku metrów. Ciekawa luka w klawiaturze Natec",
+    "link": "https://cyberdefence24.pl/technologie/haslo-mozna-przechwycic-z-kilku-metrow-ciekawa-luka-w-klawiaturze-natec",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "vulnerabilities",
+      "poland"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Podatność w oprogramowaniu Natec Octopus 2",
+        "link": "https://cert.pl/posts/2026/12/CVE-2026-71412/",
+        "source": "cert.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Podatność (CVE-2026-71412) w bezprzewodowej klawiaturze i myszy Natec Octopus 2 pozwala przechwycić i wstrzykiwać naciśnięcia klawiszy z kilku metrów, ale produkt nie jest już dostępny i nie ma dostępnej aktualizacji.",
+    "cves": [
+      "CVE-2026-71412"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Sztuczna inteligencja przyspiesza cyberataki. Hakerzy wykorzystują ARTEX AI do kradzieży danych i przejmowania serwerów płatności",
+    "link": "https://kapitanhack.pl/sztuczna-inteligencja-przyspiesza-cyberataki-hakerzy-wykorzystuja-artex-ai-do-kradziezy-danych-i-przejmowania-serwerow-platnosci/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Cyberprzestępcy wykorzystują framework ARTEX AI, pierwotnie przeznaczony do testów penetracyjnych, do kradzieży danych płatniczych i przejmowania poświadczeń w rzeczywistych incydentach. CISA zwróciła uwagę na użycie narzędzi AI w atakach wymierzonych w instytucje publiczne i infrastrukturę krytyczną.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Latitude.sh potwierdziła, że atakujący uzyskali nieuprawniony dostęp do bazy danych zaplecza administracyjnego, co doprowadziło do naruszenia 20 fizycznych serwerów i przejęcia pięciu z nich spośród około 13 000 badanych. Firma zresetowała wszystkie klucze uwierzytelniania i poświadczenia jako środek zapobiegawczy.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "kompromisu",
+        "form": "kompromis*",
+        "suggestion": "włamanie, przejęcie",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Latitude.sh potwierdził, że atakujący uzyskali nieautoryzowany dostęp do bazy danych back-office, co doprowadziło do naruszenia 20 fizycznych serwerów i kompromisu pięciu z nich spośród około 13 000 badanych. Firma zresetowała wszystkie klucze uwierzytelniania i poświadczenia jako środek zapobiegawczy.",
+        "after": "Latitude.sh potwierdziła, że atakujący uzyskali nieuprawniony dostęp do bazy danych zaplecza administracyjnego, co doprowadziło do naruszenia 20 fizycznych serwerów i przejęcia pięciu z nich spośród około 13 000 badanych. Firma zresetowała wszystkie klucze uwierzytelniania i poświadczenia jako środek zapobiegawczy.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H207",
+      "H457"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Grupa ransomware Emperador użyła własnego narzędzia SystemKiller, które z poziomu sterownika jądra wyłącza zabezpieczenia od 30 dostawców przed szyfrowaniem plików. Narzędzie jest modyfikacją otwartoźródłowego DefenderKiller i powtarza zamykanie procesów co pięć sekund.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa ransomware Emperador użyła własnego narzędzia SystemKiller, które z poziomu sterownika jądra wyłącza zabezpieczenia od 30 dostawców przed szyfrowaniem plików. Narzędzie jest modyfikacją otwarto-źródłowego DefenderKiller i powtarza terminację procesów co pięć sekund.",
+        "after": "Grupa ransomware Emperador użyła własnego narzędzia SystemKiller, które z poziomu sterownika jądra wyłącza zabezpieczenia od 30 dostawców przed szyfrowaniem plików. Narzędzie jest modyfikacją otwartoźródłowego DefenderKiller i powtarza zamykanie procesów co pięć sekund.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H693"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Nieznany sprawca przeprowadził ataki na serwery Apereo CAS, wykorzystując wstrzyknięcie SpEL, które zostało załatane we wrześniu 2026 roku. Ataki, wspomagane przez model językowy, doprowadziły do kradzieży około 9 000 tajnych kodów MFA.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H217",
+      "H232"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Podatności w oprogramowaniu routera SDMC NME5410_MESH",
+    "link": "https://cert.pl/posts/2026/12/CVE-2026-141248/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska zgłosił trzy podatności w routerze SDMC NME5410_MESH: CVE-2026-141248 umożliwia obejście uwierzytelniania, CVE-2026-141249 pozwala na trwały XSS w kontroli rodzicielskiej, a trzecia luka umożliwia wstrzyknięcie poleceń systemu operacyjnego (OS command injection). Producent nie wydał jeszcze wersji z poprawką.",
+    "cves": [
+      "CVE-2026-141248",
+      "CVE-2026-141251"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska zgłosił trzy podatności w routerze SDMC NME5410_MESH: CVE-2026-141248 umożliwia obejście uwierzytelnienia, CVE-2026-141249 pozwala na trwały XSS w kontroli rodzicielskiej, a dodatkowo luka OS command injection umożliwia wstrzyknięcie poleceń systemowych. Producent nie podał jeszcze wersji z poprawką.",
+        "after": "CERT Polska zgłosił trzy podatności w routerze SDMC NME5410_MESH: CVE-2026-141248 umożliwia obejście uwierzytelniania, CVE-2026-141249 pozwala na trwały XSS w kontroli rodzicielskiej, a trzecia luka umożliwia wstrzyknięcie poleceń systemu operacyjnego (OS command injection). Producent nie wydał jeszcze wersji z poprawką.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H086",
+      "H089",
+      "H150",
+      "H434",
+      "H725"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

@@ -2758,5 +2758,355 @@
       "H725"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Uwaga, kolejna krytyczna podatność dotykająca IIS / Windows.",
+    "link": "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Microsoft wydał awaryjną łatkę na krytyczną lukę w IIS (CVE-2026-105519) umożliwiającą zdalne wykonanie kodu. Luka jest aktywnie wykorzystywana, dlatego Microsoft zaznaczył konieczność szybkiego zastosowania poprawki.",
+    "cves": [
+      "CVE-2026-105519"
+    ],
+    "kev": [
+      "CVE-2026-105519"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Krytyczna podatność w GPGME (CVE-2026-129975). Zbyt długi user ID w kluczu OpenPGP może prowadzić do RCE.",
+    "link": "https://sekurak.pl/krytyczna-podatnosc-w-gpgme-cve-2026-129975-zbyt-dlugi-user-id-w-kluczu-openpgp-moze-prowadzic-do-rce/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Zespół GnuPG poinformował o krytycznej luce w bibliotece GPGME (CVE-2026-129975) typu double free, która przy zbyt długim user ID w kluczu OpenPGP może doprowadzić do wycieku danych lub RCE. Poprawka nie została jeszcze udostępniona.",
+    "cves": [
+      "CVE-2026-129975"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H090",
+      "H150",
+      "H164",
+      "H578"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Co zagraża serwerom IIS? NemesIIS i IIS2Bleed",
+    "link": "https://kapitanhack.pl/co-zagraza-serwerom-iis-nemesiis-i-iis2bleed/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+        "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+        "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Cisco ostrzega przed luką zero-day w Secure Email Gateway (CVE-2026-131530), która pozwala niezalogowanym napastnikom uzyskać dostęp do konta root poprzez złośliwe nagłówki e-mail. Luka dotyczy wersji silnika Anti-Spam starszych niż 3.13.3-118 i jest aktywnie wykorzystywana.",
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "kev": [
+      "CVE-2026-131530"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cisco ostrzega przed zero-day w Secure Email Gateway (CVE-2026-131530), który pozwala niezalogowanym napastnikom uzyskać dostęp root poprzez złośliwe nagłówki e-mail. Luki dotyczą wersji Anti-Spam engine starszych niż 3.13.3-118 i są aktywnie wykorzystywane.",
+        "after": "Cisco ostrzega przed luką zero-day w Secure Email Gateway (CVE-2026-131530), która pozwala niezalogowanym napastnikom uzyskać dostęp do konta root poprzez złośliwe nagłówki e-mail. Luka dotyczy wersji silnika Anti-Spam starszych niż 3.13.3-118 i jest aktywnie wykorzystywana.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H056",
+      "H150",
+      "H159",
+      "H189",
+      "H257"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+        "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Fortinet zgłosił krytyczną lukę w FortiManager i FortiAnalyzer (CVE-2026-147577) umożliwiającą obejście uwierzytelniania i wykonanie kodu bez uwierzytelnienia. Luka jest aktywnie wykorzystywana i znajduje się w katalogu KEV. Firma wydała poprawki oraz dodatkowo opublikowała aktualizację dla kolejnej krytycznej luki (CVE-2026-149137). Agencje federalne mają zastosować je do 13 grudnia 2026.",
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "kev": [
+      "CVE-2026-147577"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Fortinet zgłosił krytyczną lukę w FortiManager i FortiAnalyzer (CVE-2026-147577) umożliwiającą obejście uwierzytelnienia i nieautoryzowane wykonanie kodu, co jest aktywnie wykorzystywane i znajduje się w katalogu KEV. Firma wydała poprawki oraz dodatkowo opublikowała aktualizację dla kolejnej krytycznej luki (CVE-2026-149137). Federalne agencje mają zastosować je do 13 grudnia 2026.",
+        "after": "Fortinet zgłosił krytyczną lukę w FortiManager i FortiAnalyzer (CVE-2026-147577) umożliwiającą obejście uwierzytelniania i wykonanie kodu bez uwierzytelnienia. Luka jest aktywnie wykorzystywana i znajduje się w katalogu KEV. Firma wydała poprawki oraz dodatkowo opublikowała aktualizację dla kolejnej krytycznej luki (CVE-2026-149137). Agencje federalne mają zastosować je do 13 grudnia 2026.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H133",
+      "H150",
+      "H725",
+      "H746"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "F5 poinformowało o dwóch lukach w BIG-IP APM, w tym o krytycznej luce RCE CVE-2026-145717 wykorzystywanej w atakach bez uwierzytelnienia. Luka CVE-2026-144435 umożliwia uwierzytelnionemu atakującemu dostęp do usług HTTP w sieci lokalnej, a lukę usunięto w wersji 10.160.5.1.",
+    "cves": [
+      "CVE-2026-144435"
+    ],
+    "kev": [
+      "CVE-2026-144435"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "F5 poinformowało o dwóch lukach w BIG-IP APM, w tym krytycznej luki RCE CVE-2026-145717 wykorzystywanej w atakach bez uwierzytelnienia. Luka CVE-2026-144435 umożliwia uwierzytelnionemu atakującemu dostęp do usług HTTP w sieci lokalnej, a poprawka jest w wersji 10.160.5.1.",
+        "after": "F5 poinformowało o dwóch lukach w BIG-IP APM, w tym o krytycznej luce RCE CVE-2026-145717 wykorzystywanej w atakach bez uwierzytelnienia. Luka CVE-2026-144435 umożliwia uwierzytelnionemu atakującemu dostęp do usług HTTP w sieci lokalnej, a lukę usunięto w wersji 10.160.5.1.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Przegląd polskich wycieków / incydentów bezpieczeństwa z ostatnich ~10 dni. Ponownie nie jest dobrze.",
+    "link": "https://sekurak.pl/przeglad-polskich-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-ponownie-nie-jest-dobrze/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Przegląd ostatnich 10 dni wymienia liczne wycieki danych w polskich firmach medycznych, z sektora handlu internetowego i innych, m.in. w JYSK, iparts.pl, Urzędzie Transportu Kolejowego i wielu sklepach internetowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Przegląd ostatnich 10 dni wymienia liczne wycieki danych w polskich firmach medycznych, e-commerce i innych, m.in. JYSK, iparts.pl, Urząd Transportu Kolejowego i wiele sklepów internetowych.",
+        "after": "Przegląd ostatnich 10 dni wymienia liczne wycieki danych w polskich firmach medycznych, z sektora handlu internetowego i innych, m.in. w JYSK, iparts.pl, Urzędzie Transportu Kolejowego i wielu sklepach internetowych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Przejęto konto Związku Piłki Ręcznej w Polsce. „Mecz był ustawiony”",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/przejeto-konto-zwiazku-pilki-recznej-w-polsce-mecz-byl-ustawiony",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Konto Związku Piłki Ręcznej w Polsce zostało bezprawnie przejęte i opublikowano na nim prowokacyjny wpis na X, po czym dostęp do konta szybko przywrócono.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Zespół Związku Piłki Ręcznej w Polsce został nieuprawnienie przejęty i opublikowano trollujący wpis na X, po czym dostęp do konta szybko przywrócono.",
+        "after": "Konto Związku Piłki Ręcznej w Polsce zostało bezprawnie przejęte i opublikowano na nim prowokacyjny wpis na X, po czym dostęp do konta szybko przywrócono.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Głośny wyciek danych medycznych Polaków. Blisko 30 mln zł kary dla ALAB Laboratoria",
+    "link": "https://cyberdefence24.pl/biznes-i-finanse/glosny-wyciek-danych-medycznych-polakow-blisko-30-mln-zl-kary-dla-alab-laboratoria",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "29 994 426 zł kary z RODO dla ALAB Laboratoria.",
+        "link": "https://sekurak.pl/29-994-426-zl-kary-z-rodo-dla-alab-laboratoria/",
+        "source": "sekurak.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "UODO poinformował o wycieku danych medycznych ponad 200 tys. osób po ataku ransomware na ALAB Laboratoria, co skutkowało karą 29 994 426 zł.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "UODO poinformowało o wycieku danych medycznych ponad 200 tys. osób po ataku ransomware na ALAB Laboratoria, co skutkowało karą 29 994 426 zł.",
+        "after": "UODO poinformował o wycieku danych medycznych ponad 200 tys. osób po ataku ransomware na ALAB Laboratoria, co skutkowało karą 29 994 426 zł.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H411",
+      "H432"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Amerykańskie dowództwo zaatakowane przez hakerów",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/amerykanskie-dowodztwo-zaatakowane-przez-hakerow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "US Cyber Command padło ofiarą cyberataku przeprowadzonego przez hakerów spoza USA, podobnie jak wcześniejsze ataki na platformy US Air Force, bez podanych informacji o szkodach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

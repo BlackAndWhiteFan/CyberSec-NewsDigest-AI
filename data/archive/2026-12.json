@@ -3108,5 +3108,344 @@
     "language": [],
     "terms": [],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "NemesIIS: Krytyczna podatność w oprogramowaniu .NET Framework umożliwiająca zdalne wykonanie kodu",
+    "link": "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+    "source": "moje.cert.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Luka NemesIIS użyta w atakach zaledwie kilka godzin po jej ujawnieniu",
+        "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "source": "huntress.com"
+      },
+      {
+        "title": "Analiza wykorzystania podatności NemesIIS",
+        "link": "https://www.slcyber.io/research/nemesiis-writeup",
+        "source": "slcyber.io"
+      },
+      {
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "IIS2Bleed: Krytyczna podatność w składniku HTTP.sys systemu operacyjnego Windows",
+        "link": "https://moje.cert.pl/komunikaty/2026/226/krytyczna-podatnosc-w-skladniku-httpsys-systemu-operacyjnego-windows/",
+        "source": "moje.cert.pl"
+      },
+      {
+        "title": "Analiza wykorzystania podatności IIS2Bleed",
+        "link": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+        "source": "equixly.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana i Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "after": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H166",
+      "H349",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Kolejna krytyczna, aktywnie wykorzystywana podatność CVE-2026-105519 serwera WWW IIS",
+    "link": "https://moje.cert.pl/komunikaty/2026/231/kolejna-krytyczna-aktywnie-wykorzystywana-podatnosc-cve-2026-105519-serwera-www-iis/",
+    "source": "moje.cert.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": true,
+    "summary": "CERT Polska poinformował o krytycznej luce CVE-2026-105519 w serwerze IIS, pozwalającej atakującemu bez uwierzytelnienia obejść ograniczenia i potencjalnie zdalnie wykonać kod. Luka jest aktywnie wykorzystywana, a Microsoft wydał awaryjną łatkę wymagającą ponownego uruchomienia. Po aktualizacji zaleca się rotację kluczy machineKey, aby zablokować ewentualny dostęp napastnika.",
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "kev": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska poinformował o krytycznej luce CVE-2026-105519 w serwerze IIS, pozwalającej atakującemu bez uwierzytelnienia obejść ograniczenia i potencjalnie wykonać kod zdalnie. Luka jest aktywnie wykorzystywana, a Microsoft wydał awaryjną łatkę wymagającą ponownego uruchomienia. Po aktualizacji zaleca się rotację kluczy machineKey, aby usunąć ewentualny dostęp napastnika.",
+        "after": "CERT Polska poinformował o krytycznej luce CVE-2026-105519 w serwerze IIS, pozwalającej atakującemu bez uwierzytelnienia obejść ograniczenia i potencjalnie zdalnie wykonać kod. Luka jest aktywnie wykorzystywana, a Microsoft wydał awaryjną łatkę wymagającą ponownego uruchomienia. Po aktualizacji zaleca się rotację kluczy machineKey, aby zablokować ewentualny dostęp napastnika.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Wyciekły paszporty VIP-ów. Na liście m.in. Emmanuel Macron, Bill Gates, Sam Altman",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-paszporty-vip-ow-na-liscie-min-emmanuel-macron-bill-gates-sam-altman",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Podczas konferencji Black Hat Europe badacz Eaton Zveare ujawnił wyciek danych paszportowych VIP-ów, w tym Emmanuela Macrona i Billa Gatesa, z systemów granicznych sześciu państw afrykańskich i dwóch azjatyckich. Do wycieku doszło przez krytyczne luki w API typu BOLA i BFLA oraz brak uwierzytelnienia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Podczas konferencji Black Hat Europe badacz Eaton Zveare ujawnił wyciek danych paszportowych VIP-ów, w tym Emmanuela Macrona i Billa Gatesa, z systemów granicznych sześciu afrykańskich i dwóch azjatyckich państw. Dane zostały ujawnione przez krytyczne luki API typu BOLA i BFLA oraz brak uwierzytelniania.",
+        "after": "Podczas konferencji Black Hat Europe badacz Eaton Zveare ujawnił wyciek danych paszportowych VIP-ów, w tym Emmanuela Macrona i Billa Gatesa, z systemów granicznych sześciu państw afrykańskich i dwóch azjatyckich. Do wycieku doszło przez krytyczne luki w API typu BOLA i BFLA oraz brak uwierzytelnienia.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H368",
+      "H411",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze z Trail of Bits i OpenAI odkryli kilka krytycznych podatności w bibliotece orjson, które mogą umożliwić podwyższenie uprawnień, dostęp do wrażliwych danych i wykonanie dowolnego kodu. Luki nie zostały naprawione w najnowszych wersjach 3.12.0 i 3.13.0, a projekt nie wydał jeszcze łatki.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H182",
+      "H746"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "F5 Networks ostrzegło przed dwiema lukami w BIG-IP APM – CVE-2026-145717 umożliwiającą zdalne wykonanie kodu bez uwierzytelnienia oraz CVE-2026-144435 pozwalającą na SSRF do usług HTTP w sieci lokalnej. Obie luki były wykorzystywane w atakach, a F5 wydało aktualizacje, przy czym CVE-2026-144435 usunięto w wersji 10.160.5.1.",
+    "cves": [
+      "CVE-2026-145717"
+    ],
+    "kev": [
+      "CVE-2026-145717"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "F5 Networks ostrzegło przed dwoma lukami w BIG-IP APM – CVE-2026-145717 umożliwiającą zdalne wykonanie kodu bez uwierzytelnienia oraz CVE-2026-144435 pozwalającą na SSRF do usług HTTP w sieci lokalnej. Obie luki były wykorzystywane w rzeczywistych atakach i F5 wydał aktualizacje, przy czym CVE-2026-144435 usunięto w wersji 10.160.5.1.",
+        "after": "F5 Networks ostrzegło przed dwiema lukami w BIG-IP APM – CVE-2026-145717 umożliwiającą zdalne wykonanie kodu bez uwierzytelnienia oraz CVE-2026-144435 pozwalającą na SSRF do usług HTTP w sieci lokalnej. Obie luki były wykorzystywane w atakach, a F5 wydało aktualizacje, przy czym CVE-2026-144435 usunięto w wersji 10.160.5.1.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H067",
+      "H150"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Grupa Plume Castle (dawniej UNC6851) wykorzystała lukę zero-day w Microsoft SharePoint Server (CVE-2026-56164) dwa miesiące przed wydaniem poprawki. Atak obejmował także bootkit FLASHHILL odporny na modyfikacje oprogramowania układowego na bramkach Citrix NetScaler, a Microsoft wskazał, że standardowe łatanie i restart nie usuwają zagrożenia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa Plume Castle (dawniej UNC6851) wykorzystała zero-day w Microsoft SharePoint Server (CVE-2026-56164) dwa miesiące przed wydaniem poprawki. Atak obejmował także firmware-odporny bootkit FLASHHILL na bramkach Citrix NetScaler, a Microsoft wskazał, że standardowe łatanie i restart nie usuwają zagrożenia.",
+        "after": "Grupa Plume Castle (dawniej UNC6851) wykorzystała lukę zero-day w Microsoft SharePoint Server (CVE-2026-56164) dwa miesiące przed wydaniem poprawki. Atak obejmował także bootkit FLASHHILL odporny na modyfikacje oprogramowania układowego na bramkach Citrix NetScaler, a Microsoft wskazał, że standardowe łatanie i restart nie usuwają zagrożenia.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H159",
+      "H166"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacz Eaton Zveare odkrył luki w portalach imigracyjnych kilku państw, które pozwalały niezalogowanemu użytkownikowi przeglądać dane paszportowe i wizy oraz zatwierdzać lub odrzucać wnioski. W Nigerii luka umożliwiała dostęp do 830 000 wniosków paszportowych z 54 krajów oraz kontrolę nad 2,47 mln krajowych wniosków, a system został już naprawiony.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacz Eaton Zveare odkrył luki w portalach imigracyjnych kilku państw, które pozwalały nieautoryzowanemu użytkownikowi przeglądać dane paszportowe i wizy oraz zatwierdzać lub odrzucać wnioski. W Nigerii luka umożliwiała dostęp do 830 000 wniosków paszportowych z 54 krajów oraz kontrolę nad 2,47 mln krajowych aplikacji, a system został już naprawiony.",
+        "after": "Badacz Eaton Zveare odkrył luki w portalach imigracyjnych kilku państw, które pozwalały niezalogowanemu użytkownikowi przeglądać dane paszportowe i wizy oraz zatwierdzać lub odrzucać wnioski. W Nigerii luka umożliwiała dostęp do 830 000 wniosków paszportowych z 54 krajów oraz kontrolę nad 2,47 mln krajowych wniosków, a system został już naprawiony.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "30 mln zł kary dla ALAB za wyciek z 2023 r. Spółka się odwoła",
+    "link": "https://niebezpiecznik.pl/post/niemal-30-mln-zl-kary-dla-alab-za-wyciek-sprzed-trzech-lat/",
+    "source": "niebezpiecznik.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "30 mln zł kary dla ALAB Laboratoria. Spółka zapowiada walkę w sądzie",
+        "link": "https://cyberdefence24.pl/biznes-i-finanse/30-mln-zl-kary-dla-alab-laboratoria-spolka-zapowiada-walke-w-sadzie",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "UODO nałożył na firmę ALAB karę 30 mln zł za wyciek danych osobowych i medycznych z końca 2023 r., w którym ujawniono 54 000 wyników badań oraz dokumenty pracownicze. Wyciek dotyczył około 200 tys. osób, a firma planuje odwołać się od decyzji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "UODO nałożyło na firmę ALAB karę 30 mln zł za wyciek danych osobowych i medycznych z końca 2023 r., w którym ujawniono 54 000 wyników badań oraz dokumenty pracownicze. Wyciek dotyczył około 200 tys. osób, a firma planuje odwołać się od decyzji.",
+        "after": "UODO nałożył na firmę ALAB karę 30 mln zł za wyciek danych osobowych i medycznych z końca 2023 r., w którym ujawniono 54 000 wyników badań oraz dokumenty pracownicze. Wyciek dotyczył około 200 tys. osób, a firma planuje odwołać się od decyzji.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H432"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Wyciek danych z KFC / Pizza Hut",
+    "link": "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "AmRest poinformował klientów KFC i Pizza Hut o nieuprawnionym dostępie do baz danych dostawcy Stuart Polska w dniach 6–7 grudnia 2026 r., w wyniku którego skopiowano dane osobowe zamawiających, m.in. imię, nazwisko, adres i telefon. W komunikacie nie wspomniano o wycieku haseł.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Cyberatak na Certum z użyciem AI. Problemy z podpisem elektronicznym",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-certum-z-uzyciem-ai-problemy-z-podpisem-elektronicznym",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "Cyberatak na Certum, zapewniającej m.in. usługi potwierdzającej tożsamość w internecie.",
+        "link": "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
+        "source": "sekurak.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Certum doświadczyło wielowektorowego ataku z użyciem sztucznej inteligencji w dniach 3–6 grudnia 2026 r., który dotknął systemów usług zaufania, w tym modułu wnioskowania o podpis elektroniczny. Incydent objął mniej niż 0,1% użytkowników i nie wymaga dodatkowych działań po stronie klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Certum doświadczyło wielowektorowego ataku z użyciem sztucznej inteligencji w dniach 3–6 grudnia 2026 r., który dotknął systemy usług zaufania, w tym moduł wnioskowania o podpis elektroniczny. Incydent objął mniej niż 0,1 % użytkowników i nie wymaga dodatkowych działań po stronie klientów.",
+        "after": "Certum doświadczyło wielowektorowego ataku z użyciem sztucznej inteligencji w dniach 3–6 grudnia 2026 r., który dotknął systemów usług zaufania, w tym modułu wnioskowania o podpis elektroniczny. Incydent objął mniej niż 0,1% użytkowników i nie wymaga dodatkowych działań po stronie klientów.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.8-flash"
   }
 ]

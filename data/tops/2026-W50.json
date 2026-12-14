@@ -1,0 +1,430 @@
+[
+  {
+    "period": "2026-W50",
+    "kind": "week",
+    "rank": 1,
+    "title": "NemesIIS: Krytyczna podatność w oprogramowaniu .NET Framework umożliwiająca zdalne wykonanie kodu",
+    "link": "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+    "summary": "Krytyczna luka NemesIIS (CVE-2026-142748) w Microsoft IIS i .NET Framework umożliwia zdalne wykonanie kodu bez uwierzytelnienia. 10 grudnia ujawniono ataki zero-click zaledwie jednym żądaniem HTTP, które objęły ponad 3 200 serwerów. Podatność jest aktywnie wykorzystywana, a Microsoft wydał awaryjną łatkę także dla drugiej luki w IIS. Poprawka jest dostępna w grudniowej paczce Patch Tuesday, a dla Azure WAF udostępniono reguły tymczasowe.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 22,
+    "sources": 10,
+    "first_date": "2026-12-09",
+    "kev": [
+      "CVE-2026-105519",
+      "CVE-2026-142748"
+    ],
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "links": [
+      "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+      "https://moje.cert.pl/komunikaty/2026/231/kolejna-krytyczna-aktywnie-wykorzystywana-podatnosc-cve-2026-105519-serwera-www-iis/",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/",
+      "https://kapitanhack.pl/co-zagraza-serwerom-iis-nemesiis-i-iis2bleed/",
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "securityweek.com",
+        "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "bleepingcomputer.com",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "thehackernews.com",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "thehackernews.com",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "securityweek.com",
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+      },
+      {
+        "date": "2026-12-10",
+        "source": "therecord.media",
+        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+        "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "sekurak.pl",
+        "title": "Uwaga, kolejna krytyczna podatność dotykająca IIS / Windows.",
+        "link": "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "kapitanhack.pl",
+        "title": "Co zagraża serwerom IIS? NemesIIS i IIS2Bleed",
+        "link": "https://kapitanhack.pl/co-zagraza-serwerom-iis-nemesiis-i-iis2bleed/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "securityweek.com",
+        "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+        "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "NemesIIS: Krytyczna podatność w oprogramowaniu .NET Framework umożliwiająca zdalne wykonanie kodu",
+        "link": "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "huntress.com",
+        "title": "Luka NemesIIS użyta w atakach zaledwie kilka godzin po jej ujawnieniu",
+        "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "slcyber.io",
+        "title": "Analiza wykorzystania podatności NemesIIS",
+        "link": "https://www.slcyber.io/research/nemesiis-writeup"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "thehackernews.com",
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "IIS2Bleed: Krytyczna podatność w składniku HTTP.sys systemu operacyjnego Windows",
+        "link": "https://moje.cert.pl/komunikaty/2026/226/krytyczna-podatnosc-w-skladniku-httpsys-systemu-operacyjnego-windows/"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "equixly.com",
+        "title": "Analiza wykorzystania podatności IIS2Bleed",
+        "link": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "Kolejna krytyczna, aktywnie wykorzystywana podatność CVE-2026-105519 serwera WWW IIS",
+        "link": "https://moje.cert.pl/komunikaty/2026/231/kolejna-krytyczna-aktywnie-wykorzystywana-podatnosc-cve-2026-105519-serwera-www-iis/"
+      }
+    ],
+    "terms": [
+      "H093",
+      "H150",
+      "H159",
+      "H164",
+      "H166",
+      "H349",
+      "H434"
+    ]
+  },
+  {
+    "period": "2026-W50",
+    "kind": "week",
+    "rank": 2,
+    "title": "Krytyczna podatność w Microsoft Exchange. Zagrożona poczta elektroniczna",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+    "summary": "Krytyczna luka zero-day CVE-2026-145693 w Microsoft Exchange Server pozwala niezalogowanemu atakującemu czytać i wysyłać e-maile w imieniu ofiary. 8 grudnia Microsoft poinformował o trwających atakach XSS na użytkowników modułu Outlook Web Access. Podatność jest aktywnie wykorzystywana i znajduje się w katalogu CISA KEV. Producent udostępnił tymczasowe obejście problemu, a stała poprawka jest dostępna tylko dla wydania Exchange Server Subscription Edition.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 10,
+    "sources": 6,
+    "first_date": "2026-12-08",
+    "kev": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "cves": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "links": [
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+      "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "thehackernews.com",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "securityweek.com",
+        "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+        "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "securityweek.com",
+        "title": "US Power Giant NRG Reveals Customer Data Theft",
+        "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "cyberdefence24.pl",
+        "title": "Krytyczna podatność w Microsoft Exchange. Zagrożona poczta elektroniczna",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "kapitanhack.pl",
+        "title": "Nowy zero-day w Microsoft Exchange. Luka CVE-2026-145693 jest aktywnie wykorzystywana, a poprawki nie ma",
+        "link": "https://kapitanhack.pl/nowy-zero-day-w-microsoft-exchange-luka-cve-2026-145693-jest-aktywnie-wykorzystywana-a-poprawki-nie-ma/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "thehackernews.com",
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "bleepingcomputer.com",
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "krebsonsecurity.com",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+      }
+    ],
+    "terms": [
+      "H089",
+      "H150",
+      "H159",
+      "H164"
+    ]
+  },
+  {
+    "period": "2026-W50",
+    "kind": "week",
+    "rank": 3,
+    "title": "Absolutnie krytyczna podatność w TeamViewer (10/10 w skali krytyczności CVSS). Łatajcie się!",
+    "link": "https://sekurak.pl/absolutnie-krytyczna-podatnosc-w-teamviewer-10-10-w-skali-krytycznosci-cvss-latajcie-sie/",
+    "summary": "Krytyczna luka CVE-2026-125690 w oprogramowaniu TeamViewer pozwala na zdalne wykonanie kodu przez sieć i otrzymała ocenę CVSS 10,0. 8 grudnia producent ostrzegł przed podatnością i zastosował ochronę serwerową blokującą połączenia z nowych urządzeń. Łatka została opublikowana w wersjach 15.84.7 oraz 15.64.12.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 5,
+    "sources": 4,
+    "first_date": "2026-12-08",
+    "kev": [],
+    "cves": [
+      "CVE-2026-125690"
+    ],
+    "links": [
+      "https://sekurak.pl/absolutnie-krytyczna-podatnosc-w-teamviewer-10-10-w-skali-krytycznosci-cvss-latajcie-sie/",
+      "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "source": "thehackernews.com",
+        "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+        "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      },
+      {
+        "date": "2026-12-08",
+        "source": "bleepingcomputer.com",
+        "title": "TeamViewer urges customers to patch max severity RCE chain",
+        "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "sekurak.pl",
+        "title": "Absolutnie krytyczna podatność w TeamViewer (10/10 w skali krytyczności CVSS). Łatajcie się!",
+        "link": "https://sekurak.pl/absolutnie-krytyczna-podatnosc-w-teamviewer-10-10-w-skali-krytycznosci-cvss-latajcie-sie/"
+      },
+      {
+        "date": "2026-12-09",
+        "source": "cyberdefence24.pl",
+        "title": "Krytyczna luka w TeamViewerze. Pilna aktualizacja",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/krytyczna-luka-w-teamviewerze-pilna-aktualizacja"
+      },
+      {
+        "date": "2026-12-12",
+        "source": "bleepingcomputer.com",
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H151",
+      "H164",
+      "H166",
+      "H182",
+      "H746"
+    ]
+  },
+  {
+    "period": "2026-W50",
+    "kind": "week",
+    "rank": 4,
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "summary": "Podatność zero-day CVE-2026-131530 w Cisco Secure Email Gateway pozwala niezalogowanym napastnikom uzyskać pełny dostęp do konta root. 11 grudnia Cisco ostrzegło przed aktywnymi atakami z użyciem złośliwych nagłówków e-mail. Luka jest aktywnie wykorzystywana i trafiła do katalogu CISA KEV. Problem dotyczy wersji silnika Anti-Spam starszych niż 3.13.3-118, w których udostępniono poprawkę.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 4,
+    "sources": 3,
+    "first_date": "2026-12-07",
+    "kev": [
+      "CVE-2026-131530"
+    ],
+    "cves": [
+      "CVE-2026-131530"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-07",
+        "source": "bleepingcomputer.com",
+        "title": "Liberty Mutual investigates data breach after hackers email customers",
+        "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "securityweek.com",
+        "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+        "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+      }
+    ],
+    "terms": [
+      "H056",
+      "H150",
+      "H159",
+      "H189",
+      "H257",
+      "H411"
+    ]
+  },
+  {
+    "period": "2026-W50",
+    "kind": "week",
+    "rank": 5,
+    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "summary": "Krytyczna luka CVE-2026-147577 w oprogramowaniu FortiManager i FortiAnalyzer firmy Fortinet umożliwia obejście uwierzytelniania i wykonanie kodu. 11 grudnia poinformowano o atakach z wykorzystaniem tej podatności, a agencje federalne otrzymały nakaz wdrożenia łatek do 13 grudnia 2026 roku. Podatność jest aktywnie wykorzystywana i znajduje się w katalogu CISA KEV. Producent wydał poprawki dla tej luki oraz dla błędu CVE-2026-149137.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-11",
+    "kev": [
+      "CVE-2026-147577"
+    ],
+    "cves": [
+      "CVE-2026-147577"
+    ],
+    "links": [
+      "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+        "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-11",
+        "source": "securityweek.com",
+        "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+        "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+      }
+    ],
+    "terms": [
+      "H133",
+      "H150",
+      "H725",
+      "H746"
+    ]
+  }
+]

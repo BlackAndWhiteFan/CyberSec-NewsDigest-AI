@@ -3447,5 +3447,288 @@
     ],
     "terms": [],
     "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "W grudniu Microsoft załatał 1314 podatności, w tym cztery typu 0-day",
+    "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+    "source": "crowdstrike.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Podatność XSS w Microsoft Exchange Server SE wykorzystywana w atakach",
+        "link": "https://moje.cert.pl/komunikaty/2026/224/podatnosc-xss-w-microsoft-exchange-server-se-wykorzystywana-w-atakach/",
+        "source": "moje.cert.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "Microsoft wydał w grudniu 2026 aktualizację zabezpieczeń, w której załatano 1 314 podatności, w tym cztery luki zero-day, m.in. CVE-2026-116709 i CVE-2026-116711 umożliwiające zdalne wykonanie kodu w Hyper-V. Luka znajduje się w katalogu CISA KEV i jest wykorzystywana w atakach.",
+    "cves": [
+      "CVE-2026-116709",
+      "CVE-2026-116711",
+      "CVE-2026-116713",
+      "CVE-2026-118158",
+      "CVE-2026-122804",
+      "CVE-2026-130143",
+      "CVE-2026-130228",
+      "CVE-2026-130273",
+      "CVE-2026-141671",
+      "CVE-2026-145693"
+    ],
+    "kev": [
+      "CVE-2026-145693"
+    ],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft wydał w grudniu 2026 aktualizację zabezpieczeń, w której załatano 1 314 podatności, w tym cztery zero-day, m.in. CVE-2026-116709 i CVE-2026-116711 umożliwiające zdalne wykonanie kodu w Hyper-V. Luka znajduje się w katalogu CISA KEV i jest wykorzystywana w atakach.",
+        "after": "Microsoft wydał w grudniu 2026 aktualizację zabezpieczeń, w której załatano 1 314 podatności, w tym cztery luki zero-day, m.in. CVE-2026-116709 i CVE-2026-116711 umożliwiające zdalne wykonanie kodu w Hyper-V. Luka znajduje się w katalogu CISA KEV i jest wykorzystywana w atakach.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Atak hakerski na systemy reklamacyjne PLL LOT. Sprawcy pobrali dane",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-hakerski-na-systemy-reklamacyjne-pll-lot-sprawcy-pobrali-dane",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Polska Grupa Lotnicza poinformowała o ataku hakerskim na systemy reklamacyjne PLL LOT, w wyniku którego sprawcy pobrali część danych przy użyciu przejętych danych logowania. Incydent został wykryty i dostęp zablokowano, co ograniczyło dalsze szkody.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Włamanie do polskiego sklepu z linami i łańcuchami. Zagrożone dane klientów",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wlamanie-do-polskiego-sklepu-z-linami-i-lancuchami-zagrozone-dane-klientow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Firma Uniseil ujawniła włamanie do swojego sklepu internetowego, w wyniku którego atakujący uzyskał dostęp do kont klientów, haseł w postaci hashy (skrótów haseł) oraz wiadomości z formularza kontaktowego. Dodatkowo wprowadzono złośliwy skrypt ClickFix wyświetlający fałszywą stronę weryfikacji Cloudflare, co uruchamiało malware u kilkuset odwiedzających.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Firma Uniseil ujawniła włamanie do swojego sklepu internetowego, w wyniku którego atakujący uzyskał dostęp do kont klientów, haseł w postaci hashy oraz wiadomości z formularza kontaktowego. Dodatkowo wprowadzono złośliwy skrypt ClickFix wyświetlający fałszywą stronę weryfikacji Cloudflare, co uruchamiało malware u kilkuset odwiedzających.",
+        "after": "Firma Uniseil ujawniła włamanie do swojego sklepu internetowego, w wyniku którego atakujący uzyskał dostęp do kont klientów, haseł w postaci hashy (skrótów haseł) oraz wiadomości z formularza kontaktowego. Dodatkowo wprowadzono złośliwy skrypt ClickFix wyświetlający fałszywą stronę weryfikacji Cloudflare, co uruchamiało malware u kilkuset odwiedzających.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [
+      "H028",
+      "H031"
+    ],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Gry komputerowe uratują świat ;-) Badacze przetestowali sprytny sposób na zamulanie cyberataków prowadzonych z wykorzystaniem AI.",
+    "link": "https://sekurak.pl/gry-komputerowe-uratuja-swiat-badacze-przetestowali-sprytny-sposob-na-zamulanie-cyberatakow-prowadzonych-z-wykorzystaniem-ai/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze z Tracebit przetestowali metodę zamulania ataków wykorzystujących AI, polegającą na wprowadzaniu do infrastruktury treści typu „Wygraj Tetrisa i otrzymaj klucz AWS”.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Wyciek haseł oraz e-maili z Wizz Air. Co robić?",
+    "link": "https://sekurak.pl/wyciek-hasel-oraz-e-maili-z-wizz-air-co-robic/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Wizz Air poinformował o wycieku haseł i adresów e-mail w postaci hashy (skrótów haseł), co umożliwia ich odszyfrowanie przy słabych hasłach. Użytkownicy zostali wezwani do zmiany haseł na silniejsze, przy czym maksymalna długość hasła w serwisie wynosi 16 znaków.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Wizz Air poinformował o wycieku haseł i adresów e-mail w postaci hashy, co umożliwia ich odszyfrowanie przy słabych hasłach. Użytkownicy zostali wezwani do zmiany haseł na silniejsze, przy czym maksymalna długość hasła w serwisie wynosi 16 znaków.",
+        "after": "Wizz Air poinformował o wycieku haseł i adresów e-mail w postaci hashy (skrótów haseł), co umożliwia ich odszyfrowanie przy słabych hasłach. Użytkownicy zostali wezwani do zmiany haseł na silniejsze, przy czym maksymalna długość hasła w serwisie wynosi 16 znaków.",
+        "model": "Gemini gemini-3.8-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.8-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Od fałszywego mandatu do kradzieży danych. Oszuści podszywają się pod Inspekcję Transportu Drogowego",
+    "link": "https://www.sirt.pl/od-falszywego-mandatu-do-kradziezy-danych-oszusci-podszywaja-sie-pod-inspekcje-transportu-drogowego/",
+    "source": "sirt.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Cyberprzestępcy rozsyłają SMS-y, podszywając się pod Główny Inspektorat Transportu Drogowego, grożąc dodatkowymi kosztami za rzekome mandaty. Wiadomości kierują do fałszywych stron, gdzie formularze służą do wyłudzania danych kart płatniczych. Oszuści wykorzystują fakt, że kierowcy nie zawsze wiedzą o wykroczeniach zarejestrowanych przez fotoradary.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cyberprzestępcy rozsyłają SMS-y podszywając się pod Główny Inspektorat Transportu Drogowego, grożąc dodatkowymi kosztami za rzekome mandaty. Wiadomości kierują do fałszywych stron, gdzie formularze służą do wyłudzania danych kart płatniczych. Oszuści wykorzystują fakt, że kierowcy nie zawsze wiedzą o wykroczeniach zarejestrowanych przez fotoradary.",
+        "after": "Cyberprzestępcy rozsyłają SMS-y, podszywając się pod Główny Inspektorat Transportu Drogowego, grożąc dodatkowymi kosztami za rzekome mandaty. Wiadomości kierują do fałszywych stron, gdzie formularze służą do wyłudzania danych kart płatniczych. Oszuści wykorzystują fakt, że kierowcy nie zawsze wiedzą o wykroczeniach zarejestrowanych przez fotoradary.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Wyciek danych z NABU. Ujawniono adresy funkcjonariuszy i ich rodzin",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/wojna-w-ukrainie/wyciek-danych-z-nabu-ujawniono-adresy-funkcjonariuszy-i-ich-rodzin",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Z Narodowego Biura Antykorupcyjnego Ukrainy wyciekły dane osobowe pracowników i ich rodzin, w tym adresy domowe i numery telefonów. Funkcjonariusze otrzymują telefony z pytaniami i prowokacjami, co NABU traktuje jako wywieranie presji. Biuro domaga się śledztwa w celu ustalenia sprawców wycieku.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Wyciekły dane pół miliona pasażerów Ryanaira",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-pol-miliona-pasazerow-ryanaira",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Ryanair potwierdził wyciek danych około pół miliona pasażerów, obejmujący imiona, nazwiska, dane kontaktowe i numery rezerwacji. Incydent jest skutkiem cyberataku na systemy APEXX, zewnętrznego dostawcy usług płatniczych, który wstrzymał obsługę płatności linii. Firma powiadomiła organy ochrony danych i klientów, a dane finansowe nie zostały naruszone.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Nestlé bada potencjalny cyberatak. Dwie grupy hakerskie twierdzą, że wykradły dane",
+    "link": "https://kapitanhack.pl/nestle-bada-potencjalny-cyberatak-dwie-grupy-hakerskie-twierdza-ze-wykradly-dane/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Wyciek danych konsumentów Nestlé. Zażądano okupu",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-konsumentow-nestle-zazadano-okupu",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "Grupa Emperador opublikowała na stronie w sieci Tor 51 GB danych Nestlé, twierdząc, że wykradła je z usługi Azure AD. Zbiór ma zawierać 988 tysięcy rekordów pracowniczych i 138 tysięcy zdjęć, a hakerzy żądają okupu w wysokości 80 milionów dolarów do 26 grudnia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H381"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Avant Data Breach Impacts Close to 11 Million People",
+        "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "HashiCorp potwierdziło, że nieautoryzowany dostęp do usługi HCP Terraform dotknął niewielką grupę klientów, a usługa pozostaje wyłączona od środy. Firma zawiesiła usługę, aby powstrzymać nieautoryzowaną aktywność i wzmocnić zabezpieczenia przed przywróceniem działania.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "HashiCorp potwierdził, że nieautoryzowany dostęp do usługi HCP Terraform dotknął niewielkiej grupy klientów, a usługa pozostaje wyłączona od środy. Firma zawiesiła usługę, aby powstrzymać nieautoryzowaną aktywność i wzmocnić zabezpieczenia przed przywróceniem działania.",
+        "after": "HashiCorp potwierdziło, że nieautoryzowany dostęp do usługi HCP Terraform dotknął niewielką grupę klientów, a usługa pozostaje wyłączona od środy. Firma zawiesiła usługę, aby powstrzymać nieautoryzowaną aktywność i wzmocnić zabezpieczenia przed przywróceniem działania.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H693"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

@@ -92,6 +92,13 @@ Zmienione pliki: `data/styl_unikaj.csv`, `data/reguly_jezyka.md`,
 `src/summary_quality.py`, `src/ai_summaries.py`, `src/event_grouping.py`,
 `src/test_v62.py` (nowy), `docs/karton.html`, README (PL/EN).
 
+**Dopisek 15.12.2026 (krok K5: nowy mirror do Prasówki):** mirror
+językowy i mirror pojęciowy z pliku-matki v111 (2026-12-08). Pięć nowych
+haseł z grupy o kryptografii postkwantowej: H749 „zbierz teraz,
+odszyfruj później” (HNDL), H750 kryptografia kratowa, H751 schemat
+hybrydowy, H752 zwinność kryptograficzna, H753 wycofywanie słabych
+algorytmów. Kod bez zmian.
+
 ------------------------------------------------------------------------
 
 ## v61 · Mniej echa, więcej treści --- 07.12.2026
@@ -3150,6 +3157,12 @@ Changes:
 Changed files: `data/styl_unikaj.csv`, `data/reguly_jezyka.md`,
 `src/summary_quality.py`, `src/ai_summaries.py`, `src/event_grouping.py`,
 `src/test_v62.py` (new), `docs/karton.html`, README (PL/EN).
+
+**Addendum 2026-12-15 (step K5: new mirror for the digest):** language
+and concept mirrors from mother workbook v111 (2026-12-08). Five new
+post-quantum entries: H749 harvest now, decrypt later (HNDL), H750
+lattice-based cryptography, H751 hybrid scheme, H752 crypto-agility, H753
+algorithm deprecation and migration. No code change.
 
 ------------------------------------------------------------------------
 

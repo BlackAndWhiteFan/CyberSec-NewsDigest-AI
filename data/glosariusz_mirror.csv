@@ -1,4 +1,4 @@
-﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v105 · 2026-11-24 · CC BY-NC-ND 4.0 · © Jan Wolski.
+﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v111 · 2026-12-08 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;termin_en;forma;nawias;regula;unikaj
 H001;adware;adware;;;
 H002;bloatware;bloatware;;;
@@ -748,6 +748,11 @@ H745;order of volatility;kolejność ulotności dowodów;;;
 H746;code execution (from AI output);wykonanie kodu z wyjścia AI;;;
 H747;Security Service Edge (SSE);SSE;;;
 H748;Group Managed Service Accounts (gMSA);gMSA;;;
+H749;harvest now, decrypt later (HNDL);zbierz teraz, odszyfruj później;;;
+H750;lattice-based cryptography;kryptografia kratowa;;;
+H751;hybrid (PQC) scheme;schemat hybrydowy;;;
+H752;cryptographic agility (crypto-agility);zwinność kryptograficzna;;;
+H753;algorithm deprecation and migration;wycofywanie słabych algorytmów;;;
 DOP-18;write blocker;bloker zapisu;;;
 DOP-19;dwell time / mean time to detect;czas przebywania / MTTD;;;
 DOP-20;beaconing;sygnalizowanie C2;;;

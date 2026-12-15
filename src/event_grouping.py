@@ -681,6 +681,45 @@ def same_story_words(summary_a, summary_b, frequency, count):
     return shared >= STORY_SHARED_STEMS and shared / min(len(stems_a), len(stems_b)) >= STORY_OVERLAP
 
 
+# v63: names that appear in many unrelated summaries (CERT Polska templates).
+COMMON_NAME_STEMS = frozenset({"polska", "polski", "cert"})
+
+
+def name_stems(summary):
+    """v63: stems of names (capitalized words inside a sentence) and of long
+    numbers (CVE ids, amounts, versions) in a summary."""
+    stems = set()
+
+    for sentence in re.split(r"(?<=[.!?])\s+", summary):
+        words = re.findall(r"[\wąćęłńóśźżĄĆĘŁŃÓŚŹŻ][\w.-]*", sentence)
+
+        for word in words[1:]:
+            word = word.rstrip(".-")
+
+            if re.fullmatch(r"CVE-\d{4}-\d+|[\d.]*\d{4,}[\d.]*", word):
+                stems.add(word.lower())
+            elif word[0].isupper() and len(word) >= 4 and not (word.isupper() and len(word) <= 4):
+                # Short acronyms (API, PHP, USD, LPE) are words, not names.
+                stem = word.lower()[:6]
+
+                if stem not in COMMON_NAME_STEMS:
+                    stems.add(stem)
+
+    return stems
+
+
+def continues_story(summary, earlier_summary, frequency, count):
+    """v63: a summary continues an earlier one (another day) when they share
+    the core of their words (same_story_words) and at least one name or long
+    number. Across days the words alone joined unrelated stories on the
+    archive (Ipsos / Maersk, two CERT Polska notices); with a shared name only
+    real follow-ups remain (SAP 5 and 8.12, the UK ban 4 and 5.12, Veeam,
+    Drupal, Foxconn, Java4shell…)."""
+    return bool(name_stems(summary) & name_stems(earlier_summary)) and same_story_words(
+        summary, earlier_summary, frequency, count
+    )
+
+
 def same_story(article_a, article_b, frequency=None, count=0):
     """v44: two summaries tell the same story when they share two amounts,
     or one amount and one name (checked on the archive since 19.10.2026:

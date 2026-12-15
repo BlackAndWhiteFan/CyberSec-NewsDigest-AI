@@ -24,6 +24,40 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v63 · Ciąg dalszy po treści --- 08.12.2026
+
+**Sprawa z poprzednich 7 dni to ciąg dalszy także wtedy, gdy wczoraj
+tytuł był po angielsku, a dziś po polsku; „PQC” w kategorii zaleceń.**
+
+Powód: prasówka z 8.12.2026 – SAP (kapitanhack.pl 5.12, BleepingComputer
+8.12) trafił do NAJWAŻNIEJSZYCH zamiast do CIĄGU DALSZEGO; ciąg dalszy
+rozpoznawano tylko po tytułach i numerach CVE. Artykuł SecurityWeek z
+1.12 o ataku na PQC znalezionym przez AI dostałby po v58 nadal 0 punktów
+(w tytule tylko skrót „PQC”).
+
+Zmiany:
+
+- **Ciąg dalszy po treści** (`src/main.py`,
+  `mark_continuations_by_story`; `src/event_grouping.py`,
+  `continues_story`): streszczenie dziś i streszczenie z archiwum
+  ostatnich 7 dni to ta sama sprawa, gdy mają wspólny rdzeń słów (jak w
+  v61) i co najmniej jedną wspólną nazwę albo długą liczbę (CVE, kwota,
+  wersja). Krótkie skróty (API, PHP, USD) i „CERT Polska” nie liczą się
+  jako nazwy. Log: `Ciąg dalszy po treści streszczeń: N`. Na archiwum
+  listopada i grudnia dodaje tylko powiązane sprawy (SAP, brytyjski
+  zakaz, GPT-6 Cyber, Silent Crow, Binance, Microsoft Entra); bez nazwy
+  odpadały pomyłki typu Railway / Northflank i dwa komunikaty CERT
+  Polska.
+- **Słowo „PQC”** w kategorii zaleceń i kryptografii postkwantowej.
+- **Karton Prasówki** odświeżony do v63. **Testy**: `src/test_v63.py`;
+  razem 554.
+
+Zmienione pliki: `src/main.py`, `src/event_grouping.py`,
+`src/article_selection.py`, `src/test_v63.py` (nowy), `docs/karton.html`,
+README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v62 · Eksploatacja i fakty --- 07.12.2026
 
 **„Eksploatacja” podatności dozwolona; korektor nie dopisuje faktów;
@@ -3056,6 +3090,36 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v63 · Continuation by content --- 2026-12-08
+
+**A story of the last 7 days is a continuation also when yesterday's
+title was English and today's is Polish; "PQC" in the guidance
+category.**
+
+Reason: the digest of 8 Dec 2026 – SAP (kapitanhack.pl 5 Dec,
+BleepingComputer 8 Dec) landed under NAJWAŻNIEJSZE instead of CIĄG
+DALSZY; continuations were recognised only by titles and CVE ids. The
+SecurityWeek article of 1 Dec on the AI-found attack on PQC would still
+score 0 after v58 (only the acronym "PQC" in the title).
+
+Changes:
+
+- **Continuation by content** (`mark_continuations_by_story`,
+  `continues_story`): today's summary and a summary from the last 7 days
+  are the same story when they share the core of their words (as in v61)
+  and at least one name or long number (CVE, amount, version). Short
+  acronyms and "CERT Polska" do not count as names. On the November and
+  December archive it adds only related stories.
+- **"PQC"** in the guidance and post-quantum category.
+- **Karton Prasówki** refreshed to v63. **Tests**: `src/test_v63.py`; 554
+  in total.
+
+Changed files: `src/main.py`, `src/event_grouping.py`,
+`src/article_selection.py`, `src/test_v63.py` (new), `docs/karton.html`,
+README (PL/EN).
 
 ------------------------------------------------------------------------
 

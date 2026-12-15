@@ -3730,5 +3730,334 @@
       "H693"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "NASA i Departament Energii USA ofiarami cyberataków z użyciem AI",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/nasa-i-departament-energii-usa-ofiarami-cyberatakow-z-uzyciem-ai",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+        "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+        "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka jest wymieniona w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "after": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Fałszywe zwroty podatku. CSIRT KNF ostrzega przed kradzieżą danych kart",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/falszywe-zwroty-podatku-csirt-knf-ostrzega-przed-kradzieza-danych-kart",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "guidance"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "CSIRT KNF ostrzegł przed fałszywymi stronami podszywającymi się pod portal podatki.gov.pl, które mają wyłudzić dane kart płatniczych od polskich internautów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H435"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "W bibliotece języka Python fastcore odkryto krytyczną podatność typu path traversal CVE-2026-65320, umożliwiającą zapis plików poza katalogiem docelowym. Pomimo kilku wydań, w tym 2.3.20, luka pozostaje niezałatana.",
+    "cves": [
+      "CVE-2026-65320"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W bibliotece Python fastcore odkryto krytyczną podatność path traversal CVE-2026-65320, umożliwiającą zapis plików poza katalogiem docelowym. Pomimo kilku wydań, w tym 2.3.20, luka pozostaje niezałatana.",
+        "after": "W bibliotece języka Python fastcore odkryto krytyczną podatność typu path traversal CVE-2026-65320, umożliwiającą zapis plików poza katalogiem docelowym. Pomimo kilku wydań, w tym 2.3.20, luka pozostaje niezałatana.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H075",
+      "H150",
+      "H164"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Kryptos Logic dostarczyło luki zero-day wykorzystywane w spyware Predator od 2021 do 2024 roku, co umożliwiło włamania na telefony.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Kryptos Logic dostarczyło zero-dayy wykorzystywane w spyware Predator od 2021 do 2024, co umożliwiło włamania na telefony.",
+        "after": "Kryptos Logic dostarczyło luki zero-day wykorzystywane w spyware Predator od 2021 do 2024 roku, co umożliwiło włamania na telefony.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H012",
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Mitel wydał zaktualizowany skrypt hardeningowy dla MiCollab v10.3 i MiVB SVI R2.1.0.9, aby ograniczyć ryzyko aktywnie wykorzystywanych luk. Skrypt zapewnia dodatkową kompatybilność i ma być stosowany do czasu pojawienia się poprawek.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Mitel wydał zaktualizowany skrypt hardeningowy dla MiCollab v10.3 i MiVB SVI R2.1.0.9, aby ograniczyć ryzyko aktywnie wykorzystywanych luk. Skrypt ma dodatkową kompatybilność i ma być stosowany do czasu pojawienia się poprawek.",
+        "after": "Mitel wydał zaktualizowany skrypt hardeningowy dla MiCollab v10.3 i MiVB SVI R2.1.0.9, aby ograniczyć ryzyko aktywnie wykorzystywanych luk. Skrypt zapewnia dodatkową kompatybilność i ma być stosowany do czasu pojawienia się poprawek.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H340"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Polska z partnerami uderza w gang ransomware Akira. Międzynarodowa operacja Dystopia",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/polska-z-partnerami-uderza-w-gang-ransomware-akira-miedzynarodowa-operacja-dystopia",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+        "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "International law enforcement maneuver takes down Akira ransomware gang",
+        "link": "https://therecord.media/akira-ransomware-takedown",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Polska i partnerzy międzynarodowi przeprowadzili operację Dystopia przeciwko grupie ransomware Akira, zakłócając kluczową infrastrukturę przestępczą. Operacja ostrzegła ponad 1 650 potencjalnych ofiar, a FBI podało, że Akira jest odpowiedzialna za co najmniej 1 830 ataków w USA i uzyskała ponad 400 mln USD okupów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Cyberatak to też problem zarządu. CERT Polska o ransomware",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-to-tez-problem-zarzadu-cert-polska-o-ransomware",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska opublikował poradnik o ransomware, podkreślając, że atak wymaga decyzji zarządu i koordynacji wielu zespołów. W nowelizacji ustawy o Krajowym Systemie Cyberbezpieczeństwa wprowadzono osobistą odpowiedzialność kierowników, z karą do 300% miesięcznego wynagrodzenia w podmiotach prywatnych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska opublikował poradnik o ransomware, podkreślając, że atak wymaga decyzji zarządu i koordynacji wielu zespołów. W nowelizacji ustawy o Krajowym Systemie Cyberbezpieczeństwa wprowadzono osobistą odpowiedzialność kierowników, z karą do 300 % miesięcznego wynagrodzenia w podmiotach prywatnych.",
+        "after": "CERT Polska opublikował poradnik o ransomware, podkreślając, że atak wymaga decyzji zarządu i koordynacji wielu zespołów. W nowelizacji ustawy o Krajowym Systemie Cyberbezpieczeństwa wprowadzono osobistą odpowiedzialność kierowników, z karą do 300% miesięcznego wynagrodzenia w podmiotach prywatnych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "„U nas to się nie wydarzy”. Najdroższe założenie w cyberbezpieczeństwie",
+    "link": "https://cert.pl/posts/2026/12/poradnik-ransomware/",
+    "source": "cert.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Artykuł ostrzega, że żadna organizacja nie może zakładać, że ransomware jej nie dotknie, ponieważ atak wymaga nie tylko działań IT, ale też decyzji biznesowych i komunikacji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Artykuł ostrzega, że żadna organizacja nie może zakładać, że ransomware nie dotknie jej, ponieważ atak wymaga nie tylko działań IT, ale też decyzji biznesowych i komunikacji.",
+        "after": "Artykuł ostrzega, że żadna organizacja nie może zakładać, że ransomware jej nie dotknie, ponieważ atak wymaga nie tylko działań IT, ale też decyzji biznesowych i komunikacji.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Mandiant opisuje, że sprawcy niszczą serwery backupów przed szyfrowaniem, co wymusza na MSP integrację ochrony, wykrywania i odzyskiwania w jednej strategii. Raport Verizon 2026 wskazuje, że 31% naruszeń rozpoczyna się od wykorzystania luk w oprogramowaniu, co wymaga od MSP zabezpieczenia nie tylko backupów, ale i punktów dostępu, takich jak konta SaaS i narzędzia RMM.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Mandiant opisuje, że zagrożeniowcy niszczą serwery backupów przed szyfrowaniem, co wymusza na MSP integrację ochrony, wykrywania i odzyskiwania w jednej strategii. Raport Verizon 2026 wskazuje, że 31 % naruszeń rozpoczyna się od wykorzystania luk w oprogramowaniu, co wymaga od MSP zabezpieczenia nie tylko backupów, ale i punktów dostępu takich jak konta SaaS i narzędzia RMM.",
+        "after": "Mandiant opisuje, że sprawcy niszczą serwery backupów przed szyfrowaniem, co wymusza na MSP integrację ochrony, wykrywania i odzyskiwania w jednej strategii. Raport Verizon 2026 wskazuje, że 31% naruszeń rozpoczyna się od wykorzystania luk w oprogramowaniu, co wymaga od MSP zabezpieczenia nie tylko backupów, ale i punktów dostępu, takich jak konta SaaS i narzędzia RMM.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H267",
+      "H284",
+      "H358",
+      "H372",
+      "H509",
+      "H693"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [
+      {
+        "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+        "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Firma Deloitte poinformowała pracowników o wycieku danych płacowych, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart firmowych. Incydent wykryto 21 września 2026 r., a firma podjęła kroki blokujące dostęp i powiadomiła organy ścigania. Nie stwierdzono wycieku danych w sieci.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Deloitte poinformował pracowników o wycieku danych płacowych, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart firmowych. Incydent wykryto 21 września 2026, a firma podjęła kroki blokujące dostęp i powiadomiła organy ścigania. Nie stwierdzono wycieku danych w sieci.",
+        "after": "Firma Deloitte poinformowała pracowników o wycieku danych płacowych, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart firmowych. Incydent wykryto 21 września 2026 r., a firma podjęła kroki blokujące dostęp i powiadomiła organy ścigania. Nie stwierdzono wycieku danych w sieci.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

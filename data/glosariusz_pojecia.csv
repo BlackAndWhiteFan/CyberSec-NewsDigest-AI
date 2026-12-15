@@ -1,4 +1,4 @@
-# Mirror pojęciowy CyberSec Mozaika · plik-matka v107 · 2026-12-05 · CC BY-NC-ND 4.0 · © Jan Wolski.
+# Mirror pojęciowy CyberSec Mozaika · plik-matka v111 · 2026-12-08 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;kategoria;etap_ukc;technika_mitre;cwe;ciag
 H001;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;Z1
 H002;Złośliwe oprogramowanie;;;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
@@ -69,7 +69,7 @@ H066;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploita
 H067;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-918: SSRF;W2 – Kontrola dostępu w aplikacjach
 H068;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-502: Deserialization of Untrusted Data;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: IDOR (niezabezpieczone odwołanie do obiektu))
 H069;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-434: Unrestricted File Upload;U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
-H070;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-284: Improper Access Control;W2 – Kontrola dostępu w aplikacjach
+H070;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-284: Improper Access Control;W2 – Kontrola dostępu w aplikacjach, I4 – Wejście bez poprawnego uwierzytelnienia
 H071;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-639: Authorization Bypass (IDOR);W2 – Kontrola dostępu w aplikacjach
 H072;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-601: Open Redirect;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
 H073;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: dependency confusion (pomylenie zależności))
@@ -129,7 +129,7 @@ H126;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 8 – Sterowanie (C
 H127;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;T2, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
 H128;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1040 – Network Sniffing;;N1 – Model OSI: mapa, na której dzieje się atak
 H129;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1584.001 – Compromise Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
-H130;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A2 – Phishing krok po kroku
+H130;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A2 – Phishing krok po kroku, I4 – Wejście bez poprawnego uwierzytelnienia
 H131;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);T1584.001 – Compromise Infrastructure: Domains;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS spoofing / cache poisoning (zatruwanie pamięci DNS))
 H132;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 9 – Pivot / przeskok (Pivoting);;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: MAC flooding (zalewanie przełącznika))
 H133;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu
@@ -200,12 +200,12 @@ H197;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w si
 H198;Tożsamość i uwierzytelnianie;;;;I3 – API i tożsamość w chmurze
 H199;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: potwierdzanie tożsamości)
 H200;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
-H201;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-384: Session Fixation;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
+H201;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-384: Session Fixation;I4 – Wejście bez poprawnego uwierzytelnienia
 H202;Tożsamość i uwierzytelnianie;;;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: OpenID Connect)
 H203;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
 H204;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
 H205;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
-H206;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
+H206;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja, I4 – Wejście bez poprawnego uwierzytelnienia
 H207;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
 H208;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
 H209;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
@@ -216,7 +216,7 @@ H213;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w si
 H214;Tożsamość i uwierzytelnianie;;;;T2
 H215;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: zasada najmniejszych uprawnień)
 H216;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
-H217;Tożsamość i uwierzytelnianie;;;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: stale credentials (porzucone poświadczenia))
+H217;Tożsamość i uwierzytelnianie;;;;I4 – Wejście bez poprawnego uwierzytelnienia
 H218;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
 H219;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1558.002 – Silver Ticket (+ T1550.003 Pass the Ticket);;T2 – Active Directory od środka: bilety, przekaźniki, trwałość, U2 – Od phishingu do domeny (AD), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
 H220;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: kontrola dostępu)
@@ -231,7 +231,7 @@ H228;Tożsamość i uwierzytelnianie;;;;T2
 H229;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
 H230;Tożsamość i uwierzytelnianie;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
 H231;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
-H232;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H232;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), I4 – Wejście bez poprawnego uwierzytelnienia
 H233;Tożsamość i uwierzytelnianie;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
 H234;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;W2 – Kontrola dostępu w aplikacjach
 H235;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
@@ -407,7 +407,7 @@ H404;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od poli
 H405;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
 H406;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawo do bycia zapomnianym / podmiot danych)
 H407;Prawo, standardy i instytucje;;;;G1 – Dokumenty i zgodność: od polityki do audytu
-H408;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: struktury ładu)
+H408;Prawo, standardy i instytucje;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
 H409;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
 H410;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: ocena, wybór i monitorowanie dostawców)
 H411;Prawo, standardy i instytucje;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;D2 – Prywatność i RODO w praktyce
@@ -724,7 +724,7 @@ H721;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorz
 H722;Ataki na aplikacje i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: flagi ochronne ciasteczek)
 H723;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1485 – Data Destruction;;U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
 H724;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: poprawka, łatka)
-H725;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-287, CWE-288;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: Broken Access Control (nieprawidłowa kontrola dostępu))
+H725;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-287, CWE-288;I4 – Wejście bez poprawnego uwierzytelnienia
 H726;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1574.002 – Hijack Execution Flow: DLL Side-Loading;;→ L2 – Kod w cudzym procesie: wstrzykiwanie i porywanie DLL (najbliżej: DLL hijacking (porwanie biblioteki DLL))
 H727;Ataki na aplikacje i kod;I (Wejście) · 6 – Utrwalenie (Persistence);T1505.003 – Web Shell;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
 H728;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1053.005 – Scheduled Task;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
@@ -748,3 +748,8 @@ H745;Infrastruktura i obrona;;;;O2 – Reagowanie na incydent: od wykrycia do wn
 H746;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
 H747;Infrastruktura i obrona;;;;N2 – Obrona sieci: segmentacja i strefy
 H748;Infrastruktura i obrona;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
+H749;Prywatność i kryptografia;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
+H750;Prywatność i kryptografia;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
+H751;Prywatność i kryptografia;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
+H752;Architektura, procesy i dobre praktyki;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
+H753;Architektura, procesy i dobre praktyki;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej

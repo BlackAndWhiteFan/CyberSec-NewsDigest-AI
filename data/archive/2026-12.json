@@ -4059,5 +4059,293 @@
       "H411"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "ARTEX – hakerzy na autopilocie. Jak agenty AI piszą exploity, wynoszą sekrety i czy jesteśmy w stanie je zatrzymać? [WYWIAD]",
+    "link": "https://sekurak.pl/artex-hakerzy-na-autopilocie-jak-agenty-ai-pisza-exploity-wynosza-sekrety-i-czy-jestesmy-w-stanie-je-zatrzymac-wywiad/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "W wywiadzie Tomasz Turba opisuje, jak framework ARTEX oparty na AI jest używany przez hakerów do kradzieży danych, m.in. 67 tys. rekordów z banków w Korei Południowej i ok. 8,2 mln rekordów z ponad 90 organizacji. Mechanika ataków pozostaje typowa – przejęte poświadczenia, wystawione API i niezałatane systemy – jedynie czas ich realizacji został skrócony.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W wywiadzie Tomasz Turba opisuje, jak framework AI ARTEX jest używany przez hakerów do wycieków danych, m.in. 67 tys. rekordów z południowokoreańskich banków i ok. 8,2 mln rekordów z ponad 90 organizacji. Mechanika ataków pozostaje typowa – przejęte poświadczenia, wystawione API i niezałatane systemy – jedynie czas ich realizacji został skrócony.",
+        "after": "W wywiadzie Tomasz Turba opisuje, jak framework ARTEX oparty na AI jest używany przez hakerów do kradzieży danych, m.in. 67 tys. rekordów z banków w Korei Południowej i ok. 8,2 mln rekordów z ponad 90 organizacji. Mechanika ataków pozostaje typowa – przejęte poświadczenia, wystawione API i niezałatane systemy – jedynie czas ich realizacji został skrócony.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H207",
+      "H217",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę w Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+        "after": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę w Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+    "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Kryptos Logic został oskarżony o dostarczanie luk zero-day w systemach iOS i Android firmie Intellexa, producentowi spyware Predator. Exploity były wykorzystywane w potwierdzonych atakach w Grecji, Egipcie i Angoli.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "zero-dayów",
+        "form": "zero-dayów",
+        "suggestion": "luk zero-day",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Kryptos Logic został oskarżony o dostarczanie zero-dayów iOS i Android firmie Intellexa, producentowi spyware Predator. Exploity były wykorzystywane w potwierdzonych atakach w Grecji, Egipcie i Angoli.",
+        "after": "Kryptos Logic został oskarżony o dostarczanie luk zero-day w systemach iOS i Android firmie Intellexa, producentowi spyware Predator. Exploity były wykorzystywane w potwierdzonych atakach w Grecji, Egipcie i Angoli.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H012",
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Atak na dużego ubezpieczyciela. Wyciekły dane polskich klientów",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-na-duzego-ubezpieczyciela-wyciekly-dane-polskich-klientow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Vienna Life potwierdziło cyberatak, w wyniku którego wyciekły dane osobowe części klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H399"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Polska i Wielka Brytania przypisały ataki FSB. Sojusznicy wyrażają solidarność",
+    "link": "https://cyberdefence24.pl/polityka-i-prawo/polska-i-wielka-brytania-przypisaly-ataki-fsb-sojusznicy-wyrazaja-solidarnosc",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Wielka Brytania i Polska przypisały rosyjskiej FSB ataki na sektor energetyczny w Wielkiej Brytanii oraz na farmy wiatrowe i elektrociepłownię w Polsce.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Wielka Brytania i Polska przypisały rosyjskim FSB ataki na sektor energetyczny w UK oraz na farmy wiatrowe i elektrociepłownię w Polsce.",
+        "after": "Wielka Brytania i Polska przypisały rosyjskiej FSB ataki na sektor energetyczny w Wielkiej Brytanii oraz na farmy wiatrowe i elektrociepłownię w Polsce.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Rosjanie atakują brytyjską energetykę. Ta sama jednostka uderzyła wcześniej w Polskę",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/rosjanie-atakuja-brytyjska-energetyke-ta-sama-jednostka-uderzyla-wczesniej-w-polske",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Wielka Brytania oskarżyła Rosję o cyberatak wymierzony w sektor energetyczny, przypisując go Centrum 16 Federalnej Służby Bezpieczeństwa. Atak nie zakłócił dostaw energii i nie ujawniono szczegółów technicznych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Rok po cyberataku na polską energetykę. Co naprawdę powinien sprawdzić audyt OZE?",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/rok-po-cyberataku-na-polska-energetyke-co-naprawde-powinien-sprawdzic-audyt-oze",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Ekspert Stormshield wskazał, że po cyberataku z grudnia 2025 r. audyt OZE powinien obejmować inwentaryzację urządzeń, połączeń, kont dostępowych i zależności od dostawców, aby zwiększyć odporność infrastruktury energetycznej.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Hiszpański operator płatności Redsys potwierdził naruszenie części bramki płatności internetowych, co mogło narazić na wyciek dane 500 000 kart płatniczych. Firma nie odnotowała przypadków oszustw i podjęła działania monitorujące.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Hiszpański operator płatności Redsys potwierdził naruszenie części bramki e-commerce, co mogło narazić na wyciek dane 500 000 kart płatniczych. Firma nie odnotowała przypadków oszustw i podjęła działania monitorujące.",
+        "after": "Hiszpański operator płatności Redsys potwierdził naruszenie części bramki płatności internetowych, co mogło narazić na wyciek dane 500 000 kart płatniczych. Firma nie odnotowała przypadków oszustw i podjęła działania monitorujące.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Barnes & Noble poinformowało klientów o wycieku danych po ataku na dostawcę Yotpo, w którym ujawniono imiona, nazwiska, adresy e-mail i numery telefonów. Firma ostrzegła przed phishingiem wykorzystującym te informacje, ale nie doszło do wycieku danych płatniczych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Barnes & Noble poinformowało klientów o wycieku danych po ataku na dostawcę Yotpo, w którym ujawniono imiona, nazwiska, adresy e-mail i telefon. Firma ostrzegła przed phishingiem wykorzystującym te informacje, ale nie doszło do wycieku danych płatniczych.",
+        "after": "Barnes & Noble poinformowało klientów o wycieku danych po ataku na dostawcę Yotpo, w którym ujawniono imiona, nazwiska, adresy e-mail i numery telefonów. Firma ostrzegła przed phishingiem wykorzystującym te informacje, ale nie doszło do wycieku danych płatniczych.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Podatności w oprogramowaniu Mailgoose",
+    "link": "https://cert.pl/posts/2026/12/CVE-2026-151669/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska otrzymał zgłoszenie o dwóch podatnościach typu niekontrolowane zużycie zasobów (Uncontrolled Resource Consumption) w oprogramowaniu Mailgoose: CVE-2026-151669 w module SMTP oraz CVE-2026-151670 w funkcji validate_ssl. Obie luki umożliwiają atakującemu wyczerpanie pamięci Redis lub zasobów wątków, co może uniemożliwić korzystanie z serwisu.",
+    "cves": [
+      "CVE-2026-151669",
+      "CVE-2026-151670"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska otrzymał zgłoszenie o dwóch podatnościach typu Uncontrolled Resource Consumption w oprogramowaniu Mailgoose: CVE-2026-151669 w module SMTP oraz CVE-2026-151670 w funkcji validate_ssl. Obie luki umożliwiają atakującemu wyczerpanie pamięci Redis lub zasobów wątków, co może uniemożliwić korzystanie z serwisu.",
+        "after": "CERT Polska otrzymał zgłoszenie o dwóch podatnościach typu niekontrolowane zużycie zasobów (Uncontrolled Resource Consumption) w oprogramowaniu Mailgoose: CVE-2026-151669 w module SMTP oraz CVE-2026-151670 w funkcji validate_ssl. Obie luki umożliwiają atakującemu wyczerpanie pamięci Redis lub zasobów wątków, co może uniemożliwić korzystanie z serwisu.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H434"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

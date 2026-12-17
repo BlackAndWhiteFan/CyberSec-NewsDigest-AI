@@ -77,13 +77,16 @@ Zmiany (`src/article_selection.py`):
   2–3 streszczenia. Groq odrzucał to jako za duże (HTTP 413 Payload Too
   Large) i kod sam wycinał zdania. W trzecim teście odrzucił tak
   streszczenie Orlenu. Teraz prośba niesie tylko artykuły i streszczenia
-  z problemami (w próbie 7 razy mniej tekstu).
+  z problemami (w próbie 7 razy mniej tekstu). Czwarty test pokazał, że to
+  za mało (cztery z pięciu streszczeń partii miały uwagi), więc każde
+  streszczenie z problemami idzie do poprawki osobno, z limitem 1000
+  tokenów odpowiedzi zamiast 2000 (Groq wlicza je do rozmiaru prośby).
 - **Pozycja bez streszczenia naprawdę na końcu**: z karą −3 CyberFolks
   (7 punktów) prowadził prasówkę testową 18.12 bez streszczenia, a Orlen
   bez streszczenia wypadł. Teraz kara to −100: taka pozycja wchodzi tylko
   wtedy, gdy brakuje pozycji ze streszczeniem.
 - **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
-  razem 564.
+  razem 565.
 
 Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (nowy),
 `docs/karton.html`, README (PL/EN).
@@ -3202,9 +3205,10 @@ Changes (`src/article_selection.py`):
   was led by a score-3 article while another one in it scored 4; Orlen made
   the 14 candidates but fell out of the final 10.
 - **Shorter correction request**: only the articles and summaries with
-  problems go back to the AI (Groq refused the full batch with HTTP 413).
+  problems go back to the AI (Groq refused the full batch with HTTP 413),
+  one summary per request, with 1000 answer tokens instead of 2000.
 - **An item without a summary goes truly last** (−100 instead of −3).
-- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 564
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 565
   in total.
 
 Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (new),

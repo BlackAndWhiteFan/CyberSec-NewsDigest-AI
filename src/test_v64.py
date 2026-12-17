@@ -80,3 +80,21 @@ class TestRankAndGrouping(unittest.TestCase):
         fixed = a.correction_messages(messages, content, {4: ["problem"]})
         self.assertEqual([item["id"] for item in json.loads(fixed[1]["content"])["artykuly"]], [4])
         self.assertEqual([item["id"] for item in json.loads(fixed[2]["content"])["streszczenia"]], [4])
+
+    def test_each_problem_summary_gets_its_own_request(self):
+        import json
+        from unittest import mock
+        import ai_summaries as a
+        calls = []
+
+        def fake(provider, key, messages, opener, sleep, max_tokens=2000):
+            ids = [item["id"] for item in json.loads(messages[-2]["content"])["streszczenia"]]
+            calls.append((ids, max_tokens))
+            return json.dumps({"streszczenia": [{"id": ids[0], "tekst": "Poprawione streszczenie."}]})
+
+        problems = {1: ["a"], 2: ["b"]}
+        content = json.dumps({"streszczenia": [{"id": 1, "tekst": "x"}, {"id": 2, "tekst": "y"}]})
+        with mock.patch.object(a, "ask_provider", fake), mock.patch.object(a, "find_problems", lambda *z: problems):
+            a.enforce_rules({"name": "P"}, "k", [{"role": "user", "content": "{}"}], content,
+                            {1: "x", 2: "y"}, None, None)
+        self.assertEqual(calls, [([1], a.CORRECTION_TOKENS), ([2], a.CORRECTION_TOKENS)])

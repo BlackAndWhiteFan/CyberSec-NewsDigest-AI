@@ -35,3 +35,20 @@ class TestWiderSieve(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestRankAndGrouping(unittest.TestCase):
+    def test_wide_story_outranks_single_headline(self):
+        orlen = {"title": "ORLEN potwierdza atak hakerski", "link": "https://cyberdefence24.pl/orlen", "description": "",
+                 "related": [{"title": "Poważny cyberatak na Orlen", "link": "https://sekurak.pl/orlen"},
+                             {"title": "Cyberatak na Orlen", "link": "https://cyberdefence24.pl/orlen2"}]}
+        single = {"title": "Hackers Exploit Critical Barracuda Flaw", "link": "https://thehackernews.com/b", "description": ""}
+        self.assertGreater(s.candidate_rank(orlen), s.candidate_rank(single))
+
+    def test_lowercase_word_is_not_the_product_name(self):
+        from event_grouping import document_frequency, same_event
+        a = "Krytyczna luka w Oracle Database nieodkryta przez 24 lata. Czym jest Oracle24Shell?"
+        b = "Redis suffers security breach exposing customer database backups"
+        self.assertFalse(same_event(a, b, document_frequency([a, b])))
+        c = "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Code"
+        self.assertTrue(same_event(a, c, document_frequency([a, c])))

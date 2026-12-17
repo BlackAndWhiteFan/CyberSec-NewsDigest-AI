@@ -607,6 +607,19 @@ def limit_daily(articles, limit=DAILY_ITEMS):
     return [articles[index] for index in kept]
 
 
+def candidate_rank(article):
+    """v64: keyword score plus the breadth of the story (other services in the
+    same group, up to 3) and a Polish source (+1), as in daily_rank. On 17.12.2026 the Orlen cyberattack – three articles
+    from sekurak.pl and CyberDefence24, score 4 – lost its place among the 14
+    candidates to single English headlines scoring 5–7, because the ranking
+    looked at keywords only."""
+    return (
+        prioritize_article(article)
+        + min(len(article.get("related", [])), 3)
+        + source_domain(article).endswith(".pl")
+    )
+
+
 def select_top_articles(articles, limit=20, min_score=MIN_PRIORITY_SCORE):
     """Return the highest-priority relevant articles, up to the limit.
 
@@ -622,7 +635,7 @@ def select_top_articles(articles, limit=20, min_score=MIN_PRIORITY_SCORE):
         raise ValueError("limit must not be negative")
 
     candidates = relevant_articles(articles, min_score)
-    ranked_articles = sorted(candidates, key=prioritize_article, reverse=True)
+    ranked_articles = sorted(candidates, key=candidate_rank, reverse=True)
 
     selected = []
     per_source = {}

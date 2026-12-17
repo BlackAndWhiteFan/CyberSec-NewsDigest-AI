@@ -55,10 +55,20 @@ Zmiany (`src/article_selection.py`):
 - „threats” i „law” razem liczą się raz (+2), żeby sprawa z malware i
   zatrzymaniem nie wyprzedziła krytycznej luki.
 - **Wykluczenie**: „emerges from stealth” (start-upy z finansowaniem).
+- **Kolejność kandydatów** (`candidate_rank`): do 14 kandydatów kod
+  wybierał tylko po punktach za słowa kluczowe. W teście z gałęzi 17.12
+  cyberatak na Orlen (trzy artykuły z sekurak.pl i CyberDefence24, 4
+  punkty) przegrał z pojedynczymi angielskimi tytułami za 5–7 punktów.
+  Teraz liczy się też szerokość sprawy (inne serwisy, do +3) i polskie
+  źródło (+1), tak jak w ostatecznym wyborze 10 pozycji.
+- **Grupowanie** (`common_word_in`): nazwa z jednego tytułu („Oracle
+  Database”) nie łączy się ze zwykłym słowem pisanym małą literą w
+  tytule zdaniowym („…exposing customer database backups”, Redis 17.12).
+  Na archiwum rozdziela tylko dwie inne błędne pary.
 - **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
-  razem 558.
+  razem 560.
 
-Zmienione pliki: `src/article_selection.py`, `src/test_v64.py` (nowy),
+Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (nowy),
 `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
@@ -3162,10 +3172,18 @@ Changes (`src/article_selection.py`):
   group or malware name from `data/nazwy_wlasne.csv`).
 - "threats" and "law" count once together (+2).
 - **Exclusion**: "emerges from stealth".
-- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 558
+- **Candidate order** (`candidate_rank`): the 14 candidates were chosen by
+  keyword score only, so in the branch test of 17 Dec the Orlen
+  cyberattack (three articles, score 4) lost to single English headlines
+  scoring 5–7. Now the breadth of the story (up to +3) and a Polish source
+  (+1) count too, as in the final cut.
+- **Grouping** (`common_word_in`): a name in one title ("Oracle Database")
+  does not match an ordinary lowercase word in a sentence-case title
+  ("…customer database backups", Redis, 17 Dec).
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 560
   in total.
 
-Changed files: `src/article_selection.py`, `src/test_v64.py` (new),
+Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (new),
 `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------

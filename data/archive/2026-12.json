@@ -4347,5 +4347,359 @@
       "H434"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+        "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Broadcom ostrzegło, że luka CVE-2026-123903 w usłudze vmdir VMware vCenter Server umożliwia obejście uwierzytelniania i została wykorzystana przez grupę AI-asystowaną w ataku na japoński serwer 8.0.0. Exploit jest wymieniony w katalogu CISA KEV, a producent nie podał obejścia. Poprawka dostępna w wersjach vCenter 8.0 U3m, 9.0.2.0300, 9.1.2 i 5.2.5.",
+    "cves": [
+      "CVE-2026-123903"
+    ],
+    "kev": [
+      "CVE-2026-123903"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H153",
+      "H154",
+      "H725"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "CISA wezwała agencje federalne do natychmiastowego załatania krytycznej luki CVE-2026-142119 w OnlyOffice Workspace, która pozwala atakującemu bez uwierzytelnienia wykonać dowolne polecenia jako konto serwisowe. Luka była wykorzystywana w atakach przed wydaniem poprawki, a poprawka została wprowadzona w wersji 12.9.0 Workspace i Community Server.",
+    "cves": [
+      "CVE-2026-142119"
+    ],
+    "kev": [
+      "CVE-2026-142119"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA wezwało agencje federalne do natychmiastowego załatania krytycznej luki CVE-2026-142119 w OnlyOffice Workspace, która pozwala niezalogowanemu atakującemu wykonać dowolne polecenia jako konto serwisowe. Luka była wykorzystywana w rzeczywistych atakach przed wydaniem poprawki, a poprawka wprowadzona w wersji 12.9.0 Workspace i Community Server.",
+        "after": "CISA wezwała agencje federalne do natychmiastowego załatania krytycznej luki CVE-2026-142119 w OnlyOffice Workspace, która pozwala atakującemu bez uwierzytelnienia wykonać dowolne polecenia jako konto serwisowe. Luka była wykorzystywana w atakach przed wydaniem poprawki, a poprawka została wprowadzona w wersji 12.9.0 Workspace i Community Server.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H159",
+      "H190"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Cyberatak na giganta cyberbezpieczeństwa. Trend Micro potwierdza wyciek danych",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-giganta-cyberbezpieczenstwa-trend-micro-potwierdza-wyciek-danych",
+        "source": "cyberdefence24.pl"
+      },
+      {
+        "title": "Włamanie do Trend Micro. Krytyczna luka w Microsoft IIS doprowadziła do wycieku danych klientów i partnerów",
+        "link": "https://kapitanhack.pl/wlamanie-do-trend-micro-krytyczna-luka-w-microsoft-iis-doprowadzila-do-wycieku-danych-klientow-i-partnerow/",
+        "source": "kapitanhack.pl"
+      },
+      {
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "kev": [
+      "CVE-2026-142748"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godzin. Luka została zgłoszona 9 grudnia i już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "after": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H150",
+      "H166"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Atak z użyciem AI na polskiego hostingodawcę. Incydent w CyberFolks",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "poland"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "CyberFolks poinformował o incydencie z nocy z 12 na 13 grudnia 2026, w którym nieuprawniona osoba uzyskała dostęp do serwera hostingowego przy użyciu luki w oprogramowaniu klienta i narzędzi AI, tworząc backdoory oraz kopiując niektóre pliki klientów. Dostęp umożliwił operacje na przechowywanych danych, a serwer przywrócono z kopii zapasowej po około dobie.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CyberFolks poinformowało o incydencie z nocy 12-13 grudnia 2026, w którym nieuprawniona osoba uzyskała dostęp do serwera hostingowego przy użyciu luki w oprogramowaniu klienta i narzędzi AI, tworząc backdoory oraz kopiując niektóre pliki klientów. Dostęp umożliwił operacje na przechowywanych danych, a serwer przywrócono z kopii zapasowej po około dobie.",
+        "after": "CyberFolks poinformował o incydencie z nocy z 12 na 13 grudnia 2026, w którym nieuprawniona osoba uzyskała dostęp do serwera hostingowego przy użyciu luki w oprogramowaniu klienta i narzędzi AI, tworząc backdoory oraz kopiując niektóre pliki klientów. Dostęp umożliwił operacje na przechowywanych danych, a serwer przywrócono z kopii zapasowej po około dobie.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "OMEGA ujawniło wyciek danych klientów po wykorzystaniu luki w zewnętrznym komponencie łączącym sklep internetowy z dostawcami płatności. Wyciek obejmuje dane zamówień z lat 2017-2021, ale nie zawiera numerów kart, kont bankowych ani haseł.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Hostelworld poinformowało klientów o wycieku danych, który miał miejsce 10 grudnia. Sprawcy wykorzystali podatność w systemach IT platformy. Firma nie podała liczby poszkodowanych ani szczegółów technicznych incydentu.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Hostelworld poinformowało klientów o wycieku danych, do którego doszło 10 grudnia, gdy sprawcy wykorzystali podatność w systemach IT platformy. Hostelworld nie podało liczby poszkodowanych ani szczegółów technicznych incydentu.",
+        "after": "Hostelworld poinformowało klientów o wycieku danych, który miał miejsce 10 grudnia. Sprawcy wykorzystali podatność w systemach IT platformy. Firma nie podała liczby poszkodowanych ani szczegółów technicznych incydentu.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H164",
+      "H372",
+      "H411",
+      "H457"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+        "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Cisco ostrzegło przed aktywnym wykorzystywaniem krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD. Luka umożliwia zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Znajduje się ona w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji zabezpieczeń. Urządzenia podatne to te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+    "cves": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "kev": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cisco ostrzegło o aktywnym wykorzystywaniu krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD, która pozwala na zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Luka jest w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji hardening. Urządzenia podatne są te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+        "after": "Cisco ostrzegło przed aktywnym wykorzystywaniem krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD. Luka umożliwia zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Znajduje się ona w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji zabezpieczeń. Urządzenia podatne to te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H151",
+      "H154",
+      "H166",
+      "H189",
+      "H322"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "source": "krebsonsecurity.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "FBI ostrzega przed wzrostem automatycznych ataków z użyciem ARTEX, narzędzia do testów penetracyjnych opartego na AI, które pozwala na szybkie łańcuchowanie błędów konfiguracji i kradzież poświadczeń. Twórca ARTEX usunął kod z GitHuba w październiku, ale powstały już dziesiątki forków, takich jak CyberStrikeAI i Cairn. Atakujący wykorzystują te platformy do przejmowania kontroli administracyjnej nad celami bez konieczności znajomości nowych luk zero-day.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Wyciek z Vienna Life objął dane klientów z Polski. Ubezpieczyciel komentuje",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-vienna-life-objal-dane-klientow-z-polski-ubezpieczyciel-komentuje",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "Wyciek z Vienna Life (w szczególności wyciekły numery dowodów osobistych)",
+        "link": "https://sekurak.pl/wyciek-z-vienna-life-w-szczegolnosci-wyciekly-numery-dowodow-osobistych/",
+        "source": "sekurak.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Vienna Life potwierdziło wyciek danych, obejmujący m.in. numery PESEL i dowodów osobistych klientów. Do incydentu doszło w jednym z systemów przechowujących dane nieaktywnych polis. Firma poinformowała o nim 15 grudnia, a skala zdarzenia jest nadal ustalana.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Vienna Life potwierdziło wyciek danych obejmujący m.in. numery PESEL i dowodów osobistych klientów, do którego doszło w jednym z systemów przechowujących dane nieaktywnych polis. Firma informowała o incydencie 15 grudnia, a skala zdarzenia jest nadal ustalana.",
+        "after": "Vienna Life potwierdziło wyciek danych, obejmujący m.in. numery PESEL i dowodów osobistych klientów. Do incydentu doszło w jednym z systemów przechowujących dane nieaktywnych polis. Firma poinformowała o nim 15 grudnia, a skala zdarzenia jest nadal ustalana.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H417"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Atak hakerski w Czechach. Było blisko paraliżu państwa",
+    "link": "https://cyberdefence24.pl/atak-hakerski-w-czechach-bylo-blisko-paralizu-panstwa",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Czeskie Ministerstwo Spraw Wewnętrznych wykryło 10 grudnia atak na wewnętrzne systemy, który uszkodził sieć ministerstwa i zakłócił działanie Portalu Obywatela, w tym wydawanie dokumentów tożsamości. Sprawcy wykorzystali aplikację związku zawodowego policji, połączoną z internetem. Władze wskazują na związek z włamaniem z października 2023 roku, którego obecność wykryto dopiero w lutym 2025 roku.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Czeskie MSW wykryło 10 grudnia atak na wewnętrzne systemy, który uszkodził sieć ministerstwa i zakłócił działanie Portalu Obywatela, w tym wydawanie dokumentów tożsamości. Sprawcy wykorzystali aplikację związku zawodowego policji, która była połączona z internetem. Władze wskazują na związek z włamaniem z października 2023 r., którego obecność wykryto dopiero w lutym 2025 r.",
+        "after": "Czeskie Ministerstwo Spraw Wewnętrznych wykryło 10 grudnia atak na wewnętrzne systemy, który uszkodził sieć ministerstwa i zakłócił działanie Portalu Obywatela, w tym wydawanie dokumentów tożsamości. Sprawcy wykorzystali aplikację związku zawodowego policji, połączoną z internetem. Władze wskazują na związek z włamaniem z października 2023 roku, którego obecność wykryto dopiero w lutym 2025 roku.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

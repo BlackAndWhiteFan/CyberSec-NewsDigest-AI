@@ -65,8 +65,15 @@ Zmiany (`src/article_selection.py`):
   Database”) nie łączy się ze zwykłym słowem pisanym małą literą w
   tytule zdaniowym („…exposing customer database backups”, Redis 17.12).
   Na archiwum rozdziela tylko dwie inne błędne pary.
+- **„Cyberatak na”** liczy się jak „atak na” (+2): w drugim teście
+  z gałęzi „Poważny cyberatak na Orlen” (sekurak.pl) miał 3 punkty,
+  „Atak na spółkę Crédit Agricole” 5.
+- **Grupa liczy się najlepszym artykułem** (`group_score`): grupę Orlenu
+  prowadził artykuł z sekurak.pl za 3 punkty, choć „ORLEN potwierdza atak
+  hakerski” z CyberDefence24 w tej samej grupie miał 4. Orlen wszedł do
+  14 kandydatów, ale wypadł przy wyborze 10 pozycji.
 - **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
-  razem 560.
+  razem 562.
 
 Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (nowy),
 `docs/karton.html`, README (PL/EN).
@@ -3180,7 +3187,11 @@ Changes (`src/article_selection.py`):
 - **Grouping** (`common_word_in`): a name in one title ("Oracle Database")
   does not match an ordinary lowercase word in a sentence-case title
   ("…customer database backups", Redis, 17 Dec).
-- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 560
+- **"Cyberatak na"** counts like "atak na" (+2).
+- **A group counts with its best article** (`group_score`): the Orlen group
+  was led by a score-3 article while another one in it scored 4; Orlen made
+  the 14 candidates but fell out of the final 10.
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 562
   in total.
 
 Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (new),

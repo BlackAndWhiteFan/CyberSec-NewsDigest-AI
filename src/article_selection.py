@@ -177,6 +177,12 @@ TITLE_ONLY_THREAT_KEYWORDS = (
     "atakiem na",
     "ataku na",
     "ataki na",
+    # v64: the same with "cyber" – "Poważny cyberatak na Orlen…" (sekurak.pl,
+    # 17.12.2026) scored 3, "Atak na spółkę Crédit Agricole" 5.
+    "cyberatak na",
+    "cyberatakiem na",
+    "cyberataku na",
+    "cyberataki na",
 )
 
 # Broad words that count as critical only when they appear in the title,
@@ -576,12 +582,21 @@ DAILY_ITEMS = 10
 THIN_SUMMARY = 150
 
 
+def group_score(article):
+    """v64: the best keyword score in the group. On 17.12.2026 the Orlen group
+    was led by the sekurak.pl article (score 3), while "ORLEN potwierdza atak
+    hakerski" from CyberDefence24 in the same group scored 4."""
+    return max([prioritize_article(article)] + [
+        prioritize_article(other) for other in article.get("related", []) if other.get("title")
+    ])
+
+
 def daily_rank(article):
     """Rank for the final cut: keyword score, a vulnerability from the CISA
     KEV catalog (+3), a CVE id (+1), other sources on the same story (+1
     each, at most 3) and a Polish source (+1)."""
     return (
-        prioritize_article(article)
+        group_score(article)
         + 3 * bool(article.get("kev"))
         + bool(article.get("cves"))
         + min(len(article.get("related", [])), 3)
@@ -614,7 +629,7 @@ def candidate_rank(article):
     candidates to single English headlines scoring 5–7, because the ranking
     looked at keywords only."""
     return (
-        prioritize_article(article)
+        group_score(article)
         + min(len(article.get("related", [])), 3)
         + source_domain(article).endswith(".pl")
     )

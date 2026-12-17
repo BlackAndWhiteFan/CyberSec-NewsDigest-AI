@@ -52,3 +52,13 @@ class TestRankAndGrouping(unittest.TestCase):
         self.assertFalse(same_event(a, b, document_frequency([a, b])))
         c = "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Code"
         self.assertTrue(same_event(a, c, document_frequency([a, c])))
+
+    def test_cyberatak_na_counts_like_atak_na(self):
+        a = {"title": "Poważny cyberatak na Orlen", "link": "https://sekurak.pl/o", "description": ""}
+        b = {"title": "Atak na spółkę Crédit Agricole. Wyciekły dane setek tysięcy osób", "link": "https://cyberdefence24.pl/c", "description": ""}
+        self.assertEqual(s.prioritize_article(a), s.prioritize_article(b))
+
+    def test_group_takes_best_score_of_its_articles(self):
+        lead = {"title": "Spotkanie zespołu", "link": "https://sekurak.pl/o", "description": "",
+                "related": [{"title": "ORLEN potwierdza atak hakerski w Polsce", "link": "https://cyberdefence24.pl/o"}]}
+        self.assertEqual(s.group_score(lead), s.prioritize_article(lead["related"][0]))

@@ -447,8 +447,19 @@ def has_concrete(sentence):
     if CONCRETE.search(sentence) or NUMBER_WORDS.search(sentence):
         return True
 
+    words = re.findall(r"[\w-]+", sentence)
+
     # A capitalized word after the first one is a name (firm, product, group).
-    return any(word[0].isupper() for word in re.findall(r"[\w-]+", sentence)[1:])
+    if any(word[0].isupper() for word in words[1:]):
+        return True
+
+    # v65: the first word is a name too when Morfeusz knows it only as one.
+    # "Orlen został celem poważnego ataku hakerskiego, który spowodował
+    # tymczasowe utrudnienia" was "bez konkretu" (18.12.2026) and the Orlen
+    # summary was dropped.
+    from polish_words import is_proper_name
+
+    return bool(words) and bool(is_proper_name(words[0]))
 
 
 def empty_sentences(text):

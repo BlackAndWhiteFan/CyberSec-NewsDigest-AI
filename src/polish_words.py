@@ -69,6 +69,29 @@ def make_known(morfeusz):
     return known
 
 
+PROPER_QUALIFIERS = {"nazwa_firmy", "nazwa_geograficzna", "nazwisko", "imię", "nazwa_organizacji",
+                     "nazwa_marki", "nazwa_własna", "nazwa_urządzenia", "nazwa_rzeczy"}
+
+
+def is_proper_name(word, morfeusz=None):
+    """v65: True when Morfeusz knows the word only as a name (firm, place,
+    surname) or not at all ("Orlen", "Redis"), False for a word that is also
+    a common one ("Firma", "Luka", "Polska" as an adjective). None without
+    the morfeusz2 package."""
+    morfeusz = morfeusz or analyzer()
+
+    if morfeusz is None:
+        return None
+
+    for form in {word, word.lower()}:
+        for item in morfeusz.analyse(form):
+            tag, qualifiers = item[2][2], item[2][3]
+            if tag != "ign" and not set(qualifiers) & PROPER_QUALIFIERS:
+                return False
+
+    return True
+
+
 def default_known():
     morfeusz = analyzer()
     return make_known(morfeusz) if morfeusz else None

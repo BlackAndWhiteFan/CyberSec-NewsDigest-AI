@@ -28,6 +28,7 @@ import os
 import re
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 from article_selection import ROUNDUP_SUMMARY, is_roundup
@@ -73,6 +74,10 @@ PROVIDERS = [
 
 BATCH_SIZE = 5
 SOURCE_TEXT_LIMIT = 1500
+# v65: texts of other services on the same story (group_material).
+RELATED_TEXT_LIMIT = 500
+RELATED_TEXTS = 2
+MIN_RELATED_TEXT = 60
 # Safety limit only; the quality check keeps summaries within 480 characters (v34).
 SUMMARY_LIMIT = 1000
 REQUEST_TIMEOUT = 60
@@ -106,6 +111,7 @@ CO MA BYĆ W STRESZCZENIU (v34):
 - Drugie zdanie: dlaczego to ważne dla obrońcy – fakty z artykułu, które odpowiadają na pytania „czy to jest wykorzystywane?” i „czy jest łatka?”: wykorzystywanie w atakach, publiczny exploit (PoC), skala (liczba ofiar, systemów, wpisów), brak łatki albo wersja z poprawką. Pole „kev” oznacza, że luka jest w katalogu CISA KEV, czyli jest wykorzystywana w atakach – napisz to. Pytania o wykorzystanie i łatkę dotyczą tylko artykułów o lukach. Przy wycieku danych, ataku na firmę, badaniu, technice, narzędziu albo kampanii nie pisz o łatce ani o numerze CVE i nie wymieniaj, czego firma nie podała – napisz zamiast tego skutek albo skalę.
 - Trzecie zdanie jest opcjonalne: tylko jeśli artykuł podaje konkretną czynność (numer wersji z poprawką, obejście, co wyłączyć). Pisz je opisowo, jako fakt, nie trybem rozkazującym: „Poprawka jest w wersji 6.2606.4246.”, a nie „Zaktualizuj…”, „Zainstaluj…”, „Użytkownicy powinni…”. Bez konkretu pomiń to zdanie – dwa dobre zdania są lepsze niż trzy.
 - Pole „kontekst” to wcześniejsze doniesienie o tym samym wydarzeniu (z prasówki z ostatnich dni). Wtedy napisz przede wszystkim, co nowego, i nawiąż do początku sprawy w kilku słowach, np. „Kilka dni po ujawnieniu luk PHP2Shell (22.10) …”. Nie powtarzaj kontekstu.
+- Fragmenty „Inne źródło (serwis): …” w tekście to inne artykuły o tej samej sprawie (v65). Weź z nich fakty, których brakuje w głównym artykule, i połącz je w jedno streszczenie. Gdy sprawa jest świeża i wiadomo mało (atak na firmę w toku), napisz to, co potwierdzono: kogo dotyczy, jakie są skutki (np. płatności, usługi, dane), kto reaguje (zespół kryzysowy, CERT, ministerstwo, służby) – bez przymiotników typu „poważny” zamiast faktów.
 - Jeśli artykuł ma konkretny, obrazowy szczegół, który pokazuje skalę albo przebieg (np. „4 dni przed ujawnieniem”, „11,7 mln kont”, „trzecia taka luka w cztery miesiące”), użyj go zamiast ogólnego określenia („duża skala”, „poważne zagrożenie”). Tylko fakt z artykułu, bez metafor.
 - Każde zdanie musi zawierać informację z artykułu (albo z kontekstu). Nie pisz ogólników ani komentarzy, np. „co podkreśla wagę…”, „to kolejny przykład…”, „warto pamiętać…”, „należy zachować ostrożność”.
 - Nie używaj względnych określeń czasu („jutro”, „dziś”, „wczoraj”, „w przyszłym tygodniu”): streszczenie czyta się też po tygodniu. Podaj datę z artykułu albo pomiń czas.
@@ -161,7 +167,7 @@ def html_to_text(value):
     return text
 
 
-def summary_source(article, limit=SOURCE_TEXT_LIMIT):
+def summary_source(article, limit=SOURCE_TEXT_LIMIT, with_group=True):
     """Return the text to summarize: the longest of the feed description, the
     full content (when the feed provides it) and the text from the article
     page (when it was fetched), cut at a word boundary."""
@@ -177,7 +183,42 @@ def summary_source(article, limit=SOURCE_TEXT_LIMIT):
     if len(text) > limit:
         text = text[:limit].rsplit(" ", 1)[0] + " …"
 
-    return text
+    return text + (group_material(article) if with_group else "")
+
+
+def domain(article):
+    return urllib.parse.urlparse(article.get("link", "")).netloc.removeprefix("www.")
+
+
+def group_material(article, limit=RELATED_TEXT_LIMIT, count=RELATED_TEXTS):
+    """v65: short texts of other services on the same story. On 18.12.2026
+    the facts of the Orlen attack were spread over three articles (systems,
+    crisis team at sekurak.pl; card payments, stations at CyberDefence24);
+    the AI got only one and wrote a sentence without facts."""
+    parts = []
+    # Other services first; a second article of the same service (two from
+    # CyberDefence24 on Orlen, with different facts) fills a free place.
+    others = sorted(article.get("related", []), key=lambda other: domain(other) == domain(article))
+
+    for other in others:
+        if len(parts) == count or other.get("link") == article.get("link"):
+            continue
+
+        text = max(
+            [html_to_text(other.get("description", "")), html_to_text(other.get("content", "")),
+             other.get("page_text", "")],
+            key=len,
+        )
+
+        if len(text) < MIN_RELATED_TEXT:
+            continue
+
+        if len(text) > limit:
+            text = text[:limit].rsplit(" ", 1)[0] + " …"
+
+        parts.append(f"\n\nInne źródło ({domain(other)}): {text}")
+
+    return "".join(parts)
 
 
 def prompt_style():
@@ -1116,6 +1157,28 @@ def proofread_top(events, environ=None, opener=urllib.request.urlopen, sleep=tim
         return 0
 
 
+# v65: a story covered by three or more articles that is left without a
+# summary (every draft failed the checks) stays in the digest with one honest
+# line instead of disappearing.
+IN_PROGRESS_SUMMARY = "Sprawa w toku – szczegóły w artykułach."
+IN_PROGRESS_ARTICLES = 3
+
+
+def mark_in_progress(articles):
+    marked = 0
+
+    for article in articles:
+        if not (article.get("summary") or "").strip() and 1 + len(article.get("related", [])) >= IN_PROGRESS_ARTICLES:
+            article["summary"] = IN_PROGRESS_SUMMARY
+            article["in_progress"] = True
+            marked += 1
+
+    if marked:
+        print(f"SPRAWA W TOKU: {marked} szeroko opisanych pozycji bez streszczenia – zostaje jedna linijka")
+
+    return marked
+
+
 def summarize_articles(articles, environ=None, opener=urllib.request.urlopen, sleep=time.sleep):
     """Add a "summary" field to articles; return the name of each provider used.
 
@@ -1157,6 +1220,7 @@ def summarize_articles(articles, environ=None, opener=urllib.request.urlopen, sl
     if PROOFREAD:
         proofread_summaries(articles, providers, environ, opener, sleep)
 
+    mark_in_progress(articles)
     print(log_line(articles))
     print(
         "Streszczenia AI:",

@@ -346,7 +346,7 @@ def run():
     print()
     print("STRESZCZENIA AI")
     # v27: short feed teasers are completed with text from the article page.
-    add_page_texts(selected_articles, lambda article: len(summary_source(article)))
+    add_page_texts(selected_articles, lambda article: len(summary_source(article, with_group=False)))
     # v28: 🔥 for vulnerabilities from the CISA KEV catalog (set by code).
     mark_kev(selected_articles, load_kev())
     # v35: one vulnerability, one item – merge by CVE ids known from the pages.

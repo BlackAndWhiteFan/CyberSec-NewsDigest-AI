@@ -24,6 +24,36 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v65 · Sprawa w toku --- 18.12.2026
+
+**Streszczenie powstaje z całej grupy artykułów, nazwa firmy na początku
+zdania liczy się jako konkret, a ważna sprawa bez streszczenia nie znika.**
+
+Atak na Orlen (17–18.12.2026) wypadał z prasówki, bo pierwsze artykuły
+miały mało faktów, a te, które były, rozkładały się na trzy teksty.
+
+- **Materiał z grupy** (`group_material`): AI dostaje krótkie teksty
+  innych artykułów tej samej sprawy (najwyżej 2, po 500 znaków; najpierw
+  inne serwisy). Tych samych tekstów używa kontrola faktów. Długość
+  tekstu przy decyzji o pobraniu pełnej treści strony liczy się bez nich.
+- **Prompt**: fakty z „Inne źródło” łączą się w jedno streszczenie. Przy
+  świeżej sprawie: kogo dotyczy, jakie są skutki, kto reaguje – bez
+  „poważny” zamiast faktów.
+- **Nazwa na początku zdania** (`is_proper_name`, Morfeusz 2): pierwsze
+  słowo zdania liczy się jako nazwa, gdy słownik zna je tylko jako nazwę
+  firmy, miejsca lub nazwisko albo nie zna go wcale („Orlen”, „Redis”).
+  „Orlen został celem poważnego ataku hakerskiego, który spowodował
+  tymczasowe utrudnienia” było dotąd „zdaniem bez konkretu”.
+- **Sprawa w toku** (`mark_in_progress`): sprawa opisana w co najmniej 3
+  artykułach, której wszystkie streszczenia odpadły na kontroli, zostaje
+  z linijką „Sprawa w toku – szczegóły w artykułach.” zamiast zniknąć.
+- **Karton Prasówki** odświeżony do v65. **Testy**: `src/test_v65.py`;
+  razem 572.
+
+Zmienione pliki: `src/ai_summaries.py`, `src/summary_quality.py`,
+`src/polish_words.py`, `src/main.py`, `src/test_v65.py` (nowy),
+`docs/karton.html`, `README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
+
 ## v64 · Szersze sito --- 17.12.2026
 
 **Malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i
@@ -3168,6 +3198,24 @@ Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
 
 ------------------------------------------------------------------------
+
+## v65 · Story in progress --- 2026-12-18
+
+**The summary uses the whole group of articles, a firm name at the start
+of a sentence counts as a fact, and an important story without a summary
+does not disappear.**
+
+- **Group material** (`group_material`): the AI gets short texts of other
+  articles on the same story (at most 2, 500 characters each; other
+  services first). The fact check uses them too.
+- **Prompt**: facts from "Inne źródło" are combined; for a fresh story:
+  who is affected, the effects, who responds.
+- **Name at the start of a sentence** (`is_proper_name`, Morfeusz 2):
+  "Orlen …" is no longer a sentence without a concrete detail.
+- **Story in progress** (`mark_in_progress`): a story covered by 3 or more
+  articles whose summaries all failed the checks keeps one line.
+- **Karton Prasówki** refreshed to v65. **Tests**: `src/test_v65.py`; 572
+  in total.
 
 ## v64 · Wider sieve --- 2026-12-17
 

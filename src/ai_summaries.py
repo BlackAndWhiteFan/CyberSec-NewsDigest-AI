@@ -83,6 +83,9 @@ MAX_RETRY_WAIT = 60
 # summaries). A batch that still fails is retried once at the end.
 MIN_REQUEST_INTERVAL = 20
 FAILED_BATCH_WAIT = 60
+# v64: answer tokens for the correction of one summary (Groq counts them
+# into the request size).
+CORRECTION_TOKENS = 1000
 LAST_REQUEST = {}
 # Language correction of all summaries (v29); switched off in most tests.
 PROOFREAD = True
@@ -348,13 +351,14 @@ def wait_for_turn(provider, sleep, clock=time.monotonic):
     LAST_REQUEST[provider["model"]] = clock()
 
 
-def ask_provider(provider, api_key, messages, opener=urllib.request.urlopen, sleep=time.sleep):
+def ask_provider(provider, api_key, messages, opener=urllib.request.urlopen, sleep=time.sleep, max_tokens=2000):
     """Return the model answer text; wait and retry when rate limited (429)."""
     payload = {
         "model": provider["model"],
         "messages": messages,
         "temperature": 0.2,
-        "max_completion_tokens": 2000,
+        # Groq counts these tokens into the request size (HTTP 413).
+        "max_completion_tokens": max_tokens,
         "response_format": {"type": "json_object"},
         **provider["extra"],
     }
@@ -395,8 +399,42 @@ def all_problems(text, source=None, soft=True):
     return glossary_problems(text) + quality_problems(text, source, soft)
 
 
+def only_ids(text, key, ids):
+    """v64: the JSON object in text with only the entries of the given ids
+    under key; the text unchanged when it cannot be read."""
+    match = re.search(r"\{.*\}", re.sub(r"<think>.*?</think>", "", text or "", flags=re.S), flags=re.S)
+    try:
+        data = json.loads(match.group(0))
+        entries = data[key]
+        kept = [item for item in entries if str(item.get("id")) in {str(number) for number in ids}]
+    except (AttributeError, TypeError, ValueError, KeyError):
+        return text
+    return json.dumps({key: kept}, ensure_ascii=False)
+
+
+def shorter_answer(content, ids):
+    for key in ("streszczenia", "wydarzenia"):
+        shorter = only_ids(content, key, ids)
+        if shorter != content:
+            return shorter
+    return content
+
+
 def correction_messages(messages, content, problems):
-    """Return messages asking the model to fix summaries with problems."""
+    """Return messages asking the model to fix summaries with problems.
+
+    v64: the request carries only the articles and summaries with problems.
+    With full page texts of 13–14 articles, Groq refused the whole batch
+    with HTTP 413 Payload Too Large (17–18.12.2026), the code cut the
+    sentences itself and the Orlen summary was dropped.
+    """
+    ids = set(problems)
+    messages = [
+        dict(message, content=only_ids(message["content"], "artykuly", ids))
+        if message.get("role") == "user" else message
+        for message in messages
+    ]
+    content = shorter_answer(content, ids)
     lines = [
         f"- id {number}: {problem}."
         for number, items in sorted(problems.items())
@@ -449,18 +487,23 @@ def enforce_rules(provider, api_key, messages, content, summaries, opener, sleep
 
     corrected = {}
 
-    # The correction may be rate limited (429 seen 22.10.2026); then the
-    # other model (separate limits) is asked before code repair.
-    for name, ask in [(provider["name"], (provider, api_key))] + [(p["name"], (p, k)) for p, k in fallbacks]:
-        try:
-            corrected = parse_summaries(
-                ask_provider(ask[0], ask[1], correction_messages(messages, content, problems), opener, sleep),
-                set(problems),
-                notes,
-            )
-            break
-        except Exception as error:
-            print(f"BŁĄD AI przy poprawce streszczeń ({name}): {type(error).__name__}: {str(error)[:200]}")
+    # v64: one request per summary with problems. Four of five summaries
+    # in one request were still too large for Groq (HTTP 413, 18.12.2026).
+    for number in problems:
+        one = {number: problems[number]}
+        # The correction may be rate limited (429 seen 22.10.2026); then the
+        # other model (separate limits) is asked before code repair.
+        for name, ask in [(provider["name"], (provider, api_key))] + [(p["name"], (p, k)) for p, k in fallbacks]:
+            try:
+                corrected.update(parse_summaries(
+                    ask_provider(ask[0], ask[1], correction_messages(messages, content, one), opener, sleep,
+                                 max_tokens=CORRECTION_TOKENS),
+                    set(one),
+                    notes,
+                ))
+                break
+            except Exception as error:
+                print(f"BŁĄD AI przy poprawce streszczenia {number} ({name}): {type(error).__name__}: {str(error)[:200]}")
 
     result = {number: text for number, text in summaries.items() if number not in problems}
 

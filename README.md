@@ -65,6 +65,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 47 | Less echo, more substance: Polish and English echoes of one story merge by summary content; thin summaries and advice pieces rank lower (v61) | completed; verified by unit tests |
 | 48 | Exploitation and facts: "eksploatacja" allowed, the corrector cannot add facts, two-word names do not match single words (v62) | completed; verified by unit tests |
 | 49 | Continuation by content: a story of the last 7 days is recognised by summary content and a shared name, across languages; "PQC" in the guidance category (v63) | completed; verified by unit tests |
+| 50 | Wider sieve: malware, supply chain attacks, phishing, scams, arrests and "atak na" score; "hackers" and "flaw" too (v64) | completed; verified by unit tests |
 
 ## Current Implementation
 

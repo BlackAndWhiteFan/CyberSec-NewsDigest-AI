@@ -24,6 +24,75 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v64 · Szersze sito --- 17.12.2026
+
+**Malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i
+„atak na” w polskim tytule dostają punkty; „hackers” i „flaw” też.**
+
+Powód: tekst CyberDefence24 z 13.11 „Atak na Orlen może być atakiem na
+państwo” dostał 0 punktów, a 17.12 Orlen potwierdził poważny cyberatak.
+Przegląd 1 466 artykułów z listopada i grudnia, które przyszły, ale nie
+poszły do prasówki: dziesiątki ważnych spraw bez słów „vulnerability”,
+„breach” czy „wyciek” miały 0 punktów (LiteLLM przejęty w ataku na
+łańcuch dostaw, 953 sklepy z malware, botnet XCPE, zatrzymania
+ShinyHunters, phishing na UODO).
+
+Zmiany (`src/article_selection.py`):
+
+- **„hacker”** (angielska pisownia: „Russian-linked hackers…”) w
+  słowach krytycznych (+3) – wcześniej łapał tylko polski „haker”.
+- **„flaw”** i „błąd bezpieczeństwa” w słowach o podatnościach (+2).
+- **Nowa kategoria „threats”** (+2): malware, backdoor, spyware,
+  stealer, trojan, bootkit, rootkit, wiper, botnet, „supply chain
+  attack”, „compromised”, „hijack”, „cyberattack”, „cyber incident”,
+  APT, „state-sponsored”, phishing, scam, „złośliw”, „szpieg”,
+  „przejęt”, „oszust”, „wyłudz”; w tytule po polsku także „atak na”.
+- **Nowa kategoria „law”** (+2): zatrzymania, ekstradycje, wyroki,
+  przejęcia serwerów, rozbicia sieci – tylko w sprawie cyber (słowo z
+  listy albo nazwa grupy lub malware z `data/nazwy_wlasne.csv`, np.
+  ShinyHunters). „UOKiK stawia Legimi zarzuty” i zatrzymania po
+  napaści w Krakowie nie przechodzą.
+- „threats” i „law” razem liczą się raz (+2), żeby sprawa z malware i
+  zatrzymaniem nie wyprzedziła krytycznej luki.
+- **Wykluczenie**: „emerges from stealth” (start-upy z finansowaniem).
+- **Kolejność kandydatów** (`candidate_rank`): do 14 kandydatów kod
+  wybierał tylko po punktach za słowa kluczowe. W teście z gałęzi 17.12
+  cyberatak na Orlen (trzy artykuły z sekurak.pl i CyberDefence24, 4
+  punkty) przegrał z pojedynczymi angielskimi tytułami za 5–7 punktów.
+  Teraz liczy się też szerokość sprawy (inne serwisy, do +3) i polskie
+  źródło (+1), tak jak w ostatecznym wyborze 10 pozycji.
+- **Grupowanie** (`common_word_in`): nazwa z jednego tytułu („Oracle
+  Database”) nie łączy się ze zwykłym słowem pisanym małą literą w
+  tytule zdaniowym („…exposing customer database backups”, Redis 17.12).
+  Na archiwum rozdziela tylko dwie inne błędne pary.
+- **„Cyberatak na”** liczy się jak „atak na” (+2): w drugim teście
+  z gałęzi „Poważny cyberatak na Orlen” (sekurak.pl) miał 3 punkty,
+  „Atak na spółkę Crédit Agricole” 5.
+- **Grupa liczy się najlepszym artykułem** (`group_score`): grupę Orlenu
+  prowadził artykuł z sekurak.pl za 3 punkty, choć „ORLEN potwierdza atak
+  hakerski” z CyberDefence24 w tej samej grupie miał 4. Orlen wszedł do
+  14 kandydatów, ale wypadł przy wyborze 10 pozycji.
+- **Krótsza prośba o poprawkę streszczeń**: kod wysyłał do AI z powrotem
+  wszystkie 14 artykułów z pełną treścią stron, choć poprawki wymagały
+  2–3 streszczenia. Groq odrzucał to jako za duże (HTTP 413 Payload Too
+  Large) i kod sam wycinał zdania. W trzecim teście odrzucił tak
+  streszczenie Orlenu. Teraz prośba niesie tylko artykuły i streszczenia
+  z problemami (w próbie 7 razy mniej tekstu). Czwarty test pokazał, że to
+  za mało (cztery z pięciu streszczeń partii miały uwagi), więc każde
+  streszczenie z problemami idzie do poprawki osobno, z limitem 1000
+  tokenów odpowiedzi zamiast 2000 (Groq wlicza je do rozmiaru prośby).
+- **Pozycja bez streszczenia naprawdę na końcu**: z karą −3 CyberFolks
+  (7 punktów) prowadził prasówkę testową 18.12 bez streszczenia, a Orlen
+  bez streszczenia wypadł. Teraz kara to −100: taka pozycja wchodzi tylko
+  wtedy, gdy brakuje pozycji ze streszczeniem.
+- **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
+  razem 565.
+
+Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (nowy),
+`docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v63 · Ciąg dalszy po treści --- 08.12.2026
 
 **Sprawa z poprzednich 7 dni to ciąg dalszy także wtedy, gdy wczoraj
@@ -3097,6 +3166,53 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v64 · Wider sieve --- 2026-12-17
+
+**Malware, supply chain attacks, phishing, scams, arrests and "atak na"
+in a Polish title now score; so do "hackers" and "flaw".**
+
+Reason: the CyberDefence24 piece of 13 Nov "Atak na Orlen może być
+atakiem na państwo" scored 0, and on 17 Dec Orlen confirmed a serious
+cyberattack. A review of 1 466 articles from November and December that
+arrived but were not sent: dozens of important stories without
+"vulnerability", "breach" or "wyciek" scored 0.
+
+Changes (`src/article_selection.py`):
+
+- **"hacker"** (English spelling) in the critical words (+3).
+- **"flaw"** and "błąd bezpieczeństwa" in the vulnerability words (+2).
+- **New "threats" category** (+2): malware families, supply chain attack,
+  compromised, hijack, cyberattack, cyber incident, APT, state-sponsored,
+  phishing, scams; in a Polish title also "atak na".
+- **New "law" category** (+2): arrests, extraditions, sentences, server
+  seizures, takedowns – only in a cyber story (a word from the list or a
+  group or malware name from `data/nazwy_wlasne.csv`).
+- "threats" and "law" count once together (+2).
+- **Exclusion**: "emerges from stealth".
+- **Candidate order** (`candidate_rank`): the 14 candidates were chosen by
+  keyword score only, so in the branch test of 17 Dec the Orlen
+  cyberattack (three articles, score 4) lost to single English headlines
+  scoring 5–7. Now the breadth of the story (up to +3) and a Polish source
+  (+1) count too, as in the final cut.
+- **Grouping** (`common_word_in`): a name in one title ("Oracle Database")
+  does not match an ordinary lowercase word in a sentence-case title
+  ("…customer database backups", Redis, 17 Dec).
+- **"Cyberatak na"** counts like "atak na" (+2).
+- **A group counts with its best article** (`group_score`): the Orlen group
+  was led by a score-3 article while another one in it scored 4; Orlen made
+  the 14 candidates but fell out of the final 10.
+- **Shorter correction request**: only the articles and summaries with
+  problems go back to the AI (Groq refused the full batch with HTTP 413),
+  one summary per request, with 1000 answer tokens instead of 2000.
+- **An item without a summary goes truly last** (−100 instead of −3).
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 565
+  in total.
+
+Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (new),
+`docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

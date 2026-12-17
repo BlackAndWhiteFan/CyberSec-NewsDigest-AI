@@ -329,6 +329,17 @@ def part_of_other_name(title_a, word_a, title_b, word_b):
     return (joins_name(before_a) and small(before_b)) or (joins_name(before_b) and small(before_a))
 
 
+def common_word_in(title, word):
+    """v64: True when `word` stands lowercase inside a sentence-case title."""
+    words = re.findall(r"[^\W\d_][\w'’-]*", title)
+    long_words = [w for w in words[1:] if len(w) > 3]
+
+    if long_words and sum(w[0].isupper() for w in long_words) / len(long_words) >= 0.6:
+        return False  # Title Case headline: capital letters say nothing
+
+    return any(w == word.casefold() and w.islower() for w in words[1:])
+
+
 def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
     """v44: one company or product named in both titles, even when it is in
     many titles of the day.
@@ -365,6 +376,12 @@ def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
         # v62: a word of a two-word name ("US Air Force") is not the same
         # name as the word alone ("WhatsApp to Force iPhone Users…", 2.12.2026).
         if part_of_other_name(title_a, word_a, title_b, word_b):
+            continue
+
+        # v64: a name in one title ("Oracle Database") written as an ordinary
+        # lowercase word in a sentence-case title ("…exposing customer database
+        # backups", Redis, 17.12.2026) is not the same name.
+        if common_word_in(title_a, word_a) or common_word_in(title_b, word_b):
             continue
 
         in_texts = (word_a in names or word_b in names) and word_a in capitalized_a and word_b in capitalized_b
@@ -409,6 +426,8 @@ def same_event(title_a, title_b, frequency, threshold=SIMILARITY_THRESHOLD, rare
         and max(len(words_a[stem][0]), len(words_b[stem][0])) >= NAME_MIN_LENGTH
         and abs(len(words_a[stem][0]) - len(words_b[stem][0])) <= NAME_ENDING_LENGTH
         and same_name(words_a[stem][0], words_b[stem][0])
+        and not common_word_in(title_a, words_a[stem][0])
+        and not common_word_in(title_b, words_b[stem][0])
         for stem in shared
     )
 

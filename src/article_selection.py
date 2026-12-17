@@ -46,6 +46,9 @@ CRITICAL_KEYWORDS = (
     "włama",
     "włamyw",
     "haker",
+    # v64: the English spelling ("Russian-linked hackers…", "Hackers hid
+    # Vasilek backdoor…") scored nothing before.
+    "hacker",
     "aktywnie wykorzyst",
     "dnia zerowego",
     "krytyczn podatnoś",
@@ -85,6 +88,101 @@ VULNERABILITY_KEYWORDS = (
     "aktualizacj bezpieczeństw",
     "eksploit",
     "zdaln wykonani kodu",
+    # v64: "flaw" is the usual English headline word for a vulnerability
+    # ("Two critical Wasmtime flaws…", "New QPACK flaws can crash HTTP/3").
+    "flaw",
+    "błąd bezpieczeństw",
+    "błędy bezpieczeństw",
+    "błędów bezpieczeństw",
+)
+
+# v64 · Szersze sito: threats and crime that carry no "vulnerability" or
+# "breach" word. Audit of 1 466 seen but unsent links (11–12.2026): malware
+# families, supply chain compromises, spyware, APT campaigns, phishing and
+# scams, arrests and takedowns scored 0. +2 each.
+THREAT_KEYWORDS = (
+    "malware",
+    "backdoor",
+    "spyware",
+    "stealer",
+    "trojan",
+    "bootkit",
+    "rootkit",
+    "wiper",
+    "botnet",
+    "supply chain attack",
+    "supply-chain attack",
+    "compromised",
+    "hijack",
+    "cyberattack",
+    "cyber attack",
+    "cyber incident",
+    "cybersecurity incident",
+    "apt$",
+    "nation-state",
+    "state-sponsored",
+    "phishing",
+    "scam",
+    "złośliw",
+    "trojan",
+    "szpieg",
+    "przejęt",
+    "atak na łańcuch dostaw",
+    "kampani phishing",
+    "oszust",
+    "oszuk",
+    "wyłudz",
+)
+LAW_KEYWORDS = (
+    "arrest",
+    "extradit",
+    "sentenced",
+    "indicted",
+    "charged with",
+    "takedown",
+    "dismantl",
+    "seized",
+    "zatrzyma",
+    "aresztow",
+    "skazan",
+    "ekstradyc",
+    "zlikwidow",
+)
+# An arrest counts only in a cyber story ("UOKiK stawia Legimi zarzuty", "11 osób
+# zatrzymanych" after a street attack in Kraków are not).
+LAW_CYBER_CONTEXT = (
+    "cyber",
+    "haker",
+    "hacker",
+    "hack",
+    "malware",
+    "ransomware",
+    "botnet",
+    "phishing",
+    "scam",
+    "oszust",
+    "wyłudz",
+    "kryptowalut",
+    "crypto",
+    "darknet",
+    "dark web",
+    "spyware",
+    "stealer",
+    "fraud",
+)
+# v64: "Atak na Orlen może być atakiem na państwo…" (CyberDefence24, 13.11.2026)
+# scored 0. In a Polish title "atak na X" is a security story often enough.
+TITLE_ONLY_THREAT_KEYWORDS = (
+    "atak na",
+    "atakiem na",
+    "ataku na",
+    "ataki na",
+    # v64: the same with "cyber" – "Poważny cyberatak na Orlen…" (sekurak.pl,
+    # 17.12.2026) scored 3, "Atak na spółkę Crédit Agricole" 5.
+    "cyberatak na",
+    "cyberatakiem na",
+    "cyberataku na",
+    "cyberataki na",
 )
 
 # Broad words that count as critical only when they appear in the title,
@@ -135,6 +233,7 @@ EXCLUDED_TITLE_KEYWORDS = (
     # to Find Out", "5 Active Cyber Threats That Put US Enterprises at
     # Risk"; SecurityWeek, 2.11: "Northstar Security Exits Stealth With $7M").
     "tests to find out",
+    "emerges from stealth",
     "elements of",
     "operationaliz",
     "leaving you exposed",
@@ -251,6 +350,10 @@ CRITICAL_PATTERNS = compile_keywords(CRITICAL_KEYWORDS)
 TITLE_ONLY_CRITICAL_PATTERNS = compile_keywords(TITLE_ONLY_CRITICAL_KEYWORDS)
 VULNERABILITY_PATTERNS = compile_keywords(VULNERABILITY_KEYWORDS)
 POLAND_PATTERNS = compile_keywords(POLAND_KEYWORDS)
+THREAT_PATTERNS = compile_keywords(THREAT_KEYWORDS)
+LAW_PATTERNS = compile_keywords(LAW_KEYWORDS)
+LAW_CYBER_PATTERNS = compile_keywords(LAW_CYBER_CONTEXT)
+TITLE_ONLY_THREAT_PATTERNS = compile_keywords(TITLE_ONLY_THREAT_KEYWORDS)
 
 # v58: official guidance and post-quantum cryptography. 3–4.12.2026 four
 # services covered the NSA/CISA warning and the tech giants' call to move to
@@ -277,6 +380,21 @@ def matches_any(text, patterns):
     return any(pattern.search(text) for pattern in patterns)
 
 
+ACTOR_TYPES = re.compile(r"grupa|gang|ransomware|malware|stealer|trojan|rat\b|implant|botnet", re.IGNORECASE)
+
+
+def names_threat_actor(text):
+    """v64: the text names a group or malware from the concept mirror of
+    CyberSec Mozaika (data/nazwy_wlasne.csv), e.g. ShinyHunters."""
+    from concepts import load_names
+
+    return any(
+        ACTOR_TYPES.search(kind) and re.search(rf"\b{re.escape(name.casefold())}\b", text)
+        for name, kind in load_names()
+        if len(name) > 3
+    )
+
+
 def categorize_article(article):
     """Return all categories matching an article's text."""
     title = article.get("title", "").casefold()
@@ -299,6 +417,12 @@ def categorize_article(article):
     if matches_any(text, GUIDANCE_PATTERNS) or AGENCY_GUIDANCE.search(title):
         categories.append("guidance")
 
+    if matches_any(text, THREAT_PATTERNS) or matches_any(title, TITLE_ONLY_THREAT_PATTERNS):
+        categories.append("threats")
+
+    if matches_any(text, LAW_PATTERNS) and (matches_any(text, LAW_CYBER_PATTERNS) or names_threat_actor(text)):
+        categories.append("law")
+
     return categories
 
 
@@ -317,6 +441,11 @@ def prioritize_article(article):
         score += 1
 
     if "guidance" in categories:
+        score += 2
+
+    # v64: threats and law enforcement count once together, so a malware story
+    # with an arrest does not outrank a critical vulnerability.
+    if "threats" in categories or "law" in categories:
         score += 2
 
     if has_context_title(article):
@@ -453,19 +582,30 @@ DAILY_ITEMS = 10
 THIN_SUMMARY = 150
 
 
+def group_score(article):
+    """v64: the best keyword score in the group. On 17.12.2026 the Orlen group
+    was led by the sekurak.pl article (score 3), while "ORLEN potwierdza atak
+    hakerski" from CyberDefence24 in the same group scored 4."""
+    return max([prioritize_article(article)] + [
+        prioritize_article(other) for other in article.get("related", []) if other.get("title")
+    ])
+
+
 def daily_rank(article):
     """Rank for the final cut: keyword score, a vulnerability from the CISA
     KEV catalog (+3), a CVE id (+1), other sources on the same story (+1
     each, at most 3) and a Polish source (+1)."""
     return (
-        prioritize_article(article)
+        group_score(article)
         + 3 * bool(article.get("kev"))
         + bool(article.get("cves"))
         + min(len(article.get("related", [])), 3)
         + source_domain(article).endswith(".pl")
         # v50: an item whose summary failed the checks goes last (Krebs on
-        # Patch Tuesday, 11.11.2026, went out without a summary).
-        - 3 * (not (article.get("summary") or "").strip())
+        # Patch Tuesday, 11.11.2026, went out without a summary). v64: truly
+        # last – with -3 CyberFolks (score 7) still led the digest of
+        # 18.12.2026 without a summary.
+        - 100 * (not (article.get("summary") or "").strip())
         # v61: a one-sentence summary (the article itself says little: Port
         # of Rotterdam on 4.12, NIZP on 5.12.2026) gives way to a fuller one.
         - (0 < len((article.get("summary") or "").strip()) < THIN_SUMMARY)
@@ -484,6 +624,19 @@ def limit_daily(articles, limit=DAILY_ITEMS):
     return [articles[index] for index in kept]
 
 
+def candidate_rank(article):
+    """v64: keyword score plus the breadth of the story (other services in the
+    same group, up to 3) and a Polish source (+1), as in daily_rank. On 17.12.2026 the Orlen cyberattack – three articles
+    from sekurak.pl and CyberDefence24, score 4 – lost its place among the 14
+    candidates to single English headlines scoring 5–7, because the ranking
+    looked at keywords only."""
+    return (
+        group_score(article)
+        + min(len(article.get("related", [])), 3)
+        + source_domain(article).endswith(".pl")
+    )
+
+
 def select_top_articles(articles, limit=20, min_score=MIN_PRIORITY_SCORE):
     """Return the highest-priority relevant articles, up to the limit.
 
@@ -499,7 +652,7 @@ def select_top_articles(articles, limit=20, min_score=MIN_PRIORITY_SCORE):
         raise ValueError("limit must not be negative")
 
     candidates = relevant_articles(articles, min_score)
-    ranked_articles = sorted(candidates, key=prioritize_article, reverse=True)
+    ranked_articles = sorted(candidates, key=candidate_rank, reverse=True)
 
     selected = []
     per_source = {}

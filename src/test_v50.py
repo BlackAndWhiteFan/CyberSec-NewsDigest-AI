@@ -27,7 +27,8 @@ class TestDailyRankAndWindow(unittest.TestCase):
     def test_missing_summary_ranks_lower(self):
         with_summary = {"title": "A", "link": "https://example.com/a", "description": "", "summary": "Tekst. " * 30}
         without = {"title": "A", "link": "https://example.com/a", "description": "", "summary": ""}
-        self.assertEqual(daily_rank(with_summary) - daily_rank(without), 3)
+        # v64: no longer -3 but -100, so an item without a summary goes truly last.
+        self.assertEqual(daily_rank(with_summary) - daily_rank(without), 100)
 
     def test_continuation_window(self):
         self.assertEqual(CONTINUATION_DAYS, 7)

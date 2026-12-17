@@ -65,6 +65,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 47 | Mniej echa, więcej treści: polskie i angielskie echo tej samej sprawy łączy się po treści streszczeń; cienkie pozycje i poradniki idą niżej (v61) | zakończony; zweryfikowany testami jednostkowymi |
 | 48 | Eksploatacja i fakty: „eksploatacja” dozwolona, korektor nie dopisuje faktów, nazwy dwuczłonowe nie łączą się z pojedynczym słowem (v62) | zakończony; zweryfikowany testami jednostkowymi |
 | 49 | Ciąg dalszy po treści: sprawa z ostatnich 7 dni rozpoznana po treści streszczeń i wspólnej nazwie, także między językami; „PQC” w kategorii zaleceń (v63) | zakończony; zweryfikowany testami jednostkowymi |
+| 50 | Szersze sito: malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i „atak na” dostają punkty; „hackers” i „flaw” też (v64) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

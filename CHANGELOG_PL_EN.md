@@ -24,6 +24,45 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v64 · Szersze sito --- 17.12.2026
+
+**Malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i
+„atak na” w polskim tytule dostają punkty; „hackers” i „flaw” też.**
+
+Powód: tekst CyberDefence24 z 13.11 „Atak na Orlen może być atakiem na
+państwo” dostał 0 punktów, a 17.12 Orlen potwierdził poważny cyberatak.
+Przegląd 1 466 artykułów z listopada i grudnia, które przyszły, ale nie
+poszły do prasówki: dziesiątki ważnych spraw bez słów „vulnerability”,
+„breach” czy „wyciek” miały 0 punktów (LiteLLM przejęty w ataku na
+łańcuch dostaw, 953 sklepy z malware, botnet XCPE, zatrzymania
+ShinyHunters, phishing na UODO).
+
+Zmiany (`src/article_selection.py`):
+
+- **„hacker”** (angielska pisownia: „Russian-linked hackers…”) w
+  słowach krytycznych (+3) – wcześniej łapał tylko polski „haker”.
+- **„flaw”** i „błąd bezpieczeństwa” w słowach o podatnościach (+2).
+- **Nowa kategoria „threats”** (+2): malware, backdoor, spyware,
+  stealer, trojan, bootkit, rootkit, wiper, botnet, „supply chain
+  attack”, „compromised”, „hijack”, „cyberattack”, „cyber incident”,
+  APT, „state-sponsored”, phishing, scam, „złośliw”, „szpieg”,
+  „przejęt”, „oszust”, „wyłudz”; w tytule po polsku także „atak na”.
+- **Nowa kategoria „law”** (+2): zatrzymania, ekstradycje, wyroki,
+  przejęcia serwerów, rozbicia sieci – tylko w sprawie cyber (słowo z
+  listy albo nazwa grupy lub malware z `data/nazwy_wlasne.csv`, np.
+  ShinyHunters). „UOKiK stawia Legimi zarzuty” i zatrzymania po
+  napaści w Krakowie nie przechodzą.
+- „threats” i „law” razem liczą się raz (+2), żeby sprawa z malware i
+  zatrzymaniem nie wyprzedziła krytycznej luki.
+- **Wykluczenie**: „emerges from stealth” (start-upy z finansowaniem).
+- **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
+  razem 558.
+
+Zmienione pliki: `src/article_selection.py`, `src/test_v64.py` (nowy),
+`docs/karton.html`, README (PL/EN).
+
+------------------------------------------------------------------------
+
 ## v63 · Ciąg dalszy po treści --- 08.12.2026
 
 **Sprawa z poprzednich 7 dni to ciąg dalszy także wtedy, gdy wczoraj
@@ -3097,6 +3136,37 @@ described in the nearest version as a separate paragraph.
 Format inspired by [Keep a Changelog](https://keepachangelog.com/).
 Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
+
+------------------------------------------------------------------------
+
+## v64 · Wider sieve --- 2026-12-17
+
+**Malware, supply chain attacks, phishing, scams, arrests and "atak na"
+in a Polish title now score; so do "hackers" and "flaw".**
+
+Reason: the CyberDefence24 piece of 13 Nov "Atak na Orlen może być
+atakiem na państwo" scored 0, and on 17 Dec Orlen confirmed a serious
+cyberattack. A review of 1 466 articles from November and December that
+arrived but were not sent: dozens of important stories without
+"vulnerability", "breach" or "wyciek" scored 0.
+
+Changes (`src/article_selection.py`):
+
+- **"hacker"** (English spelling) in the critical words (+3).
+- **"flaw"** and "błąd bezpieczeństwa" in the vulnerability words (+2).
+- **New "threats" category** (+2): malware families, supply chain attack,
+  compromised, hijack, cyberattack, cyber incident, APT, state-sponsored,
+  phishing, scams; in a Polish title also "atak na".
+- **New "law" category** (+2): arrests, extraditions, sentences, server
+  seizures, takedowns – only in a cyber story (a word from the list or a
+  group or malware name from `data/nazwy_wlasne.csv`).
+- "threats" and "law" count once together (+2).
+- **Exclusion**: "emerges from stealth".
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 558
+  in total.
+
+Changed files: `src/article_selection.py`, `src/test_v64.py` (new),
+`docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
 

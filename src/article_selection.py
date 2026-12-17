@@ -46,6 +46,9 @@ CRITICAL_KEYWORDS = (
     "włama",
     "włamyw",
     "haker",
+    # v64: the English spelling ("Russian-linked hackers…", "Hackers hid
+    # Vasilek backdoor…") scored nothing before.
+    "hacker",
     "aktywnie wykorzyst",
     "dnia zerowego",
     "krytyczn podatnoś",
@@ -85,6 +88,95 @@ VULNERABILITY_KEYWORDS = (
     "aktualizacj bezpieczeństw",
     "eksploit",
     "zdaln wykonani kodu",
+    # v64: "flaw" is the usual English headline word for a vulnerability
+    # ("Two critical Wasmtime flaws…", "New QPACK flaws can crash HTTP/3").
+    "flaw",
+    "błąd bezpieczeństw",
+    "błędy bezpieczeństw",
+    "błędów bezpieczeństw",
+)
+
+# v64 · Szersze sito: threats and crime that carry no "vulnerability" or
+# "breach" word. Audit of 1 466 seen but unsent links (11–12.2026): malware
+# families, supply chain compromises, spyware, APT campaigns, phishing and
+# scams, arrests and takedowns scored 0. +2 each.
+THREAT_KEYWORDS = (
+    "malware",
+    "backdoor",
+    "spyware",
+    "stealer",
+    "trojan",
+    "bootkit",
+    "rootkit",
+    "wiper",
+    "botnet",
+    "supply chain attack",
+    "supply-chain attack",
+    "compromised",
+    "hijack",
+    "cyberattack",
+    "cyber attack",
+    "cyber incident",
+    "cybersecurity incident",
+    "apt$",
+    "nation-state",
+    "state-sponsored",
+    "phishing",
+    "scam",
+    "złośliw",
+    "trojan",
+    "szpieg",
+    "przejęt",
+    "atak na łańcuch dostaw",
+    "kampani phishing",
+    "oszust",
+    "oszuk",
+    "wyłudz",
+)
+LAW_KEYWORDS = (
+    "arrest",
+    "extradit",
+    "sentenced",
+    "indicted",
+    "charged with",
+    "takedown",
+    "dismantl",
+    "seized",
+    "zatrzyma",
+    "aresztow",
+    "skazan",
+    "ekstradyc",
+    "zlikwidow",
+)
+# An arrest counts only in a cyber story ("UOKiK stawia Legimi zarzuty", "11 osób
+# zatrzymanych" after a street attack in Kraków are not).
+LAW_CYBER_CONTEXT = (
+    "cyber",
+    "haker",
+    "hacker",
+    "hack",
+    "malware",
+    "ransomware",
+    "botnet",
+    "phishing",
+    "scam",
+    "oszust",
+    "wyłudz",
+    "kryptowalut",
+    "crypto",
+    "darknet",
+    "dark web",
+    "spyware",
+    "stealer",
+    "fraud",
+)
+# v64: "Atak na Orlen może być atakiem na państwo…" (CyberDefence24, 13.11.2026)
+# scored 0. In a Polish title "atak na X" is a security story often enough.
+TITLE_ONLY_THREAT_KEYWORDS = (
+    "atak na",
+    "atakiem na",
+    "ataku na",
+    "ataki na",
 )
 
 # Broad words that count as critical only when they appear in the title,
@@ -135,6 +227,7 @@ EXCLUDED_TITLE_KEYWORDS = (
     # to Find Out", "5 Active Cyber Threats That Put US Enterprises at
     # Risk"; SecurityWeek, 2.11: "Northstar Security Exits Stealth With $7M").
     "tests to find out",
+    "emerges from stealth",
     "elements of",
     "operationaliz",
     "leaving you exposed",
@@ -251,6 +344,10 @@ CRITICAL_PATTERNS = compile_keywords(CRITICAL_KEYWORDS)
 TITLE_ONLY_CRITICAL_PATTERNS = compile_keywords(TITLE_ONLY_CRITICAL_KEYWORDS)
 VULNERABILITY_PATTERNS = compile_keywords(VULNERABILITY_KEYWORDS)
 POLAND_PATTERNS = compile_keywords(POLAND_KEYWORDS)
+THREAT_PATTERNS = compile_keywords(THREAT_KEYWORDS)
+LAW_PATTERNS = compile_keywords(LAW_KEYWORDS)
+LAW_CYBER_PATTERNS = compile_keywords(LAW_CYBER_CONTEXT)
+TITLE_ONLY_THREAT_PATTERNS = compile_keywords(TITLE_ONLY_THREAT_KEYWORDS)
 
 # v58: official guidance and post-quantum cryptography. 3–4.12.2026 four
 # services covered the NSA/CISA warning and the tech giants' call to move to
@@ -277,6 +374,21 @@ def matches_any(text, patterns):
     return any(pattern.search(text) for pattern in patterns)
 
 
+ACTOR_TYPES = re.compile(r"grupa|gang|ransomware|malware|stealer|trojan|rat\b|implant|botnet", re.IGNORECASE)
+
+
+def names_threat_actor(text):
+    """v64: the text names a group or malware from the concept mirror of
+    CyberSec Mozaika (data/nazwy_wlasne.csv), e.g. ShinyHunters."""
+    from concepts import load_names
+
+    return any(
+        ACTOR_TYPES.search(kind) and re.search(rf"\b{re.escape(name.casefold())}\b", text)
+        for name, kind in load_names()
+        if len(name) > 3
+    )
+
+
 def categorize_article(article):
     """Return all categories matching an article's text."""
     title = article.get("title", "").casefold()
@@ -299,6 +411,12 @@ def categorize_article(article):
     if matches_any(text, GUIDANCE_PATTERNS) or AGENCY_GUIDANCE.search(title):
         categories.append("guidance")
 
+    if matches_any(text, THREAT_PATTERNS) or matches_any(title, TITLE_ONLY_THREAT_PATTERNS):
+        categories.append("threats")
+
+    if matches_any(text, LAW_PATTERNS) and (matches_any(text, LAW_CYBER_PATTERNS) or names_threat_actor(text)):
+        categories.append("law")
+
     return categories
 
 
@@ -317,6 +435,11 @@ def prioritize_article(article):
         score += 1
 
     if "guidance" in categories:
+        score += 2
+
+    # v64: threats and law enforcement count once together, so a malware story
+    # with an arrest does not outrank a critical vulnerability.
+    if "threats" in categories or "law" in categories:
         score += 2
 
     if has_context_title(article):

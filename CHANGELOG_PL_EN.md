@@ -72,10 +72,20 @@ Zmiany (`src/article_selection.py`):
   prowadził artykuł z sekurak.pl za 3 punkty, choć „ORLEN potwierdza atak
   hakerski” z CyberDefence24 w tej samej grupie miał 4. Orlen wszedł do
   14 kandydatów, ale wypadł przy wyborze 10 pozycji.
+- **Krótsza prośba o poprawkę streszczeń**: kod wysyłał do AI z powrotem
+  wszystkie 14 artykułów z pełną treścią stron, choć poprawki wymagały
+  2–3 streszczenia. Groq odrzucał to jako za duże (HTTP 413 Payload Too
+  Large) i kod sam wycinał zdania. W trzecim teście odrzucił tak
+  streszczenie Orlenu. Teraz prośba niesie tylko artykuły i streszczenia
+  z problemami (w próbie 7 razy mniej tekstu).
+- **Pozycja bez streszczenia naprawdę na końcu**: z karą −3 CyberFolks
+  (7 punktów) prowadził prasówkę testową 18.12 bez streszczenia, a Orlen
+  bez streszczenia wypadł. Teraz kara to −100: taka pozycja wchodzi tylko
+  wtedy, gdy brakuje pozycji ze streszczeniem.
 - **Karton Prasówki** odświeżony do v64. **Testy**: `src/test_v64.py`;
-  razem 562.
+  razem 564.
 
-Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (nowy),
+Zmienione pliki: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (nowy),
 `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------
@@ -3191,10 +3201,13 @@ Changes (`src/article_selection.py`):
 - **A group counts with its best article** (`group_score`): the Orlen group
   was led by a score-3 article while another one in it scored 4; Orlen made
   the 14 candidates but fell out of the final 10.
-- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 562
+- **Shorter correction request**: only the articles and summaries with
+  problems go back to the AI (Groq refused the full batch with HTTP 413).
+- **An item without a summary goes truly last** (−100 instead of −3).
+- **Karton Prasówki** refreshed to v64. **Tests**: `src/test_v64.py`; 564
   in total.
 
-Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/test_v64.py` (new),
+Changed files: `src/article_selection.py`, `src/event_grouping.py`, `src/ai_summaries.py`, `src/test_v50.py`, `src/test_v64.py` (new),
 `docs/karton.html`, README (PL/EN).
 
 ------------------------------------------------------------------------

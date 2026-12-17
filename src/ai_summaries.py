@@ -395,8 +395,42 @@ def all_problems(text, source=None, soft=True):
     return glossary_problems(text) + quality_problems(text, source, soft)
 
 
+def only_ids(text, key, ids):
+    """v64: the JSON object in text with only the entries of the given ids
+    under key; the text unchanged when it cannot be read."""
+    match = re.search(r"\{.*\}", re.sub(r"<think>.*?</think>", "", text or "", flags=re.S), flags=re.S)
+    try:
+        data = json.loads(match.group(0))
+        entries = data[key]
+        kept = [item for item in entries if str(item.get("id")) in {str(number) for number in ids}]
+    except (AttributeError, TypeError, ValueError, KeyError):
+        return text
+    return json.dumps({key: kept}, ensure_ascii=False)
+
+
+def shorter_answer(content, ids):
+    for key in ("streszczenia", "wydarzenia"):
+        shorter = only_ids(content, key, ids)
+        if shorter != content:
+            return shorter
+    return content
+
+
 def correction_messages(messages, content, problems):
-    """Return messages asking the model to fix summaries with problems."""
+    """Return messages asking the model to fix summaries with problems.
+
+    v64: the request carries only the articles and summaries with problems.
+    With full page texts of 13–14 articles, Groq refused the whole batch
+    with HTTP 413 Payload Too Large (17–18.12.2026), the code cut the
+    sentences itself and the Orlen summary was dropped.
+    """
+    ids = set(problems)
+    messages = [
+        dict(message, content=only_ids(message["content"], "artykuly", ids))
+        if message.get("role") == "user" else message
+        for message in messages
+    ]
+    content = shorter_answer(content, ids)
     lines = [
         f"- id {number}: {problem}."
         for number, items in sorted(problems.items())

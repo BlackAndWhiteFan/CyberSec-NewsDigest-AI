@@ -602,8 +602,10 @@ def daily_rank(article):
         + min(len(article.get("related", [])), 3)
         + source_domain(article).endswith(".pl")
         # v50: an item whose summary failed the checks goes last (Krebs on
-        # Patch Tuesday, 11.11.2026, went out without a summary).
-        - 3 * (not (article.get("summary") or "").strip())
+        # Patch Tuesday, 11.11.2026, went out without a summary). v64: truly
+        # last – with -3 CyberFolks (score 7) still led the digest of
+        # 18.12.2026 without a summary.
+        - 100 * (not (article.get("summary") or "").strip())
         # v61: a one-sentence summary (the article itself says little: Port
         # of Rotterdam on 4.12, NIZP on 5.12.2026) gives way to a fuller one.
         - (0 < len((article.get("summary") or "").strip()) < THIN_SUMMARY)

@@ -62,3 +62,21 @@ class TestRankAndGrouping(unittest.TestCase):
         lead = {"title": "Spotkanie zespołu", "link": "https://sekurak.pl/o", "description": "",
                 "related": [{"title": "ORLEN potwierdza atak hakerski w Polsce", "link": "https://cyberdefence24.pl/o"}]}
         self.assertEqual(s.group_score(lead), s.prioritize_article(lead["related"][0]))
+
+    def test_item_without_summary_goes_last(self):
+        items = [{"title": f"Hackers exploit critical flaw {i}", "link": f"https://x.com/{i}", "description": "",
+                  "summary": "Pełne streszczenie z faktami z artykułu, które ma więcej niż jedno zdanie. " * 2} for i in range(10)]
+        items.insert(0, {"title": "Incydent w CyberFolks. Cyberatak na hosting, zero-day exploited",
+                         "link": "https://sekurak.pl/c", "description": "", "summary": ""})
+        kept = s.limit_daily(items)
+        self.assertNotIn("https://sekurak.pl/c", [item["link"] for item in kept])
+
+    def test_correction_request_carries_only_problem_items(self):
+        import json
+        import ai_summaries as a
+        messages = [{"role": "system", "content": "S"},
+                    {"role": "user", "content": json.dumps({"artykuly": [{"id": i, "tytul": "t", "tekst": "x"} for i in range(1, 15)]})}]
+        content = json.dumps({"streszczenia": [{"id": i, "tekst": "y"} for i in range(1, 15)]})
+        fixed = a.correction_messages(messages, content, {4: ["problem"]})
+        self.assertEqual([item["id"] for item in json.loads(fixed[1]["content"])["artykuly"]], [4])
+        self.assertEqual([item["id"] for item in json.loads(fixed[2]["content"])["streszczenia"]], [4])

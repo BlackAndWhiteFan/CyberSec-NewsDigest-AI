@@ -98,6 +98,10 @@ GENERIC_PHRASES = [
     r"(został|została|zostało|zostały|jest|są) (szczegółowo )?opisan\w* w (szczegółow\w+ |obszern\w+ )?"
     r"(opracowani\w+|artykul\w+|artykule|wpisie|analizie|raporcie)( \w+){0,3}\.",
     r"nie (zgłaszając|podając|ujawniając|wskazując) (dalszych|innych|szczegółow\w*|kolejnych) \w+( \w+)?\.",
+    # v68: a sentence about a patch that nobody mentioned (RandReaper wiper,
+    # an attack, not a vulnerability; test 18.12.2026: "Nie zgłoszono
+    # dostępnej łatki.").
+    r"nie (zgłoszono|wspomniano o|podano|informowano o) (\w+ ){0,2}(łat\w*|poprawk\w*)",
     r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]

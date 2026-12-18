@@ -54,7 +54,8 @@ class TestRankAndGrouping(unittest.TestCase):
         self.assertTrue(same_event(a, c, document_frequency([a, c])))
 
     def test_cyberatak_na_counts_like_atak_na(self):
-        a = {"title": "Poważny cyberatak na Orlen", "link": "https://sekurak.pl/o", "description": ""}
+        # v68: Orlen is now also a Polish organization (+1), so another firm here.
+        a = {"title": "Poważny cyberatak na Axpo", "link": "https://sekurak.pl/o", "description": ""}
         b = {"title": "Atak na spółkę Crédit Agricole. Wyciekły dane setek tysięcy osób", "link": "https://cyberdefence24.pl/c", "description": ""}
         self.assertEqual(s.prioritize_article(a), s.prioritize_article(b))
 

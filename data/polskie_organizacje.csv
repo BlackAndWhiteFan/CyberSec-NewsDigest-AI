@@ -1,0 +1,56 @@
+# Polskie firmy i instytucje częste w wiadomościach o bezpieczeństwie (v68). Nazwa w tytule
+# daje artykułowi kategorię „Polska” (+1), także bez słowa „Polska” („Cyberatak na Orlen”).
+# Kolumny (średnik): nazwa;typ. Nazwa jak w tytule (wielkość liter ma znaczenie), odmiana
+# dozwolona przez końcówkę (Orlenu, Tauronie, Comarchu). Bez nazw wieloznacznych (Plus, Play, LOT).
+nazwa;typ
+Orlen;spółka paliwowo-energetyczna
+ORLEN;spółka paliwowo-energetyczna
+Tauron;spółka energetyczna
+TAURON;spółka energetyczna
+PGE;spółka energetyczna
+Enea;spółka energetyczna
+Energa;spółka energetyczna
+PGNiG;spółka gazowa
+Gaz-System;operator gazociągów
+PSE;operator sieci przesyłowej
+PKO;bank
+Pekao;bank
+mBank;bank
+Santander Bank Polska;bank
+ING Bank Śląski;bank
+Alior;bank
+BIK;biuro kredytowe
+KNF;nadzór finansowy
+Comarch;firma informatyczna
+Asseco;firma informatyczna
+Allegro;handel internetowy
+InPost;usługi kurierskie
+Poczta Polska;usługi pocztowe
+PKP;kolej
+ZUS;ubezpieczenia społeczne
+KRUS;ubezpieczenia społeczne
+NFZ;ochrona zdrowia
+GUS;statystyka publiczna
+ePUAP;usługa publiczna
+mObywatel;usługa publiczna
+gov.pl;serwisy rządowe
+UODO;ochrona danych osobowych
+ABW;służba
+CBZC;służba
+CSIRT GOV;zespół reagowania
+CSIRT MON;zespół reagowania
+CSIRT KNF;zespół reagowania
+CERT Polska;zespół reagowania
+Librus;dziennik elektroniczny
+Vulcan;dziennik elektroniczny
+Fakturownia;usługa internetowa
+cyberFolks;hosting
+CyberFolks;hosting
+home.pl;hosting
+nazwa.pl;hosting
+ALAB;laboratoria medyczne
+Empik;handel
+Morele;handel
+Orange Polska;telekomunikacja
+Polsat;media i telekomunikacja
+Netia;telekomunikacja

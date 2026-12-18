@@ -223,7 +223,9 @@ class TestSummarizeArticles(unittest.TestCase):
         opener = FakeOpener([http_error(429, retry_after=3600)])
 
         summarize_articles(articles, {"GROQ_API_KEY": "g"}, opener, self.sleep)
-        self.assertEqual(self.sleeps, [60])
+        # v69: a limit that frees up after an hour is not waited for: the
+        # next model gets the request.
+        self.assertNotIn(60, self.sleeps)
 
     def test_all_providers_failing_never_raises(self):
         articles = [make_article("A")]

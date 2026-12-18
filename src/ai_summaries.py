@@ -33,7 +33,7 @@ import urllib.request
 
 from article_selection import ROUNDUP_SUMMARY, is_roundup
 from gemini import GEMINI_LITE_MODELS, ask_gemini, gemini_models, proofreading_models
-from mistral import ask_mistral, mistral_model
+from mistral import MISTRAL_MODEL, ask_mistral, mistral_model
 from polish_words import english_leftovers, grammar_problems, invented_words
 from language_rules import prompt_rules
 from languagetool import grammar_hints
@@ -70,6 +70,18 @@ PROVIDERS = [
         "key_variable": "GROQ_API_KEY",
         "extra": {"reasoning_effort": "none", "reasoning_format": "hidden"},
     },
+    {
+        # v69: last writer, with its own key and limits. On 18.12.2026, after
+        # a day of branch tests, both Groq models answered only "429 Too
+        # Many Requests" and the run was cancelled after 20 minutes without
+        # a digest. Mistral already corrects the summaries (since v37a).
+        "name": "Mistral",
+        "url": "https://api.mistral.ai/v1/chat/completions",
+        "model": MISTRAL_MODEL,
+        "key_variable": "MISTRAL_API_KEY",
+        "tokens_field": "max_tokens",
+        "extra": {},
+    },
 ]
 
 # v66: 4 instead of 5. With v65 texts of other articles on the same story the
@@ -85,6 +97,9 @@ SUMMARY_LIMIT = 1000
 REQUEST_TIMEOUT = 60
 MAX_RATE_LIMIT_RETRIES = 2
 MAX_RETRY_WAIT = 60
+# v69: models whose limit ran out in this run (429 after all retries, or a
+# Retry-After longer than MAX_RETRY_WAIT); they are not asked again.
+EXHAUSTED = set()
 # v29: Groq limits tokens per minute; requests to one model are spaced out
 # (log of 24.10.2026: a batch got 429 from both models and lost its
 # summaries). A batch that still fails is retried once at the end.
@@ -402,7 +417,7 @@ def ask_provider(provider, api_key, messages, opener=urllib.request.urlopen, sle
         "messages": messages,
         "temperature": 0.2,
         # Groq counts these tokens into the request size (HTTP 413).
-        "max_completion_tokens": max_tokens,
+        provider.get("tokens_field", "max_completion_tokens"): max_tokens,
         "response_format": {"type": "json_object"},
         **provider["extra"],
     }
@@ -414,12 +429,20 @@ def ask_provider(provider, api_key, messages, opener=urllib.request.urlopen, sle
             answer = post_json(provider["url"], payload, api_key, opener)
         except urllib.error.HTTPError as error:
             if error.code != 429 or attempt == MAX_RATE_LIMIT_RETRIES:
+                if error.code == 429:
+                    EXHAUSTED.add(provider["name"])
                 raise
 
             try:
                 wait = float(error.headers.get("Retry-After", 30))
             except (TypeError, ValueError):
                 wait = 30
+
+            # v69: a limit that frees up later than MAX_RETRY_WAIT (daily
+            # tokens) is not waited for: the next model gets the request.
+            if wait > MAX_RETRY_WAIT:
+                EXHAUSTED.add(provider["name"])
+                raise
 
             sleep(min(max(wait, 1), MAX_RETRY_WAIT))
             continue
@@ -538,6 +561,9 @@ def enforce_rules(provider, api_key, messages, content, summaries, opener, sleep
         # The correction may be rate limited (429 seen 22.10.2026); then the
         # other model (separate limits) is asked before code repair.
         for name, ask in [(provider["name"], (provider, api_key))] + [(p["name"], (p, k)) for p, k in fallbacks]:
+            if name in EXHAUSTED:
+                continue
+
             try:
                 corrected.update(parse_summaries(
                     ask_provider(ask[0], ask[1], correction_messages(messages, content, one), opener, sleep,
@@ -618,6 +644,9 @@ def summarize_batch(batch, providers, environ, opener, sleep, used):
     sources = {number: summary_material(article) for number, article in batch}
 
     for provider in providers:
+        if provider["name"] in EXHAUSTED:
+            continue
+
         api_key = environ[provider["key_variable"]].strip()
 
         # Notes of a failed attempt are not kept: the next model starts again.
@@ -1206,6 +1235,7 @@ def summarize_articles(articles, environ=None, opener=urllib.request.urlopen, sl
     a summary.
     """
     environ = os.environ if environ is None else environ
+    EXHAUSTED.clear()
     providers = [
         provider for provider in PROVIDERS
         if environ.get(provider["key_variable"], "").strip()
@@ -1233,6 +1263,9 @@ def summarize_articles(articles, environ=None, opener=urllib.request.urlopen, sl
     if failed:
         print(f"Ponowna próba dla {len(failed)} partii po {FAILED_BATCH_WAIT} s (limit zapytań).")
         sleep(FAILED_BATCH_WAIT)
+        # v69: the per-minute limits are free again; every model gets one more
+        # chance (models with a long Retry-After are asked and refuse fast).
+        EXHAUSTED.clear()
 
         for batch in failed:
             summarize_batch(batch, providers, environ, opener, sleep, used)

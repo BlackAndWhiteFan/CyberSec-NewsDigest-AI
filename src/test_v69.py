@@ -62,3 +62,26 @@ class TestSubject(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestWritersWhenGroqRunsOut(unittest.TestCase):
+    def test_mistral_is_the_last_writer(self):
+        self.assertEqual([p["name"] for p in a.PROVIDERS][-1], "Mistral")
+        self.assertEqual(a.PROVIDERS[-1]["key_variable"], "MISTRAL_API_KEY")
+
+    def test_long_limit_is_not_waited_for(self):
+        import io
+        import urllib.error
+
+        sleeps = []
+
+        def opener(request, timeout=None):
+            raise urllib.error.HTTPError("u", 429, "Too Many Requests", {"Retry-After": "3600"}, io.BytesIO())
+
+        provider = dict(a.PROVIDERS[0])
+        a.EXHAUSTED.clear()
+        with self.assertRaises(urllib.error.HTTPError):
+            a.ask_provider(provider, "k", [{"role": "user", "content": "x"}], opener, sleeps.append)
+        self.assertIn(provider["name"], a.EXHAUSTED)
+        self.assertNotIn(60, sleeps)
+        a.EXHAUSTED.clear()

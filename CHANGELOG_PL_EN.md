@@ -54,11 +54,25 @@ na Orlen użyto ransomware”, choć wcześniejsze artykuły pisały o tym
   dalszy i jest prawdziwy (Autopay 14 i 17.11).
 - **Zdanie bez podmiotu**: „Wskazano na możliwość…” (Tauron) to ogólnik –
   kto wskazał?
+- **Gdy Groq wyczerpie limit** (`PROVIDERS`, `EXHAUSTED`): po dniu testów z
+  gałęzi oba modele Groq odpowiadały tylko „429 Too Many Requests”; kod
+  czekał przy każdej partii po 2 minuty i dwa przebiegi (12:00 i 17:54 UTC)
+  przerwał limit 20 minut, bez prasówki. Teraz:
+  - **Mistral jest ostatnim autorem streszczeń** (własny klucz i limity;
+    od v37a i tak robi korektę językową). Pisze tylko wtedy, gdy oba
+    modele Groq odmówią.
+  - **Model z wyczerpanym limitem nie jest pytany ponownie** w tym
+    przebiegu (429 po wszystkich próbach albo „Retry-After” dłuższe niż
+    minuta). Przed końcową ponowną próbą nieudanych partii każdy model
+    dostaje jeszcze jedną szansę.
+  - **Limit czasu przebiegu 30 minut** zamiast 20
+    (`.github/workflows/daily-digest.yml`).
 - **Karton Prasówki** odświeżony do v69. **Testy**: `src/test_v69.py`;
-  razem 600.
+  razem 602.
 
 Zmienione pliki: `src/summary_quality.py`, `src/event_grouping.py`,
-`src/ai_summaries.py`, `src/test_v69.py` (nowy), `docs/karton.html`,
+`src/ai_summaries.py`, `src/test_ai_summaries.py`, `src/test_v69.py` (nowy),
+`.github/workflows/daily-digest.yml`, `docs/karton.html`,
 `README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
 
 ## v68 · Swojskie sprawy --- 18.12.2026
@@ -3351,7 +3365,10 @@ story of the same firm; a sentence without its subject is corrected.**
   all the same story.
 - **First word as a name** in `name_stems` (Morfeusz 2).
 - **Filler**: "Wskazano na możliwość…".
-- **Karton Prasówki** refreshed to v69. **Tests**: `src/test_v69.py`; 600
+- **When Groq runs out**: Mistral is the last summary writer, a model whose
+  limit ran out is not asked again in the run, and the job limit is 30
+  minutes instead of 20 (two branch runs were cancelled on 18 Dec).
+- **Karton Prasówki** refreshed to v69. **Tests**: `src/test_v69.py`; 602
   in total.
 
 ## v68 · Home affairs --- 2026-12-18

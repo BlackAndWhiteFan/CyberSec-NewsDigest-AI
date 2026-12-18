@@ -24,6 +24,29 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v67 · Na miarę --- 18.12.2026
+
+**Paczka za duża dla modelu idzie jeszcze raz w dwóch połówkach; trzy
+drobiazgi na liście stylu.**
+
+- **Podział paczki** (`summarize_batch`, `too_large`): mimo paczek po 4
+  artykuły Groq gpt-oss-120b odrzucał 2 z 4 próśb jako za duże (HTTP 413,
+  test z gałęzi 18.12.2026); streszczenia pisał wtedy zapasowy Qwen. Teraz
+  taka paczka idzie od razu jeszcze raz do tego samego modelu jako dwie
+  połówki (np. 2 + 2), a dopiero gdy i to się nie uda, do następnego
+  modelu. Zamiast zgadywać rozmiar prośby przed wysłaniem, kod reaguje na
+  odpowiedź modelu.
+- **Lista stylu** (`data/styl_unikaj.csv`): „hackerzy”, „hackerów” itd. →
+  „hakerzy” (formy z Morfeusza 2; samo „hacker” zostaje, bo to część
+  nazwy The Hacker News), „w Rustu” → „w języku Rust”, „voice phishing” →
+  „vishing” (jak w słowniczku).
+- **Karton Prasówki** odświeżony do v67. **Testy**: `src/test_v67.py`;
+  razem 584.
+
+Zmienione pliki: `src/ai_summaries.py`, `data/styl_unikaj.csv`,
+`src/test_v67.py` (nowy), `docs/karton.html`, `README.md`,
+`README_PL.md`, `CHANGELOG_PL_EN.md`.
+
 ## v66 · Bez zmyśleń --- 18.12.2026
 
 **„Nie została naprawiona” i „brak poprawki” tylko wtedy, gdy mówi to
@@ -3239,6 +3262,19 @@ Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
 
 ------------------------------------------------------------------------
+
+## v67 · Right size --- 2026-12-18
+
+**A batch too large for the model is sent again in two halves; three
+small items on the style list.**
+
+- **Batch split** (`summarize_batch`, `too_large`): on HTTP 413 the batch
+  goes to the same model again as two halves before the next model gets
+  it whole.
+- **Style list**: "hackerzy" → "hakerzy", "w Rustu" → "w języku Rust",
+  "voice phishing" → "vishing".
+- **Karton Prasówki** refreshed to v67. **Tests**: `src/test_v67.py`; 584
+  in total.
 
 ## v66 · No invented facts --- 2026-12-18
 

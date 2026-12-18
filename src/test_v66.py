@@ -41,3 +41,23 @@ class TestBatch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestInnerCapitalName(unittest.TestCase):
+    def pair(self, a, b):
+        from event_grouping import document_frequency, same_event
+        return same_event(a, b, document_frequency([a, b]))
+
+    def test_linked_is_not_linkedin(self):
+        self.assertFalse(self.pair("Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+                                   "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android"))
+
+    def test_inflected_linkedin_still_matches(self):
+        self.assertTrue(self.pair("Fałszywe oferty pracy na LinkedInie", "LinkedIn Fake Job Offers Spread Malware"))
+
+
+class TestWriteUpFillers(unittest.TestCase):
+    def test_sentences_about_the_write_up(self):
+        self.assertTrue(a.all_problems("Atak został opisany w szczegółowym opracowaniu ścieżki ataku."))
+        self.assertTrue(a.all_problems("Firma powiadamia poszkodowanych, nie zgłaszając dalszych działań technicznych."))
+        self.assertFalse(a.all_problems("Kampania została opisana w raporcie ESET z 12 grudnia, który wymienia 40 ofiar w Polsce."))

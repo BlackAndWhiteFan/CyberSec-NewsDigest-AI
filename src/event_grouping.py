@@ -340,6 +340,22 @@ def common_word_in(title, word):
     return any(w == word.casefold() and w.islower() for w in words[1:])
 
 
+def cut_inner_capital_name(title, word, other):
+    """True when word is written with a capital inside in title ("LinkedIn")
+    and other stops before that capital ("Linked"); an ending on either side
+    ("LinkedInie") is fine."""
+    for token in re.findall(r"\w+", title):
+        if token.casefold() != word:
+            continue
+
+        inner = [index for index, letter in enumerate(token) if index and letter.isupper()]
+
+        if inner and len(other) <= inner[-1]:
+            return True
+
+    return False
+
+
 def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
     """v44: one company or product named in both titles, even when it is in
     many titles of the day.
@@ -382,6 +398,12 @@ def shared_frequent_name(title_a, title_b, frequency, names=frozenset()):
         # lowercase word in a sentence-case title ("…exposing customer database
         # backups", Redis, 17.12.2026) is not the same name.
         if common_word_in(title_a, word_a) or common_word_in(title_b, word_b):
+            continue
+
+        # v66: a name with a capital inside ("LinkedIn", "OpenSSH") is matched
+        # only by itself with an ending, not by its beginning ("Candiru-Linked
+        # WeChat Exploit…" joined "…rekrutacji na LinkedIn", 1Password, 18.12.2026).
+        if cut_inner_capital_name(title_a, word_a, word_b) or cut_inner_capital_name(title_b, word_b, word_a):
             continue
 
         in_texts = (word_a in names or word_b in names) and word_a in capitalized_a and word_b in capitalized_b
@@ -428,6 +450,8 @@ def same_event(title_a, title_b, frequency, threshold=SIMILARITY_THRESHOLD, rare
         and same_name(words_a[stem][0], words_b[stem][0])
         and not common_word_in(title_a, words_a[stem][0])
         and not common_word_in(title_b, words_b[stem][0])
+        and not cut_inner_capital_name(title_a, words_a[stem][0], words_b[stem][0])
+        and not cut_inner_capital_name(title_b, words_b[stem][0], words_a[stem][0])
         for stem in shared
     )
 

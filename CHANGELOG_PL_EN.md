@@ -43,12 +43,23 @@ artykuł; dwie kalki z Redisa na liście stylu; paczki po 4 artykuły.**
   branża mówi „zmieniła” albo „zrotowała”).
 - **Paczki po 4 artykuły** zamiast 5 (`BATCH_SIZE`): z tekstami innych
   artykułów z v65 paczka 5 była za duża dla Groq gpt-oss-120b (HTTP 413).
-  Przy 14 pozycjach to cztery prośby zamiast trzech.
+  Przy 14 pozycjach to cztery prośby zamiast trzech. W teście z gałęzi
+  błąd 413 przy streszczeniach dziennych zniknął.
+- **Grupowanie** (`cut_inner_capital_name`): nazwa z wielką literą w
+  środku („LinkedIn”) nie łączy się z wyrazem, który kończy się przed tą
+  literą („Candiru-Linked”). W teście z gałęzi włamanie do 1Password
+  (fałszywa rekrutacja na LinkedIn) dostało link do exploita Candiru na
+  WeChat. „LinkedInie” i „LinkedIn” nadal się łączą; na archiwum reguła
+  nie rozdziela żadnej pary.
+- **Dwa nowe ogólniki**: zdanie o opracowaniu zamiast o faktach („Atak
+  został opisany w szczegółowym opracowaniu ścieżki ataku.”, 1Password)
+  i o tym, czego nie zgłoszono („…, nie zgłaszając dalszych działań
+  technicznych.”, Abbott).
 - **Karton Prasówki** odświeżony do v66. **Testy**: `src/test_v66.py`;
-  razem 579.
+  razem 582.
 
 Zmienione pliki: `src/summary_quality.py`, `src/ai_summaries.py`,
-`data/styl_unikaj.csv`, `src/test_v66.py` (nowy), `docs/karton.html`,
+`src/event_grouping.py`, `data/styl_unikaj.csv`, `src/test_v66.py` (nowy), `docs/karton.html`,
 `README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
 
 ## v65 · Sprawa w toku --- 18.12.2026
@@ -3240,7 +3251,11 @@ two calques on the style list; batches of 4 articles.**
 - **Style list**: transitive "wyciekł sekrety" and "obróciła
   poświadczenia".
 - **Batches of 4** instead of 5 (Groq HTTP 413 with v65 group texts).
-- **Karton Prasówki** refreshed to v66. **Tests**: `src/test_v66.py`; 579
+- **Grouping**: a name with an inner capital ("LinkedIn") does not match a
+  word that stops before it ("Candiru-Linked"; 1Password, 18 Dec).
+- **Two new fillers**: sentences about the write-up and about what was not
+  reported.
+- **Karton Prasówki** refreshed to v66. **Tests**: `src/test_v66.py`; 582
   in total.
 
 ## v65 · Story in progress --- 2026-12-18

@@ -91,6 +91,13 @@ GENERIC_PHRASES = [
     # v65: the AI names the material instead of the facts ("Według innego
     # źródła, hakerzy…", NemesIIS, test 18.12.2026).
     r"według (innego|drugiego|kolejnego) źródła",
+    # v66: sentences about the write-up instead of the facts (1Password, test
+    # 18.12.2026: "Atak został opisany w szczegółowym opracowaniu ścieżki
+    # ataku.") and about what was not reported (Abbott: "…, nie zgłaszając
+    # dalszych działań technicznych.").
+    r"(został|została|zostało|zostały|jest|są) (szczegółowo )?opisan\w* w (szczegółow\w+ |obszern\w+ )?"
+    r"(opracowani\w+|artykul\w+|artykule|wpisie|analizie|raporcie)( \w+){0,3}\.",
+    r"nie (zgłaszając|podając|ujawniając|wskazując) (dalszych|innych|szczegółow\w*|kolejnych) \w+( \w+)?\.",
     r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]

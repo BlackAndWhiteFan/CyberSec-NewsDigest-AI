@@ -91,6 +91,13 @@ GENERIC_PHRASES = [
     # v65: the AI names the material instead of the facts ("Według innego
     # źródła, hakerzy…", NemesIIS, test 18.12.2026).
     r"według (innego|drugiego|kolejnego) źródła",
+    # v66: sentences about the write-up instead of the facts (1Password, test
+    # 18.12.2026: "Atak został opisany w szczegółowym opracowaniu ścieżki
+    # ataku.") and about what was not reported (Abbott: "…, nie zgłaszając
+    # dalszych działań technicznych.").
+    r"(został|została|zostało|zostały|jest|są) (szczegółowo )?opisan\w* w (szczegółow\w+ |obszern\w+ )?"
+    r"(opracowani\w+|artykul\w+|artykule|wpisie|analizie|raporcie)( \w+){0,3}\.",
+    r"nie (zgłaszając|podając|ujawniając|wskazując) (dalszych|innych|szczegółow\w*|kolejnych) \w+( \w+)?\.",
     r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]
@@ -192,14 +199,23 @@ EXPLOITED_SOURCE = re.compile(
     r"exploit(?:ed|ation|ing)|in the wild|wykorzyst\w*|CISA KEV|atak\w*|attack\w*", re.IGNORECASE
 )
 NO_PATCH = re.compile(
-    r"(?<!\w)(?:brak\w* (?:dostępn\w+ )?łat\w*|bez łat\w*|niezałatan\w*|nie (?:ma|wydano|wydał\w*|jest dostępn\w*) (?:jeszcze )?(?:\w+ )?łat\w*)",
+    r"(?<!\w)(?:brak\w* (?:dostępn\w+ )?łat\w*|bez łat\w*|niezałatan\w*|nie (?:ma|wydano|wydał\w*|jest dostępn\w*) (?:jeszcze )?(?:\w+ )?łat\w*"
+    # v66: the same with "poprawka" and "naprawiona" (Oracle24Shell, tests of
+    # 17–18.12.2026: "nie została jeszcze naprawiona", "nadal nie ma
+    # dostępnej poprawki"; Oracle had released the fix on 15.12).
+    r"|brak\w* (?:dostępn\w+ )?(?:poprawk\w*|aktualizacj\w* zabezpiecz\w*)|bez poprawk\w*"
+    r"|nie (?:ma|wydano|wydał\w*|jest dostępn\w*|udostępnion\w*) (?:jeszcze )?(?:\w+ )?poprawk\w*"
+    r"|nie (?:został\w*|jest|są) (?:jeszcze |dotąd |nadal )?(?:naprawion|załatan|poprawion)\w*"
+    r"|(?:nadal|wciąż|jeszcze) nie (?:naprawion|załatan|poprawion)\w*"
+    r"|nie naprawiono|nie załatano)",
     re.IGNORECASE,
 )
 # Clear statements that there is no patch.
 NO_PATCH_SOURCE = re.compile(
     r"no (?:patch|fix)|not (?:yet )?(?:been )?(?:patched|fixed)|without a (?:patch|fix)|"
     r"has(?: not|n't) (?:yet )?released a (?:patch|fix)|has yet to (?:release|patch|fix)|"
-    r"zero[- ]?day|0[- ]?day|brak\w* łat\w*|nie ma (?:jeszcze )?łat\w*|bez łat\w*",
+    r"zero[- ]?day|0[- ]?day|brak\w* łat\w*|nie ma (?:jeszcze )?łat\w*|bez łat\w*|"
+    r"brak\w* poprawk\w*|nie ma (?:jeszcze )?(?:\w+ )?poprawk\w*|nie (?:został\w*|jest) (?:jeszcze )?(?:naprawion|załatan)\w*",
     re.IGNORECASE,
 )
 # "unpatched" also describes old versions when a fix exists (Signal,

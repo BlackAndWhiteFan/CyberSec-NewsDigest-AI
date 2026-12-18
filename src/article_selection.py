@@ -12,6 +12,8 @@ CONTEXT_PENALTY points, so such articles enter the digest only when they also
 carry strong security signals.
 """
 
+import csv
+import os
 import re
 import urllib.parse
 
@@ -132,6 +134,20 @@ THREAT_KEYWORDS = (
     "oszust",
     "oszuk",
     "wyłudz",
+    # v68: words of attack reports that scored nothing ("Florida Student Aid
+    # Website Hack Puts Data of 4.9 Million People at Risk", "Chainalysis
+    # Confirms Intrusion…", "Foxconn Confirms Server Hack Amid $15 Million
+    # Extortion Attempt" entered only as widely covered stories).
+    "hack$",
+    "hacks$",
+    "intrusion",
+    "data theft",
+    "stole$",
+    "stolen",
+    "steals$",
+    "extortion",
+    "okup$",
+    "okupu$",
 )
 LAW_KEYWORDS = (
     "arrest",
@@ -147,6 +163,10 @@ LAW_KEYWORDS = (
     "skazan",
     "ekstradyc",
     "zlikwidow",
+    # v68: "Operation Endgame Takes Down Gootloader…" (11.2026).
+    "takes down",
+    "took down",
+    "taken down",
 )
 # An arrest counts only in a cyber story ("UOKiK stawia Legimi zarzuty", "11 osób
 # zatrzymanych" after a street attack in Kraków are not).
@@ -177,6 +197,13 @@ TITLE_ONLY_THREAT_KEYWORDS = (
     "atakiem na",
     "ataku na",
     "ataki na",
+    # v68: "Incydent bezpieczeństwa / wyciek w Tauron", "Comarch informuje o
+    # incydencie…" (sekurak.pl, 18.12.2026) scored 3, a single English
+    # "… Hacked, Customer Data Exposed" 5.
+    "incydent bezpieczeństw",
+    "incydent cyber",
+    "incydent w",
+    "incydencie$",
     # v64: the same with "cyber" – "Poważny cyberatak na Orlen…" (sekurak.pl,
     # 17.12.2026) scored 3, "Atak na spółkę Crédit Agricole" 5.
     "cyberatak na",
@@ -395,6 +422,41 @@ def names_threat_actor(text):
     )
 
 
+def polish_organizations():
+    """v68: names from data/polskie_organizacje.csv, as one pattern."""
+    global POLISH_ORGANIZATIONS
+
+    if POLISH_ORGANIZATIONS is None:
+        path = os.path.join(os.path.dirname(__file__), "..", "data", "polskie_organizacje.csv")
+        names = []
+
+        try:
+            with open(path, encoding="utf-8") as handle:
+                lines = [line for line in handle if line.strip() and not line.startswith("#")]
+        except OSError:
+            lines = []
+
+        for row in csv.DictReader(lines, delimiter=";"):
+            name = (row.get("nazwa") or "").strip()
+
+            if name:
+                names.append(re.escape(name))
+
+        # A name with an inflectional ending ("Orlenu", "Tauronie") but not a
+        # longer word ("Energa" does not match "Energetyka": at most 3 letters).
+        POLISH_ORGANIZATIONS = re.compile(rf"(?<![\w.])(?:{'|'.join(names)})[a-ząćęłńóśźż]{{0,3}}(?![\w])") if names else False
+
+    return POLISH_ORGANIZATIONS
+
+
+POLISH_ORGANIZATIONS = None
+
+
+def names_polish_organization(title):
+    pattern = polish_organizations()
+    return bool(pattern and pattern.search(title))
+
+
 def categorize_article(article):
     """Return all categories matching an article's text."""
     title = article.get("title", "").casefold()
@@ -411,7 +473,7 @@ def categorize_article(article):
     if matches_any(text, VULNERABILITY_PATTERNS):
         categories.append("vulnerabilities")
 
-    if matches_any(text, POLAND_PATTERNS):
+    if matches_any(text, POLAND_PATTERNS) or names_polish_organization(article.get("title", "")):
         categories.append("poland")
 
     if matches_any(text, GUIDANCE_PATTERNS) or AGENCY_GUIDANCE.search(title):

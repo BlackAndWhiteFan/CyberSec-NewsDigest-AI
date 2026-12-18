@@ -69,6 +69,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 51 | Story in progress: the summary uses the other articles of the same story, a firm name at the start of a sentence counts as a fact, and a widely covered story without a summary keeps one line (v65) | completed; verified by unit tests |
 | 52 | No invented facts: "not yet fixed" and "no fix available" only when the article says so; "wyciekł sekrety" and "obróciła poświadczenia" on the style list; batches of 4 articles (v66) | completed; verified by unit tests |
 | 53 | Right size: a batch too large for the model (HTTP 413) is split in halves for the same model; "hackerzy", "w Rustu" and "voice phishing" on the style list (v67) | completed; verified by unit tests |
+| 54 | Home affairs: Polish incidents and organizations (Orlen, Tauron, Comarch, ePUAP…) score; so do "hack", "intrusion", "data theft" and "extortion" (v68) | completed; verified by unit tests |
 
 ## Current Implementation
 

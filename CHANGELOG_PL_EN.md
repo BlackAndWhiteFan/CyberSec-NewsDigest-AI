@@ -24,6 +24,45 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v68 · Swojskie sprawy --- 18.12.2026
+
+**Polskie incydenty i firmy dostają punkty; angielskie „hack”,
+„intrusion”, „data theft” i „extortion” też.**
+
+W teście z gałęzi 18.12.2026 „Comarch informuje o incydencie / potencjalnym
+wycieku…” i „Incydent bezpieczeństwa / wyciek w Tauron” (sekurak.pl) miały
+po 3 punkty i Comarch wypadł z 10 pozycji, a pojedyncze angielskie tytuły
+o włamaniach miały 5.
+
+- **Polskie incydenty** (`TITLE_ONLY_THREAT_KEYWORDS`): „incydent
+  bezpieczeństwa”, „incydent cyber…”, „incydent w”, „o incydencie” w
+  tytule dają +2, jak „atak na”. „Analiza incydentu” w poradniku nie.
+- **Polskie firmy i instytucje** (`data/polskie_organizacje.csv`, nowy
+  plik Prasówki): nazwa w tytule (Orlen, Tauron, PKO, Comarch, ZUS,
+  ePUAP, CERT Polska…, także z końcówką: „Orlenu”, „Tauronie”) daje
+  kategorię „Polska” (+1). Bez nazw wieloznacznych (Plus, Play, LOT).
+- **Słowa z doniesień o atakach** (`THREAT_KEYWORDS`, `LAW_KEYWORDS`):
+  „hack”, „hacks”, „intrusion”, „data theft”, „stole/stolen/steals”,
+  „extortion”, „okup/okupu” (nie „okupacja”), „takes/took/taken down”.
+  „Florida Student Aid Website Hack…”, „Foxconn Confirms Server Hack…”
+  wchodziły dotąd tylko jako sprawy szeroko opisane.
+- **Archiwum** (814 artykułów): zmienia się wynik 44, wszystkie w górę i
+  wszystkie o atakach, wyciekach i incydentach.
+- **„Szeroko opisane” bez zmian**: w teście weszły tak „TikTok fined…” i
+  „Polska traci ważne stanowisko w Europie”, ale na archiwum ta reguła
+  wpuszcza głównie sprawy z bezpieczeństwa, których słowa kluczowe nie
+  łapią (Chainalysis, Foxconn, bug bounty CERT Polska). Filtr po słowach
+  kluczowych odciąłby je; o kolejności i tak decyduje ostateczny wybór.
+- **Ogólnik** „Nie zgłoszono dostępnej łatki.” (wiper RandReaper – atak, nie
+  luka).
+- **Karton Prasówki** odświeżony do v68. **Testy**: `src/test_v68.py`;
+  razem 591.
+
+Zmienione pliki: `src/article_selection.py`, `src/summary_quality.py`,
+`data/polskie_organizacje.csv` (nowy), `src/test_v64.py`,
+`src/test_v68.py` (nowy), `docs/karton.html`, `README.md`,
+`README_PL.md`, `CHANGELOG_PL_EN.md`.
+
 ## v67 · Na miarę --- 18.12.2026
 
 **Paczka za duża dla modelu idzie jeszcze raz w dwóch połówkach; trzy
@@ -3262,6 +3301,23 @@ Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
 
 ------------------------------------------------------------------------
+
+## v68 · Home affairs --- 2026-12-18
+
+**Polish incidents and organizations score; so do "hack", "intrusion",
+"data theft" and "extortion".**
+
+- **Polish incidents**: "incydent bezpieczeństwa", "incydent w", "o
+  incydencie" in a title +2.
+- **Polish organizations** (`data/polskie_organizacje.csv`, new): a name
+  in the title (Orlen, Tauron, Comarch, ePUAP…) counts as "Poland" (+1).
+- **Attack words**: "hack", "intrusion", "data theft", "stolen",
+  "extortion", "takes down".
+- **Archive** (814 articles): 44 scores change, all up, all about attacks,
+  leaks and incidents. The wide-coverage rule stays as it is.
+- **Filler**: "Nie zgłoszono dostępnej łatki."
+- **Karton Prasówki** refreshed to v68. **Tests**: `src/test_v68.py`; 591
+  in total.
 
 ## v67 · Right size --- 2026-12-18
 

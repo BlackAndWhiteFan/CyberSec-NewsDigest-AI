@@ -40,19 +40,8 @@ drobiazgi na liście stylu.**
   „hakerzy” (formy z Morfeusza 2; samo „hacker” zostaje, bo to część
   nazwy The Hacker News), „w Rustu” → „w języku Rust”, „voice phishing” →
   „vishing” (jak w słowniczku).
-- **Krótsza prośba o poprawkę** (`without_calque_list`): test z gałęzi
-  trwał 15 minut. Groq gpt-oss-120b przyjmuje 8 000 tokenów na minutę, a
-  każda prośba o poprawkę jednego streszczenia niosła cały prompt
-  (15 700 znaków), więc zużywała prawie całą minutę i kolejne dostawały
-  „429 Too Many Requests”. Prośba o poprawkę nie ma już listy kalk (4 100
-  znaków): uwagi same nazywają kalkę do poprawy.
-- **Korekta językowa bez czekania na zawieszony model** (`correct_in_chunks`):
-  model, który nie odpowiedział w czasie (30 s), nie jest pytany w
-  kolejnych rundach. W teście Gemini sześć razy nie odpowiedział w czasie
-  (około 3 minut), zanim Mistral zrobił korektę. Model przeciążony (503,
-  429) odpowiada od razu, więc dalej dostaje kolejne rundy.
 - **Karton Prasówki** odświeżony do v67. **Testy**: `src/test_v67.py`;
-  razem 586.
+  razem 584.
 
 Zmienione pliki: `src/ai_summaries.py`, `data/styl_unikaj.csv`,
 `src/test_v67.py` (nowy), `docs/karton.html`, `README.md`,
@@ -3284,10 +3273,7 @@ small items on the style list.**
   it whole.
 - **Style list**: "hackerzy" → "hakerzy", "w Rustu" → "w języku Rust",
   "voice phishing" → "vishing".
-- **Shorter correction request**: without the list of calques (Groq
-  allows 8 000 tokens a minute; the branch test took 15 minutes).
-- **Proofreading**: a model that timed out is not asked in later rounds.
-- **Karton Prasówki** refreshed to v67. **Tests**: `src/test_v67.py`; 586
+- **Karton Prasówki** refreshed to v67. **Tests**: `src/test_v67.py`; 584
   in total.
 
 ## v66 · No invented facts --- 2026-12-18

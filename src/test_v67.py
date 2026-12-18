@@ -41,28 +41,3 @@ class TestStyle(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
-
-class TestShorterAndFaster(unittest.TestCase):
-    def test_correction_prompt_has_no_calque_list(self):
-        messages = a.build_request_messages([(1, {"title": "x", "link": "https://x.pl", "description": "Orlen."})])
-        self.assertIn("Unikaj kalk", messages[0]["content"])
-        fixed = a.correction_messages(messages, '{"streszczenia": [{"id": 1, "tekst": "y"}]}', {1: ["problem"]})
-        self.assertNotIn("Unikaj kalk", fixed[0]["content"])
-        self.assertIn("Słowniczek", fixed[0]["content"])
-
-    def test_timed_out_model_is_not_asked_again(self):
-        calls = []
-
-        def slow(system, user, opener):
-            calls.append("slow")
-            raise TimeoutError("The read operation timed out")
-
-        def busy(system, user, opener):
-            calls.append("busy")
-            raise urllib.error.HTTPError("u", 503, "Service Unavailable", {}, io.BytesIO())
-
-        items = [{"id": 1, "tekst": "Streszczenie."}]
-        a.correct_in_chunks(items, [("slow", slow, 1), ("busy", busy, 1)], None, lambda s: None)
-        self.assertEqual(calls.count("slow"), 1)
-        self.assertEqual(calls.count("busy"), len(a.PROOFREAD_RETRY_WAITS) + 1)

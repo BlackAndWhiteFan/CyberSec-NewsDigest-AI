@@ -84,6 +84,14 @@ GENERIC_PHRASES = [
     r"zaleca się (natychmiastow\w+ |piln\w+ |niezwłoczn\w+ )?"
     r"(aktualizacj\w+|zastosowanie (łat\w+|aktualizacj\w+)|instalacj\w+ (łat\w+|aktualizacj\w+)|wgranie łat\w+)"
     r"( (systemu|oprogramowania|wszystkich wymienionych komponentów))?\.",
+    # v65: the same formula with "ich/jej" and "zainstalowanie/wdrożenie"
+    # (PHP, test 18.12.2026: "zaleca się ich niezwłoczne zainstalowanie").
+    r"zaleca się (ich |jej |jego )?(natychmiastow\w+ |piln\w+ |niezwłoczn\w+ )?"
+    r"(zainstalowanie|wdrożenie|zastosowanie|instalacj\w+)\.",
+    # v65: the AI names the material instead of the facts ("Według innego
+    # źródła, hakerzy…", NemesIIS, test 18.12.2026).
+    r"według (innego|drugiego|kolejnego) źródła",
+    r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]
 
@@ -447,8 +455,19 @@ def has_concrete(sentence):
     if CONCRETE.search(sentence) or NUMBER_WORDS.search(sentence):
         return True
 
+    words = re.findall(r"[\w-]+", sentence)
+
     # A capitalized word after the first one is a name (firm, product, group).
-    return any(word[0].isupper() for word in re.findall(r"[\w-]+", sentence)[1:])
+    if any(word[0].isupper() for word in words[1:]):
+        return True
+
+    # v65: the first word is a name too when Morfeusz knows it only as one.
+    # "Orlen został celem poważnego ataku hakerskiego, który spowodował
+    # tymczasowe utrudnienia" was "bez konkretu" (18.12.2026) and the Orlen
+    # summary was dropped.
+    from polish_words import is_proper_name
+
+    return bool(words) and bool(is_proper_name(words[0]))
 
 
 def empty_sentences(text):

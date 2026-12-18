@@ -66,6 +66,7 @@ The digest has been running in production since October 2026 (version v36). Ever
 | 48 | Exploitation and facts: "eksploatacja" allowed, the corrector cannot add facts, two-word names do not match single words (v62) | completed; verified by unit tests |
 | 49 | Continuation by content: a story of the last 7 days is recognised by summary content and a shared name, across languages; "PQC" in the guidance category (v63) | completed; verified by unit tests |
 | 50 | Wider sieve: malware, supply chain attacks, phishing, scams, arrests and "atak na" score; "hackers" and "flaw" too (v64) | completed; verified by unit tests |
+| 51 | Story in progress: the summary uses the other articles of the same story, a firm name at the start of a sentence counts as a fact, and a widely covered story without a summary keeps one line (v65) | completed; verified by unit tests |
 
 ## Current Implementation
 

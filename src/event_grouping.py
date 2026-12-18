@@ -728,6 +728,12 @@ def same_story_words(summary_a, summary_b, frequency, count):
 COMMON_NAME_STEMS = frozenset({"polska", "polski", "cert"})
 
 
+def first_word_name(word):
+    from polish_words import is_proper_name
+
+    return len(word) >= 4 and word[:1].isupper() and bool(is_proper_name(word))
+
+
 def name_stems(summary):
     """v63: stems of names (capitalized words inside a sentence) and of long
     numbers (CVE ids, amounts, versions) in a summary."""
@@ -736,8 +742,13 @@ def name_stems(summary):
     for sentence in re.split(r"(?<=[.!?])\s+", summary):
         words = re.findall(r"[\wąćęłńóśźżĄĆĘŁŃÓŚŹŻ][\w.-]*", sentence)
 
-        for word in words[1:]:
+        for position, word in enumerate(words):
             word = word.rstrip(".-")
+
+            # v69: the first word only when Morfeusz knows it only as a name
+            # ("Orlen doświadczył…", "Tauron poinformował…").
+            if position == 0 and not first_word_name(word):
+                continue
 
             if re.fullmatch(r"CVE-\d{4}-\d+|[\d.]*\d{4,}[\d.]*", word):
                 stems.add(word.lower())
@@ -779,9 +790,46 @@ def same_story(article_a, article_b, frequency=None, count=0):
     if shared and summary_names(article_a.get("summary", "")) & summary_names(article_b.get("summary", "")):
         return True
 
-    return frequency is not None and same_story_words(
-        article_a.get("summary", ""), article_b.get("summary", ""), frequency, count
+    if frequency is None:
+        return False
+
+    summary_a, summary_b = article_a.get("summary", ""), article_b.get("summary", "")
+
+    return same_story_words(summary_a, summary_b, frequency, count) or same_named_story(
+        summary_a, summary_b, frequency, count
     )
+
+
+# v69: names too broad to tell one story from another (platforms, countries)
+# and years; on the archive they joined NIKKE with APT29 (JavaScript), two
+# Chinese campaigns (2026) and two British stories.
+GENERIC_NAME_STEMS = frozenset({
+    "micros", "window", "linux", "google", "androi", "javasc", "github",
+    "brytan", "chińsk", "chiny", "rosyjs", "rosja", "rosji", "ameryk", "europe", "unii",
+})
+
+# v69: shared rare stems that join two summaries naming the same firm.
+NAMED_STORY_STEMS = 5
+
+
+def same_named_story(summary_a, summary_b, frequency, count):
+    """v69: the same name and at least NAMED_STORY_STEMS rare stems. "Polish
+    energy giants report cyberattacks…" (The Record, 18.12.2026) shared with
+    the Orlen summary of sekurak.pl the name and "cyberatak, płatności,
+    kartą, stacjach, paliw" – too few for STORY_OVERLAP of a longer summary,
+    and its title names no firm."""
+    names = {
+        stem for stem in name_stems(summary_a) & name_stems(summary_b)
+        if stem not in GENERIC_NAME_STEMS and not re.fullmatch(r"20\d\d", stem)
+    }
+
+    if not names:
+        return False
+
+    limit = max(2, count * 0.3)
+    stems_a = {stem for stem in story_stems(summary_a) if frequency[stem] <= limit}
+    stems_b = {stem for stem in story_stems(summary_b) if frequency[stem] <= limit}
+    return len(stems_a & stems_b) >= NAMED_STORY_STEMS
 
 
 def merge_by_story(articles):

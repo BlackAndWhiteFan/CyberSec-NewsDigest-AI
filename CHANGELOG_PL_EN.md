@@ -24,6 +24,43 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v69 · Bez plotek --- 18.12.2026
+
+**Zastrzeżenie z artykułu zostaje w streszczeniu; artykuł zbiorczy łączy
+się ze sprawą tej samej firmy; zdanie bez podmiotu idzie do poprawki.**
+
+W teście z gałęzi 18.12.2026 Orlen i Tauron były w prasówce trzy razy
+(Orlen i Tauron z sekurak.pl oraz „Polish energy giants report
+cyberattacks…” z The Record), a streszczenie The Record podało „w ataku
+na Orlen użyto ransomware”, choć wcześniejsze artykuły pisały o tym
+„według nieoficjalnych informacji”.
+
+- **Zgubione zastrzeżenie** (`lost_hedges`): gdy streszczenie podaje jako
+  fakt rodzaj ataku (ransomware) albo sprawcę („stoi za”, „przypisano”),
+  a każde zdanie artykułu o tym ma zastrzeżenie („reportedly”, „according
+  to local media”, „believed to be”, „według nieoficjalnych informacji”,
+  „prawdopodobnie”), streszczenie idzie do poprawki. Potwierdzone fakty
+  („The Akira ransomware gang claimed…”) przechodzą. Prompt mówi to samo.
+- **Ta sama firma w artykule zbiorczym** (`same_named_story`): dwa
+  streszczenia z tą samą nazwą i co najmniej 5 rzadkimi tego dnia
+  rdzeniami to jedna sprawa. Tak artykuł The Record łączy się z Orlenem
+  (tytuł bez nazwy firmy, wspólne „cyberatak, płatności, kartą, stacjach,
+  paliw”), a Tauron zostaje osobno. Nazwy zbyt ogólne (Microsoft,
+  Windows, Linux, JavaScript, kraje) i lata nie łączą. Na archiwum reguła
+  łączy 8 par, wszystkie to ta sama sprawa (Quest Diagnostics, GPT-6
+  Cyber, OpenSSH, Apple, paszporty VIP-ów, HTTP2Shell).
+- **Pierwsze słowo jako nazwa** (`name_stems`): „Orlen doświadczył…” daje
+  nazwę „Orlen” (Morfeusz 2, jak w v65). Na archiwum dochodzi jeden ciąg
+  dalszy i jest prawdziwy (Autopay 14 i 17.11).
+- **Zdanie bez podmiotu**: „Wskazano na możliwość…” (Tauron) to ogólnik –
+  kto wskazał?
+- **Karton Prasówki** odświeżony do v69. **Testy**: `src/test_v69.py`;
+  razem 600.
+
+Zmienione pliki: `src/summary_quality.py`, `src/event_grouping.py`,
+`src/ai_summaries.py`, `src/test_v69.py` (nowy), `docs/karton.html`,
+`README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
+
 ## v68 · Swojskie sprawy --- 18.12.2026
 
 **Polskie incydenty i firmy dostają punkty; angielskie „hack”,
@@ -3301,6 +3338,21 @@ Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
 
 ------------------------------------------------------------------------
+
+## v69 · No rumours --- 2026-12-18
+
+**A reservation of the article stays in the summary; a roundup joins the
+story of the same firm; a sentence without its subject is corrected.**
+
+- **Lost reservation** (`lost_hedges`): ransomware or attribution stated as
+  fact while every sentence of the article hedges it.
+- **Same firm in a roundup** (`same_named_story`): a shared name and 5 rare
+  stems; generic names and years do not count. On the archive: 8 pairs,
+  all the same story.
+- **First word as a name** in `name_stems` (Morfeusz 2).
+- **Filler**: "Wskazano na możliwość…".
+- **Karton Prasówki** refreshed to v69. **Tests**: `src/test_v69.py`; 600
+  in total.
 
 ## v68 · Home affairs --- 2026-12-18
 

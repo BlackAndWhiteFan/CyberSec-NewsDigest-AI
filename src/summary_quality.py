@@ -84,6 +84,14 @@ GENERIC_PHRASES = [
     r"zaleca się (natychmiastow\w+ |piln\w+ |niezwłoczn\w+ )?"
     r"(aktualizacj\w+|zastosowanie (łat\w+|aktualizacj\w+)|instalacj\w+ (łat\w+|aktualizacj\w+)|wgranie łat\w+)"
     r"( (systemu|oprogramowania|wszystkich wymienionych komponentów))?\.",
+    # v65: the same formula with "ich/jej" and "zainstalowanie/wdrożenie"
+    # (PHP, test 18.12.2026: "zaleca się ich niezwłoczne zainstalowanie").
+    r"zaleca się (ich |jej |jego )?(natychmiastow\w+ |piln\w+ |niezwłoczn\w+ )?"
+    r"(zainstalowanie|wdrożenie|zastosowanie|instalacj\w+)\.",
+    # v65: the AI names the material instead of the facts ("Według innego
+    # źródła, hakerzy…", NemesIIS, test 18.12.2026).
+    r"według (innego|drugiego|kolejnego) źródła",
+    r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]
 

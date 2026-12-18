@@ -57,3 +57,10 @@ class TestInProgress(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestNewFillers(unittest.TestCase):
+    def test_install_formula_and_source_mention(self):
+        self.assertTrue(a.all_problems("Łatki są dostępne i zaleca się ich niezwłoczne zainstalowanie."))
+        self.assertTrue(a.all_problems("Według innego źródła, hakerzy naruszyli system DOJ."))
+        self.assertFalse(a.all_problems("Zaleca się zastosowanie SAP Security Note 3849308."))

@@ -47,8 +47,11 @@ miały mało faktów, a te, które były, rozkładały się na trzy teksty.
 - **Sprawa w toku** (`mark_in_progress`): sprawa opisana w co najmniej 3
   artykułach, której wszystkie streszczenia odpadły na kontroli, zostaje
   z linijką „Sprawa w toku – szczegóły w artykułach.” zamiast zniknąć.
+- **Nowe ogólniki** (po teście z gałęzi 18.12): „zaleca się ich
+  niezwłoczne zainstalowanie” (PHP) i „według innego źródła” (NemesIIS) –
+  AI ma podać sam fakt, nie skąd go wzięło.
 - **Karton Prasówki** odświeżony do v65. **Testy**: `src/test_v65.py`;
-  razem 572.
+  razem 573.
 
 Zmienione pliki: `src/ai_summaries.py`, `src/summary_quality.py`,
 `src/polish_words.py`, `src/main.py`, `src/test_v65.py` (nowy),
@@ -3214,7 +3217,9 @@ does not disappear.**
   "Orlen …" is no longer a sentence without a concrete detail.
 - **Story in progress** (`mark_in_progress`): a story covered by 3 or more
   articles whose summaries all failed the checks keeps one line.
-- **Karton Prasówki** refreshed to v65. **Tests**: `src/test_v65.py`; 572
+- **New fillers**: "zaleca się ich niezwłoczne zainstalowanie" and
+  "według innego źródła".
+- **Karton Prasówki** refreshed to v65. **Tests**: `src/test_v65.py`; 573
   in total.
 
 ## v64 · Wider sieve --- 2026-12-17

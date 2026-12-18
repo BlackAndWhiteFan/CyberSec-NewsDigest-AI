@@ -68,6 +68,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 50 | Szersze sito: malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i „atak na” dostają punkty; „hackers” i „flaw” też (v64) | zakończony; zweryfikowany testami jednostkowymi |
 | 51 | Sprawa w toku: streszczenie korzysta z innych artykułów tej samej sprawy, nazwa firmy na początku zdania liczy się jako konkret, a szeroko opisana sprawa bez streszczenia zostaje z jedną linijką (v65) | zakończony; zweryfikowany testami jednostkowymi |
 | 52 | Bez zmyśleń: „nie została naprawiona” i „brak poprawki” tylko wtedy, gdy mówi to artykuł; „wyciekł sekrety” i „obróciła poświadczenia” na liście stylu; paczki po 4 artykuły (v66) | zakończony; zweryfikowany testami jednostkowymi |
+| 53 | Na miarę: paczka za duża dla modelu (HTTP 413) dzielona na połówki dla tego samego modelu; „hackerzy”, „w Rustu” i „voice phishing” na liście stylu (v67) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

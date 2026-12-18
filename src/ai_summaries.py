@@ -604,6 +604,10 @@ def enforce_rules(provider, api_key, messages, content, summaries, opener, sleep
     return result
 
 
+def too_large(error):
+    return isinstance(error, urllib.error.HTTPError) and error.code == 413
+
+
 def summarize_batch(batch, providers, environ, opener, sleep, used):
     """Summarize one batch; return False when every model failed."""
     messages = build_request_messages(batch)
@@ -632,6 +636,19 @@ def summarize_batch(batch, providers, environ, opener, sleep, used):
             # The key is never part of the message: only the provider
             # name and the error type/status are logged.
             print(f"BŁĄD AI ({provider['name']}): {type(error).__name__}: {str(error)[:200]}")
+
+            # v67: a request too large for this model (HTTP 413, Groq
+            # gpt-oss-120b on 2 of 4 batches, 18.12.2026) goes again as two
+            # halves to the same models, before the next model gets it whole.
+            if too_large(error) and len(batch) > 1:
+                half = (len(batch) + 1) // 2
+                print(f"PROŚBA ZA DUŻA: dzielę partię {len(batch)} artykułów na {half} + {len(batch) - half}")
+                results = [
+                    summarize_batch(part, providers, environ, opener, sleep, used)
+                    for part in (batch[:half], batch[half:])
+                ]
+                return all(results)
+
             continue
 
         for number, article in batch:

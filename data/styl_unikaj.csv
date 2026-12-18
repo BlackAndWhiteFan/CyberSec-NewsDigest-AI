@@ -75,3 +75,19 @@ wyciekł tokeny;wykradł tokeny
 # v66: kalka „rotated credentials” (Redis, 18.12.2026: „obróciła potencjalnie zagrożone poświadczenia”); branża mówi „zmieniła” albo „zrotowała”.
 obróci* poświadcz*;zmienić (zrotować) poświadczenia
 obróci* potencjalnie zagrożone poświadcz*;zmienić (zrotować) poświadczenia
+# v67: angielska pisownia „hacker” w polskim zdaniu (Abbott, test z 18.12.2026: „Hackerzy uzyskali dostęp”); samo „hacker” zostaje, bo to część nazwy The Hacker News.
+hackera;hakera
+hackerach;hakerach
+hackerami;hakerami
+hackerem;hakerem
+hackerom;hakerom
+hackerowi;hakerowi
+hackerze;hakerze
+hackerzy;hakerzy
+hackerów;hakerów
+hackersk*;hakersk… (np. „atak hakerski”)
+# v67: „napisany w Rustu” (RandReaper, test z 18.12.2026) – nazwa języka nie odmienia się w ten sposób.
+w Rustu;w języku Rust
+w Ruście;w języku Rust
+# v67: „voice phishing” w polskim zdaniu (Abbott, 18.12.2026); słowniczek: vishing.
+voice phishing*;vishing (phishing głosowy)

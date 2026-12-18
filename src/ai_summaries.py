@@ -463,6 +463,14 @@ def shorter_answer(content, ids):
     return content
 
 
+def without_calque_list(system):
+    """v67: the system prompt without the list of calques (about 4 000 of
+    15 000 characters) for a correction: the problems name the calque to fix.
+    Groq gpt-oss-120b allows 8 000 tokens a minute, so each correction with
+    the full prompt used most of a minute (test of 18.12.2026: 15 minutes)."""
+    return re.sub(r"\n- Unikaj kalk z angielskiego;[^\n]*", "", system)
+
+
 def correction_messages(messages, content, problems):
     """Return messages asking the model to fix summaries with problems.
 
@@ -474,7 +482,10 @@ def correction_messages(messages, content, problems):
     ids = set(problems)
     messages = [
         dict(message, content=only_ids(message["content"], "artykuly", ids))
-        if message.get("role") == "user" else message
+        if message.get("role") == "user"
+        else dict(message, content=without_calque_list(message["content"]))
+        if message.get("role") == "system"
+        else message
         for message in messages
     ]
     content = shorter_answer(content, ids)
@@ -846,6 +857,10 @@ def correct_in_chunks(items, correctors, opener, sleep, system=None, key="stresz
     system = PROOFREAD_PROMPT.format(rules=prompt_rules()) if system is None else system
     pending = [items[start:start + PROOFREAD_CHUNK] for start in range(0, len(items), PROOFREAD_CHUNK)]
     corrected, notes, models = {}, {}, {}
+    # v67: a model that did not answer in time is not asked again in later
+    # rounds: each timeout costs 30 s (Gemini, 18.12.2026: six timeouts,
+    # four minutes, then Mistral did the work).
+    slow = set()
 
     for round_number in range(1, len(PROOFREAD_RETRY_WAITS) + 2):
         if not pending:
@@ -865,7 +880,7 @@ def correct_in_chunks(items, correctors, opener, sleep, system=None, key="stresz
             label_ids = f"{min(ids)}–{max(ids)}"
 
             for name, ask, first_round in correctors:
-                if round_number < first_round or name in down:
+                if round_number < first_round or name in down or name in slow:
                     continue
 
                 try:
@@ -884,6 +899,10 @@ def correct_in_chunks(items, correctors, opener, sleep, system=None, key="stresz
                     print(f"{log}: {name} niedostępny ({label_ids}, runda {round_number}) – "
                           f"{type(error).__name__}: {str(error)[:200]}{error_detail(error)}")
                     down.add(name)
+
+                    if isinstance(error, TimeoutError) or isinstance(getattr(error, "reason", None), TimeoutError):
+                        slow.add(name)
+
                     continue
 
                 print(f"{log}: {label_ids} – model {name}")

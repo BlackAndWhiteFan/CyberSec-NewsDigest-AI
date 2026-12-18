@@ -70,6 +70,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 52 | Bez zmyśleń: „nie została naprawiona” i „brak poprawki” tylko wtedy, gdy mówi to artykuł; „wyciekł sekrety” i „obróciła poświadczenia” na liście stylu; paczki po 4 artykuły (v66) | zakończony; zweryfikowany testami jednostkowymi |
 | 53 | Na miarę: paczka za duża dla modelu (HTTP 413) dzielona na połówki dla tego samego modelu; „hackerzy”, „w Rustu” i „voice phishing” na liście stylu (v67) | zakończony; zweryfikowany testami jednostkowymi |
 | 54 | Swojskie sprawy: polskie incydenty i firmy (Orlen, Tauron, Comarch, ePUAP…) dostają punkty; „hack”, „intrusion”, „data theft” i „extortion” też (v68) | zakończony; zweryfikowany testami jednostkowymi |
+| 55 | Bez plotek: zastrzeżenie z artykułu („reportedly”) zostaje w streszczeniu; artykuł zbiorczy łączy się ze sprawą tej samej firmy; zdanie bez podmiotu do poprawki (v69) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

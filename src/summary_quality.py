@@ -102,6 +102,9 @@ GENERIC_PHRASES = [
     # an attack, not a vulnerability; test 18.12.2026: "Nie zgłoszono
     # dostępnej łatki.").
     r"nie (zgłoszono|wspomniano o|podano|informowano o) (\w+ ){0,2}(łat\w*|poprawk\w*)",
+    # v69: a sentence without its subject (Tauron, test 18.12.2026:
+    # "Wskazano na możliwość nieuprawnionego dostępu…"): who said it?
+    r"(?:^|[.!?] )(wskazano|zwrócono uwagę|zasygnalizowano) na możliwość",
     r"inne źródło",
 ]
 GENERIC = [re.compile(rf"(?<!\w){pattern}(?!\w)", re.IGNORECASE) for pattern in GENERIC_PHRASES]
@@ -286,6 +289,60 @@ def unsupported_labels(text, source):
 
     if match and FIXED_VERSION.search(text):
         problems.append(f"„{match.group(0)}” – sprzeczność: streszczenie podaje też wersję z poprawką; usuń to")
+
+    problems.extend(lost_hedges(text, source))
+    return problems
+
+
+# v69: claims that sources often give only with a reservation: the kind of
+# attack and who is behind it. (summary pattern, source pattern)
+HEDGED_CLAIMS = (
+    (re.compile(r"ransomware\w*", re.IGNORECASE), re.compile(r"ransomware", re.IGNORECASE)),
+    (
+        re.compile(r"stoi za|stoją za|za (?:atakiem|incydentem) stoi|przypisa\w*|odpowiedzialn\w* za", re.IGNORECASE),
+        re.compile(r"behind|attribut|responsible for|work of|stoi za|stoją za|przypisa|odpowiedzialn", re.IGNORECASE),
+    ),
+)
+HEDGE_SOURCE = re.compile(
+    r"reportedly|according to (?:media|reports|local|unnamed|people|sources)|unconfirmed|allegedly|"
+    r"suspected|may have|might have|possibly|believed to|is said to|nieoficjal|donos|"
+    r"według (?:mediów|nieoficjalnych|doniesień|informacji|portalu|serwisu)|prawdopodob|rzekom|podejrzew|"
+    r"\bmógł|\bmogł|\bmoże\b|nie potwierdz|niepotwierdz",
+    re.IGNORECASE,
+)
+HEDGE_SUMMARY = re.compile(
+    r"\bmoże\b|\bmógł|\bmogł|prawdopodob|według|nieoficjal|podejrzew|rzekom|nie potwierdz|"
+    r"niepotwierdz|możliw|donos|nie wiadomo|nie jest pewne|wstępn",
+    re.IGNORECASE,
+)
+
+
+def sentences(text):
+    return [part for part in re.split(r"(?<=[.!?])\s+", text) if part.strip()]
+
+
+def lost_hedges(text, source):
+    """v69: a claim stated as fact in the summary, while every sentence of the
+    article that makes it carries a reservation. The Record on Orlen
+    (18.12.2026) wrote about ransomware as unconfirmed; the summary said
+    "w ataku na Orlen użyto ransomware"."""
+    problems = []
+
+    for claim, source_claim in HEDGED_CLAIMS:
+        for sentence in sentences(text):
+            match = claim.search(sentence)
+
+            if not match or HEDGE_SUMMARY.search(sentence):
+                continue
+
+            in_source = [part for part in sentences(source) if source_claim.search(part)]
+
+            if in_source and all(HEDGE_SOURCE.search(part) for part in in_source):
+                problems.append(
+                    f"„{match.group(0)}” – artykuł podaje to z zastrzeżeniem (np. „według nieoficjalnych "
+                    "informacji”, „reportedly”); zachowaj zastrzeżenie albo usuń to"
+                )
+                break
 
     return problems
 

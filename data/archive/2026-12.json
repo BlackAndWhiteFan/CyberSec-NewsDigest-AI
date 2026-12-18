@@ -4701,5 +4701,356 @@
       "H372"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Incydent / wyciek w CyberFolks. Atak z wykorzystaniem AI.",
+    "link": "https://sekurak.pl/incydent-wyciek-w-cyberfolks-atak-z-wykorzystaniem-ai/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "Cyberfolks odnotował nieuprawniony dostęp do jednego z serwerów hostingowych, wykorzystując lukę w popularnym otwartym oprogramowaniu i umieszczając malware. Incydent może zagrozić danym klientów korzystających z tego serwera.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "glossary",
+        "id": "H028",
+        "used": "złośliwe oprogramowanie",
+        "required": "malware",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Cyberfolks odnotował nieuprawniony dostęp do jednego z serwerów hostingowych, wykorzystując lukę w popularnym otwartym oprogramowaniu klienta i umieszczając malware. Incydent może zagrozić danym klientów korzystających z tego serwera.",
+        "after": "Cyberfolks odnotował nieuprawniony dostęp do jednego z serwerów hostingowych, wykorzystując lukę w popularnym otwartym oprogramowaniu i umieszczając malware. Incydent może zagrozić danym klientów korzystających z tego serwera.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H028"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Zespół ThreatLocker ujawnił exploit NemesIIS (CVE-2026-142748), krytyczną lukę zdalnego wykonania kodu w klasycznym ASP.NET na IIS, wykorzystywaną do ataków ransomware i kradzieży kluczy ASP.NET. Microsoft wydał łatkę 8 grudnia, a ataki były obserwowane od 9 grudnia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Zespół ThreatLocker ujawnił exploit NemesIIS (CVE-2026-142748), krytyczną lukę zdalnego wykonania kodu w klasycznym ASP.NET na IIS, wykorzystywaną do ransomware i kradzieży kluczy ASP.NET. Microsoft wydał poprawkę 8 grudnia, a ataki były obserwowane od 9 grudnia.",
+        "after": "Zespół ThreatLocker ujawnił exploit NemesIIS (CVE-2026-142748), krytyczną lukę zdalnego wykonania kodu w klasycznym ASP.NET na IIS, wykorzystywaną do ataków ransomware i kradzieży kluczy ASP.NET. Microsoft wydał łatkę 8 grudnia, a ataki były obserwowane od 9 grudnia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H150",
+      "H153"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+        "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Luka FortiWeb (CVE-2026-142383) umożliwia atakującemu bez uwierzytelnienia obejście uwierzytelnienia i utworzenie konta administratora, które przetrwało aktualizację. Aktywne exploity odnotowano 15 grudnia, a poprawki zostały wydane tydzień wcześniej.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "kev": [
+      "CVE-2026-142383"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Luka FortiWeb (CVE-2026-142383) umożliwia nieuwierzytelnionemu atakującemu obejście uwierzytelnienia i utworzenie konta administratora, które przetrwało aktualizację. Aktywne exploity odnotowano 15 grudnia, a poprawki zostały wydane tydzień wcześniej.",
+        "after": "Luka FortiWeb (CVE-2026-142383) umożliwia atakującemu bez uwierzytelnienia obejście uwierzytelnienia i utworzenie konta administratora, które przetrwało aktualizację. Aktywne exploity odnotowano 15 grudnia, a poprawki zostały wydane tydzień wcześniej.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": true,
+    "summary": "Barracuda zgłosiła aktywne wykorzystanie luki (CVE-2026-151754) w ESG, pozwalającej na zdalne wykonanie kodu i uzyskanie uprawnień root, a także usuwanie logów. Firma wydała łatkę i automatycznie zaktualizowała urządzenia. Ręczna instalacja jest wymagana w wersjach poniżej 9.4.0.033.",
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "kev": [
+      "CVE-2026-151754"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Barracuda zgłosiła aktywne wykorzystanie luki (CVE-2026-151754) w ESG, pozwalającej na zdalne uruchamianie poleceń i uzyskanie uprawnień root, a także usuwanie logów. Firma wydała łatkę i automatycznie zaktualizowała urządzenia, a ręczna instalacja wymagana jest w wersjach poniżej 9.4.0.033.",
+        "after": "Barracuda zgłosiła aktywne wykorzystanie luki (CVE-2026-151754) w ESG, pozwalającej na zdalne wykonanie kodu i uzyskanie uprawnień root, a także usuwanie logów. Firma wydała łatkę i automatycznie zaktualizowała urządzenia. Ręczna instalacja jest wymagana w wersjach poniżej 9.4.0.033.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Kolejny atak na spółkę z branży energetycznej. Axpo potwierdza incydent w Polsce",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kolejny-atak-na-spolke-z-branzy-energetycznej-axpo-potwierdza-incydent-w-polsce",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Axpo, szwajcarski sprzedawca energii i gazu, potwierdził incydent cybernetyczny w Polsce. Firma poinformowała, że atak nie wpłynął na ciągłość dostaw energii ani gazu. Powiadomiono odpowiednie organy i usunięto linki do płatności z wiadomości e-mailowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Axpo, szwajcarski sprzedawca energii i gazu, potwierdziło incydent cybernetyczny w Polsce. Firma poinformowała, że atak nie wpłynął na ciągłość dostaw energii ani gazu. Powiadomiono odpowiednie organy i usunięto linki do płatności z wiadomości e-mailowych.",
+        "after": "Axpo, szwajcarski sprzedawca energii i gazu, potwierdził incydent cybernetyczny w Polsce. Firma poinformowała, że atak nie wpłynął na ciągłość dostaw energii ani gazu. Powiadomiono odpowiednie organy i usunięto linki do płatności z wiadomości e-mailowych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Krytyczna luka w Oracle Database nieodkryta przez 24 lata. Czym jest Oracle24Shell?",
+    "link": "https://kapitanhack.pl/krytyczna-luka-w-oracle-database-nieodkryta-przez-24-lata-czym-jest-oracle24shell/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+        "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Badacze ujawnili krytyczną lukę Oracle24Shell w Oracle Database, oznaczoną CVE-2026-127507, z oceną CVSS 9,8. Luka umożliwia zdalne wykonanie kodu bez uwierzytelnienia. Poprawka nie została jeszcze udostępniona.",
+    "cves": [
+      "CVE-2026-127507"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze ujawnili krytyczną lukę Oracle24Shell w Oracle Database, oznaczoną CVE-2026-127507, z oceną CVSS 9,8. Luka umożliwia zdalne wykonanie poleceń systemowych bez uwierzytelnienia. Poprawka nie została jeszcze udostępniona.",
+        "after": "Badacze ujawnili krytyczną lukę Oracle24Shell w Oracle Database, oznaczoną CVE-2026-127507, z oceną CVSS 9,8. Luka umożliwia zdalne wykonanie kodu bez uwierzytelnienia. Poprawka nie została jeszcze udostępniona.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H151"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Redis suffers security breach exposing customer database backups",
+        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Redis potwierdziło cyberatak, w którym zagrożony został dostęp do danych klientów poprzez złośliwy przepływ pracy w GitHub Actions. Atakujący odczytał poświadczenia z wewnętrznych i publicznych repozytoriów, a firma wyłączyła GitHub Actions i obróciła klucze. Nie wykryto modyfikacji pakietów ani obrazów kontenerów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H207"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Atak na spółkę Crédit Agricole. Wyciekły dane setek tysięcy osób",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-spolke-credit-agricole-wyciekly-dane-setek-tysiecy-osob",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Linxo, firma należąca do grupy Crédit Agricole, doświadczyło wycieku danych osobowych i finansowych około 400 tysięcy użytkowników po nieuprawnionym dostępie 14 grudnia 2026. Ujawnione informacje obejmują historię operacji finansowych, co może umożliwić przestępcom analizę kont klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Linxo, firma z grupy Crédit Agricole, doświadczyła wycieku danych osobowych i finansowych około 400 tys. użytkowników po nieuprawnionym dostępie 14 grudnia 2026. Ujawnione informacje obejmują historię operacji finansowych, co może umożliwić przestępcom analizę kont klientów.",
+        "after": "Linxo, firma należąca do grupy Crédit Agricole, doświadczyło wycieku danych osobowych i finansowych około 400 tysięcy użytkowników po nieuprawnionym dostępie 14 grudnia 2026. Ujawnione informacje obejmują historię operacji finansowych, co może umożliwić przestępcom analizę kont klientów.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Kolejne krytyczne podatności w PHP. Wydano aktualizacje",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/kolejne-krytyczne-podatnosci-w-php-wydano-aktualizacje",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Projekt PHP wydał aktualizacje 17 grudnia, które łatają krytyczne podatności, w tym CVE-2026-151070 i CVE-2026-151113 oraz inną krytyczną lukę. Łatki usuwają podatności umożliwiające zdalne wykonanie kodu, które wymagały nietypowej konfiguracji.",
+    "cves": [
+      "CVE-2026-150630",
+      "CVE-2026-151070",
+      "CVE-2026-151113"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Projekt PHP wydał aktualizacje 17 grudnia, które łatają krytyczne podatności, w tym CVE-2026-151070 i CVE-2026-151113 oraz inną krytyczną lukę. Łatki usuwają luki umożliwiające zdalne wykonanie kodu, które wymagały nietypowej konfiguracji.",
+        "after": "Projekt PHP wydał aktualizacje 17 grudnia, które łatają krytyczne podatności, w tym CVE-2026-151070 i CVE-2026-151113 oraz inną krytyczną lukę. Łatki usuwają podatności umożliwiające zdalne wykonanie kodu, które wymagały nietypowej konfiguracji.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Atakujący wykorzystują krytyczną lukę uwierzytelniania w SAP NetWeaver AS ABAP (CVE-2026-120017), umożliwiającą obejście uwierzytelnienia i podszywanie się pod uprzywilejowane konta. Luka jest aktywnie wykorzystywana, mimo że SAP wydał poprawkę w listopadzie 2026 w Security Note 3849308.",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "kev": [
+      "CVE-2026-120017"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Atakujący wykorzystują krytyczną lukę uwierzytelniania w SAP NetWeaver AS ABAP (CVE-2026-120017), umożliwiającą obejście uwierzytelnienia i podszywanie się pod uprzywilejowane konta. Luka jest aktywnie wykorzystywana, mimo że SAP wydał poprawkę w listopadzie 2026 w ramach Security Note 3849308.",
+        "after": "Atakujący wykorzystują krytyczną lukę uwierzytelniania w SAP NetWeaver AS ABAP (CVE-2026-120017), umożliwiającą obejście uwierzytelnienia i podszywanie się pod uprzywilejowane konta. Luka jest aktywnie wykorzystywana, mimo że SAP wydał poprawkę w listopadzie 2026 w Security Note 3849308.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

@@ -67,6 +67,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 49 | Ciąg dalszy po treści: sprawa z ostatnich 7 dni rozpoznana po treści streszczeń i wspólnej nazwie, także między językami; „PQC” w kategorii zaleceń (v63) | zakończony; zweryfikowany testami jednostkowymi |
 | 50 | Szersze sito: malware, ataki na łańcuch dostaw, phishing, oszustwa, zatrzymania i „atak na” dostają punkty; „hackers” i „flaw” też (v64) | zakończony; zweryfikowany testami jednostkowymi |
 | 51 | Sprawa w toku: streszczenie korzysta z innych artykułów tej samej sprawy, nazwa firmy na początku zdania liczy się jako konkret, a szeroko opisana sprawa bez streszczenia zostaje z jedną linijką (v65) | zakończony; zweryfikowany testami jednostkowymi |
+| 52 | Bez zmyśleń: „nie została naprawiona” i „brak poprawki” tylko wtedy, gdy mówi to artykuł; „wyciekł sekrety” i „obróciła poświadczenia” na liście stylu; paczki po 4 artykuły (v66) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 

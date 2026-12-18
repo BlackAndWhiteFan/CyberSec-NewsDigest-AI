@@ -72,7 +72,9 @@ PROVIDERS = [
     },
 ]
 
-BATCH_SIZE = 5
+# v66: 4 instead of 5. With v65 texts of other articles on the same story the
+# batch of 5 was too large for Groq gpt-oss-120b (HTTP 413, 18.12.2026).
+BATCH_SIZE = 4
 SOURCE_TEXT_LIMIT = 1500
 # v65: texts of other services on the same story (group_material).
 RELATED_TEXT_LIMIT = 500

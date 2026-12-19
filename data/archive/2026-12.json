@@ -5052,5 +5052,351 @@
       "H153"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+    "link": "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "1Password links November security breach to fake job interview",
+        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Fake Job Interview Led to 1Password Data Breach",
+        "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H221"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Comarch informuje o incydencie / potencjalnym wycieku w swojej platformie Business Intelligence (BI Point). Incydentem dotknięte są dane finansowe / biznesowe / osobowe.",
+    "link": "https://sekurak.pl/comarch-informuje-o-incydencie-potencjalnym-wycieku-w-swojej-platformie-business-intelligence-bi-point-incydentem-dotkniete-sa-dane-finansowe-biznesowe-osobowe/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [
+      {
+        "title": "Incydent w Comarch BI Point. Zagrożone dane klientów",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/incydent-w-comarch-bi-point-zagrozone-dane-klientow",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "W dniu 7 grudnia 2026 r. wykryto nieuprawniony dostęp do platformy Comarch BI Point i wyłączono usługę. Atakujący przeglądali tabele z informacjami o kontrahentach, sprzedaży i zakupach, co może obejmować dane organizacji klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Incydent bezpieczeństwa / wyciek w Tauron (TAURON Sprzedaż / TAURON Sprzedaż GZE)",
+    "link": "https://sekurak.pl/incydent-bezpieczenstwa-wyciek-w-tauron-tauron-sprzedaz-tauron-sprzedaz-gze/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [
+      {
+        "title": "Cyberataki na Orlen i Tauron. Donald Tusk zapowiada zmiany w prawie",
+        "link": "https://cyberdefence24.pl/polityka-i-prawo/cyberataki-na-orlen-i-tauron-donald-tusk-zapowiada-zmiany-w-prawie",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Otrzymano informacje o nieuprawnionym dostępie do danych w systemach TAURON Sprzedaż i TAURON Sprzedaż GZE, w tym danych osobowych klientów. Trwają prace nad ustaleniem zakresu incydentu i mogą wystąpić przerwy w działaniu serwisów obsługi klienta.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Poważny cyberatak na Orlen. Występują problemy z dostępem do niektórych systemów. Trwa spotkanie zespołu kryzysowego.",
+    "link": "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [
+      {
+        "title": "Cyberatak na Orlen. Możliwe problemy z płatnościami",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-orlen",
+        "source": "cyberdefence24.pl"
+      },
+      {
+        "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+        "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+        "source": "therecord.media"
+      },
+      {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Orlen doświadczył poważnego cyberataku, który spowodował tymczasowe utrudnienia w płatnościach kartą na stacjach paliw i częściowe zamrożenie systemów informatycznych. Zespół kryzysowy pracuje nad przywróceniem pełnej dostępności usług.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+    "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "HMRC nie naprawiło luki CVE-2017-10271 w serwerze Oracle WebLogic, którą hakerzy wykorzystali do kradzieży nazw i adresów 8,5 mln osób. Luka była w katalogu CISA KEV i atak został wykryty dopiero po trzech miesiącach od ostatniej aktywności napastników.",
+    "cves": [
+      "CVE-2017-10271"
+    ],
+    "kev": [
+      "CVE-2017-10271"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "HMRC nie naprawiło luki CVE-2017-10271 w serwerze Oracle WebLogic, którą hakerzy wykorzystali do kradzieży nazw i adresów 8,5 mln osób. Luki była w katalogu CISA KEV i atak został wykryty dopiero po trzech miesiącach od ostatniej aktywności napastników.",
+        "after": "HMRC nie naprawiło luki CVE-2017-10271 w serwerze Oracle WebLogic, którą hakerzy wykorzystali do kradzieży nazw i adresów 8,5 mln osób. Luka była w katalogu CISA KEV i atak został wykryty dopiero po trzech miesiącach od ostatniej aktywności napastników.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+        "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Barracuda Networks potwierdziło aktywne wykorzystanie luki CVE-2026-151754 w Email Security Gateway, umożliwiającej nieuprawnionym sprawcom wstrzyknięcie poleceń systemowych. Eksploatacja pozwala uzyskać uprawnienia root i usunąć logi. Łatka jest w wersji 9.4.0.033.",
+    "cves": [
+      "CVE-2026-133146",
+      "CVE-2026-151754"
+    ],
+    "kev": [
+      "CVE-2026-133146",
+      "CVE-2026-151754"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H159",
+      "H164",
+      "H166",
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+        "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "SonicWall ostrzegł przed próbami wykorzystania luki CVE-2026-152654 w serii SMA 1000, umożliwiającej obejście uwierzytelniania w API zarządzania. Łatka została wydana w wersji 12.4.3-04052 i wyżej.",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H164",
+      "H166",
+      "H462",
+      "H725"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Cyberatak na dane.biznes.gov.pl. Mogły wyciec dane 5 tys. osób",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-danebiznesgovpl-mogly-wyciec-dane-5-tys-osob",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Ministerstwo Rozwoju i Technologii poinformowało o cyberataku na portal biznes.gov.pl, w wyniku którego nieuprawnione podmioty mogły pozyskać dane osobowe około 5 tysięcy osób, w tym imiona, nazwiska, adresy e-mail i numery PESEL. Użytkownicy zostali powiadomieni zgodnie z art. 34 RODO i zachęceni do zastrzeżenia numeru PESEL oraz monitorowania kont bankowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Ministerstwo Rozwoju i Technologii poinformowało o cyberataku na portal biznes.gov.pl, w wyniku którego nieuprawnione podmioty mogły pozyskać dane osobowe ok. 5 tys. osób, w tym imiona, nazwiska, adresy e-mail i numery PESEL. Użytkownicy zostali powiadomieni zgodnie z art. 34 RODO i zachęceni do zastrzeżenia numeru PESEL oraz monitorowania kont kredytowych.",
+        "after": "Ministerstwo Rozwoju i Technologii poinformowało o cyberataku na portal biznes.gov.pl, w wyniku którego nieuprawnione podmioty mogły pozyskać dane osobowe około 5 tysięcy osób, w tym imiona, nazwiska, adresy e-mail i numery PESEL. Użytkownicy zostali powiadomieni zgodnie z art. 34 RODO i zachęceni do zastrzeżenia numeru PESEL oraz monitorowania kont bankowych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H399",
+      "H417",
+      "H425"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Cyberatak na Izrael. Wirus miał niszczyć komputery jeszcze przed startem systemu",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-izrael-wirus-mial-niszczyc-komputery-jeszcze-przed-startem-systemu",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze z firmy ESET ujawnili atak na izraelskie przedsiębiorstwo budowlane, w którym wykorzystano wipera RandReaper napisany w języku Rust. Malware ingeruje w środowisko UEFI przed uruchomieniem systemu Windows. Atak został powiązany z grupą Rusty Boots, co wskazuje na możliwość destrukcyjnego działania przed startem systemu.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze ESET ujawnili atak na izraelskie przedsiębiorstwo budowlane, w którym użyto wipera RandReaper napisanego w języku Rust, ingerującego w środowisko UEFI przed uruchomieniem systemu Windows. Atak został powiązany z grupą Rusty Boots, co wskazuje na możliwość destrukcyjnego działania przed startem systemu.",
+        "after": "Badacze z firmy ESET ujawnili atak na izraelskie przedsiębiorstwo budowlane, w którym wykorzystano wipera RandReaper napisany w języku Rust. Malware ingeruje w środowisko UEFI przed uruchomieniem systemu Windows. Atak został powiązany z grupą Rusty Boots, co wskazuje na możliwość destrukcyjnego działania przed startem systemu.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H025",
+      "H028",
+      "H493"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+        "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Zespół bezpieczeństwa Drupal poinformował, że krytyczna luka CVE-2026-154269 w module JSON:API jest aktywnie wykorzystywana bez logowania i może ujawnić ograniczone dane. Luka dotyczy tylko instalacji z włączonym modułem i została naprawiona w jednorazowej aktualizacji dla Drupal 10 oraz w wersjach naprawczych trzech wspieranych gałęzi. Poprawka jest dostępna w wersji jednorazowej dla Drupal 10.",
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "kev": [
+      "CVE-2026-154269"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H462"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

@@ -5398,5 +5398,329 @@
       "H462"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Deichmann, JYSK, Douglas. Trzy wycieki i jedna lekcja dla każdej organizacji",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/deichmann-jysk-douglas-trzy-wycieki-i-jedna-lekcja-dla-kazdej-organizacji",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Deichmann-Obuwie poinformowało o nieupoważnionym dostępie do imion, nazwisk, adresów, faktur, e-maili i numerów telefonów klientów sklepu internetowego, w tym marki Snipes. Incydent nie obejmuje haseł, danych kart płatniczych ani danych logowania, a firma zgłosiła sprawę do Prezesa UODO.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H432"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+        "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "CISA dodała do katalogu KEV dwie luki wysokiego ryzyka we wtyczce Acronis Backup dla cPanel i WHM przed wersją 1.9.3.1039, które są aktywnie wykorzystywane i umożliwiają podwyższenie uprawnień lokalnych. Łatka jest w wersji 1.9.3 HF5, a klienci wersji 1.9.4 mają przejść na wersję 1.9.3.",
+    "cves": [
+      "CVE-2026-152070"
+    ],
+    "kev": [
+      "CVE-2026-152070"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "autofix",
+        "id": "",
+        "rule": "przyimek we",
+        "used": "w ",
+        "fixed": "we "
+      },
+      {
+        "type": "proofreading",
+        "before": "CISA dodała do katalogu KEV dwie wysokiego ryzyka luki we wtyczce Acronis Backup dla cPanel i WHM przed wersją 1.9.3.1039, które są aktywnie wykorzystywane i umożliwiają podwyższenie uprawnień lokalnych. Łatka jest w wersji 1.9.3 HF5, a klienci wersji 1.9.4 mają przejść na wersję 1.9.3.",
+        "after": "CISA dodała do katalogu KEV dwie luki wysokiego ryzyka we wtyczce Acronis Backup dla cPanel i WHM przed wersją 1.9.3.1039, które są aktywnie wykorzystywane i umożliwiają podwyższenie uprawnień lokalnych. Łatka jest w wersji 1.9.3 HF5, a klienci wersji 1.9.4 mają przejść na wersję 1.9.3.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H153",
+      "H166",
+      "H182",
+      "H284"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+        "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Mitel potwierdziło, że sprawcy wykorzystują osiem luk w MiCollab i MiVoice Business Solution Virtual Instance, w tym cztery command injection i jedną SQL injection, aby wykradać poświadczenia domeny i dane. Firma wydała zaktualizowany skrypt hardeningowy i zaleca aktualizację do dostępnych poprawek.",
+    "cves": [
+      "CVE-2026-146888"
+    ],
+    "kev": [
+      "CVE-2026-146888"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "threat actor",
+        "form": "threat actor*",
+        "suggestion": "sprawcy",
+        "fixed_by": "ai"
+      }
+    ],
+    "terms": [
+      "H086",
+      "H088",
+      "H090",
+      "H153",
+      "H207",
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Krytyczna luka NemesIIS jest wykorzystywana w atakach ransomware",
+    "link": "https://nemesiis.org/",
+    "source": "nemesiis.org",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Searchlight opisało lukę logiczną NemesIIS w ASP.NET, umożliwiającą wykonanie kodu bez uwierzytelnienia i interakcji użytkownika, a jej eksploatacja w rzeczywistych atakach została udokumentowana 9 grudnia. Luka dotyczy wszystkich aplikacji używających dynamicznej kompilacji w ASP.NET i wymaga aktualizacji .NET Framework.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Searchlight opisało lukę logiczną NemesIIS w ASP.NET, umożliwiającą wykonanie kodu bez logowania i interakcji użytkownika, a jej eksploatacja w rzeczywistych atakach została udokumentowana 9 grudnia. Luka dotyczy wszystkich aplikacji używających dynamicznej kompilacji w ASP.NET i wymaga aktualizacji .NET Framework.",
+        "after": "Searchlight opisało lukę logiczną NemesIIS w ASP.NET, umożliwiającą wykonanie kodu bez uwierzytelnienia i interakcji użytkownika, a jej eksploatacja w rzeczywistych atakach została udokumentowana 9 grudnia. Luka dotyczy wszystkich aplikacji używających dynamicznej kompilacji w ASP.NET i wymaga aktualizacji .NET Framework.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats",
+      "law"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Artem Vladimirovich Revenskii został skazany na 100 miesięcy więzienia za współpracę z rosyjską grupą Sector16, która atakowała systemy kontrolne w sektorze energetycznym USA i Europy. Ataki obejmowały manipulację systemami SCADA w instalacjach naftowych i gazowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Deloitte ujawniło wyciek danych płacowych prawie 390 000 pracowników po incydencie z 21 września 2026 roku, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart płatniczych. Firma zablokowała dostęp i powiadomiła organy ścigania.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Deloitte ujawniło wyciek danych płacowych prawie 390 000 pracowników po incydencie z 21 września 2026, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart firmowych. Firma zablokowała dostęp i powiadomiła organy ścigania.",
+        "after": "Deloitte ujawniło wyciek danych płacowych prawie 390 000 pracowników po incydencie z 21 września 2026 roku, w którym nieuprawniony podmiot uzyskał dostęp do imion, numerów SSN, dat urodzenia oraz numerów kont bankowych i kart płatniczych. Firma zablokowała dostęp i powiadomiła organy ścigania.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+    "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Podejrzana irańska kampania szpiegowska wykorzystała fałszywe strony Atlantic Council i CBS News do hostowania backdoorów DotNetAgent dla macOS i Windows, kierując się w stronę ekspertów i byłych urzędników. Atak polegał na podaniu polecenia w Terminalu, które instalowało backdoora jako LaunchAgent.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Podejrzana irańska kampania szpiegowska użyła fałszywych stron Atlantic Council i CBS News do hostowania backdoorów DotNetAgent dla macOS i Windows, celując w ekspertów i byłych urzędników. Lure polegało na podaniu polecenia w Terminalu, które instalowało backdoor jako LaunchAgent.",
+        "after": "Podejrzana irańska kampania szpiegowska wykorzystała fałszywe strony Atlantic Council i CBS News do hostowania backdoorów DotNetAgent dla macOS i Windows, kierując się w stronę ekspertów i byłych urzędników. Atak polegał na podaniu polecenia w Terminalu, które instalowało backdoora jako LaunchAgent.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H007"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Podatności w narzędziach zespołów CSIRT - badania z użyciem wtyczki kosa",
+    "link": "https://cert.pl/posts/2026/12/csirt-bughunting/",
+    "source": "cert.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Badacze z CERT Polska odkryli w pięciu narzędziach używanych przez zespoły CSIRT i CERT łącznie 44 podatności CVE, z których niektóre umożliwiały nieuprawnionym osobom czytanie prywatnych wiadomości. Luki mogły także pozwolić na modyfikowanie współdzielonych danych o zagrożeniach w systemach takich jak Request Tracker, Mattermost, MISP, MWDB Core oraz serwerze WWW.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze z CERT Polska odkryli w pięciu narzędziach używanych przez zespoły CSIRT i CERT łącznie 44 podatności CVE, z których niektóre umożliwiały nieuprawnionym osobom czytanie prywatnych wiadomości. Luki mogły także pozwolić na modyfikowanie współdzielonych danych o zagrożeniach w systemach takich jak Request Tracker, Mattermost, MISP, MWDB Core oraz w serwerze www.",
+        "after": "Badacze z CERT Polska odkryli w pięciu narzędziach używanych przez zespoły CSIRT i CERT łącznie 44 podatności CVE, z których niektóre umożliwiały nieuprawnionym osobom czytanie prywatnych wiadomości. Luki mogły także pozwolić na modyfikowanie współdzielonych danych o zagrożeniach w systemach takich jak Request Tracker, Mattermost, MISP, MWDB Core oraz serwerze WWW.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H434",
+      "H435"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Służby są w Orlenie i Tauronie. Wiceminister cyfryzacji: nie siejmy paniki",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "Orlen padł ofiarą ataku ransomware. Gawkowski potwierdza",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-padl-ofiara-ataku-ransomware-gawkowski-potwierdza",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "Wiceminister cyfryzacji Krzysztof Gawkowski potwierdził, że Orlen padł ofiarą ataku ransomware, a jednocześnie w rozmowie podkreślił potrzebę wstrzymania się od przypisywania sprawcy bez dowodów. Na miejscu działają eksperci ABW, CBZC oraz zespoły cyberbezpieczeństwa spółek, które neutralizują zagrożenie i analizują incydent.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H015",
+      "H372",
+      "H386"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Luka w FortiWeb jest celem ataków. Łatanie nie wystarcza",
+    "link": "https://kapitanhack.pl/luka-w-fortiweb-jest-celem-atakow-latanie-nie-wystarcza/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Cyberprzestępcy atakują zaporę FortiWeb firmy Fortinet, wykorzystując lukę CVE-2026-142383 typu path traversal o wartości CVSS 9,8. Luka jest aktywnie wykorzystywana – pierwsze ataki odnotowano 15 grudnia, a Fortinet wydał poprawki 9 grudnia.",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "kev": [
+      "CVE-2026-142383"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cyberprzestępcy atakują zaporę FortiWeb firmy Fortinet, wykorzystując lukę CVE-2026-142383 typu path traversal, której CVSS wynosi 9,8. Luka jest aktywnie wykorzystywana – pierwsze ataki odnotowano 15 grudnia, a Fortinet wydał poprawki 9 grudnia.",
+        "after": "Cyberprzestępcy atakują zaporę FortiWeb firmy Fortinet, wykorzystując lukę CVE-2026-142383 typu path traversal o wartości CVSS 9,8. Luka jest aktywnie wykorzystywana – pierwsze ataki odnotowano 15 grudnia, a Fortinet wydał poprawki 9 grudnia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H075",
+      "H150",
+      "H151"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

@@ -1,0 +1,331 @@
+[
+  {
+    "period": "2026-W51",
+    "kind": "week",
+    "rank": 1,
+    "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "summary": "Badacze zgłosili lukę CVE-2026-142748 w Microsoft IIS, znaną jako NemesIIS, która umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware. W niektórych przypadkach atakujący szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft opublikował łatkę.",
+    "story_model": "",
+    "articles": 14,
+    "sources": 6,
+    "first_date": "2026-12-15",
+    "kev": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "cves": [
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "links": [
+      "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/nasa-i-departament-energii-usa-ofiarami-cyberatakow-z-uzyciem-ai",
+      "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "source": "cyberdefence24.pl",
+        "title": "NASA i Departament Energii USA ofiarami cyberataków z użyciem AI",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/nasa-i-departament-energii-usa-ofiarami-cyberatakow-z-uzyciem-ai"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "thehackernews.com",
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "securityweek.com",
+        "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+        "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+        "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "bleepingcomputer.com",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "thehackernews.com",
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      },
+      {
+        "date": "2026-12-16",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "therecord.media",
+        "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+        "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "securityweek.com",
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na giganta cyberbezpieczeństwa. Trend Micro potwierdza wyciek danych",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-giganta-cyberbezpieczenstwa-trend-micro-potwierdza-wyciek-danych"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "kapitanhack.pl",
+        "title": "Włamanie do Trend Micro. Krytyczna luka w Microsoft IIS doprowadziła do wycieku danych klientów i partnerów",
+        "link": "https://kapitanhack.pl/wlamanie-do-trend-micro-krytyczna-luka-w-microsoft-iis-doprowadzila-do-wycieku-danych-klientow-i-partnerow/"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "bleepingcomputer.com",
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+      },
+      {
+        "date": "2026-12-18",
+        "source": "bleepingcomputer.com",
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+      },
+      {
+        "date": "2026-12-18",
+        "source": "securityweek.com",
+        "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H150",
+      "H153",
+      "H154",
+      "H166",
+      "H411",
+      "H434"
+    ]
+  },
+  {
+    "period": "2026-W51",
+    "kind": "week",
+    "rank": 2,
+    "title": "Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+    "link": "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/",
+    "summary": "Włamanie do 1Password rozpoczęło się od fałszywej oferty pracy na LinkedIn, gdzie atakujący przekazali złośliwe zadanie programistyczne. Skradziono token OAuth dla GitHub CLI, co pozwoliło na pobranie danych i wprowadzenie złośliwego kodu do repozytorium. Wyciek objął poświadczenia użytkowników oraz dane z kont.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 5,
+    "sources": 4,
+    "first_date": "2026-12-19",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "source": "sekurak.pl",
+        "title": "Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+        "link": "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "1Password links November security breach to fake job interview",
+        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "securityweek.com",
+        "title": "Fake Job Interview Led to 1Password Data Breach",
+        "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "thehackernews.com",
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      }
+    ],
+    "terms": [
+      "H221"
+    ]
+  },
+  {
+    "period": "2026-W51",
+    "kind": "week",
+    "rank": 3,
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "summary": "Cisco ujawniło aktywnie wykorzystywaną lukę CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD, umożliwiającą zdalne wykonanie kodu bez uwierzytelnienia. Luka znajduje się w katalogu KEV CISA, a łatka była dostępna od 16 września. Podatne są urządzenia z włączonym SSL VPN lub IKEv2 VPN dostępu zdalnego. W tym samym czasie atakujący wykorzystują także lukę CVE-2026-120017 w SAP NetWeaver, mimo wydanej w listopadzie poprawki.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 5,
+    "sources": 3,
+    "first_date": "2026-12-17",
+    "kev": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "cves": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "links": [
+      "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "source": "thehackernews.com",
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "bleepingcomputer.com",
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-17",
+        "source": "securityweek.com",
+        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+        "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-18",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+      },
+      {
+        "date": "2026-12-18",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H151",
+      "H153",
+      "H154",
+      "H166",
+      "H189",
+      "H322"
+    ]
+  },
+  {
+    "period": "2026-W51",
+    "kind": "week",
+    "rank": 4,
+    "title": "Poważny cyberatak na Orlen. Występują problemy z dostępem do niektórych systemów. Trwa spotkanie zespołu kryzysowego.",
+    "link": "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/",
+    "summary": "Orlen doświadczył poważnego cyberataku, który spowodował tymczasowe utrudnienia w płatnościach kartą na stacjach paliw oraz częściowe zamrożenie systemów informatycznych. Zespół kryzysowy pracuje nad przywróceniem pełnej dostępności usług.",
+    "story_model": "",
+    "articles": 4,
+    "sources": 4,
+    "first_date": "2026-12-19",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "source": "sekurak.pl",
+        "title": "Poważny cyberatak na Orlen. Występują problemy z dostępem do niektórych systemów. Trwa spotkanie zespołu kryzysowego.",
+        "link": "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na Orlen. Możliwe problemy z płatnościami",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-orlen"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "therecord.media",
+        "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+        "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "period": "2026-W51",
+    "kind": "week",
+    "rank": 5,
+    "title": "Polska z partnerami uderza w gang ransomware Akira. Międzynarodowa operacja Dystopia",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/polska-z-partnerami-uderza-w-gang-ransomware-akira-miedzynarodowa-operacja-dystopia",
+    "summary": "Polska i partnerzy międzynarodowi przeprowadzili operację Dystopia, zakłócając infrastrukturę grupy ransomware Akira. Operacja ostrzegła 1 650 potencjalnych ofiar, a FBI szacuje, że Akira odpowiada za 1 830 ataków w USA i uzyskała 400 mln USD okupów. Zlikwidowano 300 serwerów i domen.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 4,
+    "sources": 4,
+    "first_date": "2026-12-15",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://cyberdefence24.pl/armia-i-sluzby/policja/polska-z-partnerami-uderza-w-gang-ransomware-akira-miedzynarodowa-operacja-dystopia"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-15",
+        "source": "cyberdefence24.pl",
+        "title": "Polska z partnerami uderza w gang ransomware Akira. Międzynarodowa operacja Dystopia",
+        "link": "https://cyberdefence24.pl/armia-i-sluzby/policja/polska-z-partnerami-uderza-w-gang-ransomware-akira-miedzynarodowa-operacja-dystopia"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "bleepingcomputer.com",
+        "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+        "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "thehackernews.com",
+        "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+        "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      },
+      {
+        "date": "2026-12-15",
+        "source": "therecord.media",
+        "title": "International law enforcement maneuver takes down Akira ransomware gang",
+        "link": "https://therecord.media/akira-ransomware-takedown"
+      }
+    ],
+    "terms": [
+      "H015"
+    ]
+  }
+]

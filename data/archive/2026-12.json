@@ -5722,5 +5722,327 @@
       "H151"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+        "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+        "source": "therecord.media"
+      },
+      {
+        "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+        "source": "krebsonsecurity.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Sąd w Rotterdamie oskarżył 24-letniego hakera Pepijna van der Stapa z grupy ShinyHunters o wynajęcie zabójców w celu zabicia badacza bezpieczeństwa z Google, Austina Larsena, oraz byłego członka grupy, Adela E. Prokuratura podała, że van der Stap obiecał zapłatę i przekazał zamawiającemu informacje o ofiarach, używając pseudonimu „Alex”.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Sąd w Rotterdamie oskarżył 24-letniego hakera Pepijna van der Stapa z grupy ShinyHunters o wynajęcie zabójców w celu zabicia badacza bezpieczeństwa z Google, Austina Larsena, oraz byłego członka grupy, Adel E. Prokuratura podała, że van der Stap obiecał zapłatę i przekazał zamawiającemu informacje o ofiarach, używając pseudonimu „Alex”.",
+        "after": "Sąd w Rotterdamie oskarżył 24-letniego hakera Pepijna van der Stapa z grupy ShinyHunters o wynajęcie zabójców w celu zabicia badacza bezpieczeństwa z Google, Austina Larsena, oraz byłego członka grupy, Adela E. Prokuratura podała, że van der Stap obiecał zapłatę i przekazał zamawiającemu informacje o ofiarach, używając pseudonimu „Alex”.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Trivago Deals potwierdza kradzież danych użytkowników",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/trivago-deals-potwierdza-kradziez-danych-uzytkownikow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Trivago Deals padło ofiarą cyberataku, w wyniku którego nieuprawniona osoba uzyskała dostęp do bazy danych rezerwacji i wysyła phishingowe wiadomości zawierające prawdziwe informacje o rezerwacjach. Firma zapewnia, że nie wyciekły dane płatności ani hasła.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Trivago Deals padło ofiarą cyberataku, w wyniku którego nieuprawniona osoba uzyskała dostęp do bazy danych rezerwacji i wysyła phishingowe wiadomości z prawdziwymi informacjami o rezerwacjach. Firma zapewnia, że nie wyciekły dane płatności ani hasła.",
+        "after": "Trivago Deals padło ofiarą cyberataku, w wyniku którego nieuprawniona osoba uzyskała dostęp do bazy danych rezerwacji i wysyła phishingowe wiadomości zawierające prawdziwe informacje o rezerwacjach. Firma zapewnia, że nie wyciekły dane płatności ani hasła.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "European railway operator Eurostar discloses data breach",
+    "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+        "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Eurostar ujawnił wyciek danych klientów po włamaniu się do systemu dostawcy w dniu 17 grudnia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Eurostar ujawniło wyciek danych klientów po włamaniu się do aplikacji dostawcy w dniu 17 grudnia.",
+        "after": "Eurostar ujawnił wyciek danych klientów po włamaniu się do systemu dostawcy w dniu 17 grudnia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Przejęte konta dwóch inżynierów Redis posłużyły do ataku na repozytoria",
+        "link": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+        "source": "stepsecurity.io"
+      }
+    ],
+    "continuation": true,
+    "summary": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w atakach, a poprawka nie jest jeszcze dostępna.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Microsoft 365 posiada lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w rzeczywistych atakach, a poprawka nie jest jeszcze dostępna.",
+        "after": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w atakach, a poprawka nie jest jeszcze dostępna.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H049",
+      "H725"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Konami Data Breach May Affect 2.2 Million Records",
+    "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Konami ujawnił wyciek danych, w którym nieuprawniony podmiot uzyskał dostęp do kont online sklepu Konami Style i skradł informacje o 2,24 mln użytkowników, w tym imiona, adresy, adresy e-mail oraz historię zakupów. Atak nie obejmował haseł, a firma nie podała dalszych informacji o sprawcach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Konami ujawniło wyciek danych, w którym nieuprawniony podmiot uzyskał dostęp do kont online sklepu Konami Style i skradł informacje o 2,24 mln użytkowników, w tym imiona, adresy, e-maile oraz historię zakupów. Atak nie obejmował haseł, a firma nie podała dalszych informacji o sprawcach.",
+        "after": "Konami ujawnił wyciek danych, w którym nieuprawniony podmiot uzyskał dostęp do kont online sklepu Konami Style i skradł informacje o 2,24 mln użytkowników, w tym imiona, adresy, adresy e-mail oraz historię zakupów. Atak nie obejmował haseł, a firma nie podała dalszych informacji o sprawcach.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Coinbase poinformowało, że w wyniku ataku na dostawcę usług weryfikacji tożsamości AU10TIX wykradziono dane KYC 17 382 mieszkańców Teksasu. Atak nie dotyczył systemów Coinbase, a sprawcy wykorzystali lukę w platformie AU10TIX.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Coinbase poinformowało, że w wyniku ataku na dostawcę usług weryfikacji tożsamości AU10TIX wykradziono dane KYC niektórych klientów, w tym 17 382 mieszkańców Teksasu. Atak nie dotyczył systemów Coinbase, a sprawcy wykorzystali lukę w platformie AU10TIX.",
+        "after": "Coinbase poinformowało, że w wyniku ataku na dostawcę usług weryfikacji tożsamości AU10TIX wykradziono dane KYC 17 382 mieszkańców Teksasu. Atak nie dotyczył systemów Coinbase, a sprawcy wykorzystali lukę w platformie AU10TIX.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Nestlé potwierdziło wyciek danych, w wyniku którego hakerzy opublikowali ponad 987 400 rekordów z usługi Microsoft Entra ID, w tym adresy e-mail i informacje personalne pracowników. Grupy Emperador i The Cabal twierdzą, że wykradły dane i żądają okupu w wysokości 80 milionów dolarów. Kilka dni po ujawnieniu 51 GB danych Nestlé, grupy opublikowały podobne zbiory danych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Nestlé potwierdziło wyciek danych, w wyniku którego hakerzy opublikowali ponad 987 400 rekordów z usługi Microsoft Entra ID, w tym adresy e-mail i informacje personalne pracowników. Grupy Emperador i The Cabal twierdzą, że wykradły dane i żądają okupu w wysokości 80 milionów dolarów. Kilka dni po ujawnieniu 51 GB danych Nestlé, grupy opublikowały podobne zbiory.",
+        "after": "Nestlé potwierdziło wyciek danych, w wyniku którego hakerzy opublikowali ponad 987 400 rekordów z usługi Microsoft Entra ID, w tym adresy e-mail i informacje personalne pracowników. Grupy Emperador i The Cabal twierdzą, że wykradły dane i żądają okupu w wysokości 80 milionów dolarów. Kilka dni po ujawnieniu 51 GB danych Nestlé, grupy opublikowały podobne zbiory danych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H198",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Apple wydało aktualizacje iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1 i Safari 27.3.1, które naprawiają lukę CVE-2026-145459 w MobileBackup umożliwiającą wykonanie kodu przy przetwarzaniu złośliwej bazy SQLite. Firma wskazała, że luka mogła być wykorzystywana w wysoce ukierunkowanych atakach na wybrane osoby przed wersją iOS 27.3.",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H159",
+      "H164"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Grupa znana jako Silver Fox rozpoczęła kampanię phishingową w Telegramie, skierowaną do użytkowników z Białorusi, wykorzystując zdalny dostępowy trojana ValleyRAT (Winos 4.0). Atak polegał na rozsyłaniu złośliwych wiadomości w celu zainstalowania trojana i zbierania informacji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa znana jako Silver Fox rozpoczęła kampanię phishingową w Telegramie skierowaną do użytkowników w Białorusi, wykorzystując zdalny dostępowy trojan ValleyRAT (Winos 4.0). Atak polegał na rozsyłaniu złośliwych wiadomości w celu instalacji trojana i zbierania informacji.",
+        "after": "Grupa znana jako Silver Fox rozpoczęła kampanię phishingową w Telegramie, skierowaną do użytkowników z Białorusi, wykorzystując zdalny dostępowy trojana ValleyRAT (Winos 4.0). Atak polegał na rozsyłaniu złośliwych wiadomości w celu zainstalowania trojana i zbierania informacji.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H042"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Brytyjska agencja podatkowa HMRC ujawniła wyciek danych kontaktowych 8,5 miliona osób po wykorzystaniu luki CVE-2017-10271 w serwerze WebLogic, której łatka była dostępna od października 2017 roku. Luka znajdowała się w katalogu CISA KEV, a atakujący próbowali również wykorzystać lukę CVE-2020-2555, co nie powiodło się.",
+    "cves": [
+      "CVE-2017-10271"
+    ],
+    "kev": [
+      "CVE-2017-10271"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Brytyjska agencja podatkowa HMRC ujawniła wyciek danych kontaktowych 8,5 mln osób po wykorzystaniu luki CVE-2017-10271 w serwerze WebLogic, której łatka była dostępna od października 2017. Luka była w katalogu CISA KEV, a atakujący próbował także wykorzystać CVE-2020-2555, co nie powiodło się.",
+        "after": "Brytyjska agencja podatkowa HMRC ujawniła wyciek danych kontaktowych 8,5 miliona osób po wykorzystaniu luki CVE-2017-10271 w serwerze WebLogic, której łatka była dostępna od października 2017 roku. Luka znajdowała się w katalogu CISA KEV, a atakujący próbowali również wykorzystać lukę CVE-2020-2555, co nie powiodło się.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H166",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

@@ -6044,5 +6044,288 @@
       "H411"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "W3C padł ofiarą włamania przez publiczny walidator HTML, a atakujący skopiował hashe (skróty haseł) kont oraz uzyskał dostęp do skrzynek pocztowych i kodu źródłowego. Luka w Nu HTML Checker umożliwiała wykonanie poleceń na serwerze bez logowania i została oceniona jako krytyczna (CVSS 9,8). Poprawka jest w wersji 26.12.22.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W3C został włamania przez publiczny walidator HTML, a atakujący skopiował hashe haseł kont oraz dostęp do skrzynek pocztowych i kodu źródłowego. Luka w Nu HTML Checker umożliwiała wykonanie poleceń na serwerze bez logowania i jest oceniona jako krytyczna (CVSS 9,8). Poprawka jest w wersji 26.12.22.",
+        "after": "W3C padł ofiarą włamania przez publiczny walidator HTML, a atakujący skopiował hashe (skróty haseł) kont oraz uzyskał dostęp do skrzynek pocztowych i kodu źródłowego. Luka w Nu HTML Checker umożliwiała wykonanie poleceń na serwerze bez logowania i została oceniona jako krytyczna (CVSS 9,8). Poprawka jest w wersji 26.12.22.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [
+      "H151"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Atak na 1Password to cenna lekcja, ale wnioski z niej są inne niż sądzicie",
+    "link": "https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/",
+    "source": "niebezpiecznik.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Atak na 1Password rozpoczął się od fałszywej rekrutacji. Hakerzy przejęli konto dewelopera i wdrożyli złośliwy kod na produkcję",
+        "link": "https://kapitanhack.pl/atak-na-1password-rozpoczal-sie-od-falszywej-rekrutacji-hakerzy-przejeli-konto-dewelopera-i-wdrozyli-zlosliwy-kod-na-produkcje/",
+        "source": "kapitanhack.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "1Password odnotował atak, w wyniku którego wykradnięto imiona, nazwiska i adresy e-mail klientów, ale sejfy i klucze szyfrujące pozostały nienaruszone. Według nieoficjalnych informacji atak umożliwił phishing skierowany do użytkowników menedżera haseł. Firma przywróciła usługi z kopii i nie wymagała działań od klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H042"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "13-letnia krytyczna podatność w OpenWrt – można bez uwierzytelnienia wykonywać polecenia w OS jako root. Jest działający exploit.",
+    "link": "https://sekurak.pl/13letnia-krytyczna-podatnosc-w-openwrt-mozna-bez-uwierzytelnienia-wykonywac-polecenia-w-os-jako-root-jest-dzialajacy-exploit/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+        "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "W OpenWrt odkryto krytyczną podatność w domyślnym serwerze www, pozwalającą na wykonanie poleceń jako root bez uwierzytelnienia przez interfejs webowy routera. Luka jest aktywnie wykorzystywana, a działający exploit jest publicznie dostępny. Poprawka została wydana w wersji 25.12.7.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H153",
+      "H164",
+      "H189"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Incydent bezpieczeństwa w Krajowej Izbie Rozliczeniowej (KIR). Wyciek danych osobowych w tym numerów dokumentów tożsamości.",
+    "link": "https://sekurak.pl/incydent-bezpieczenstwa-w-krajowej-izbie-rozliczeniowej-kir-wyciek-danych-osobowych-w-tym-numerow-dokumentow-tozsamosci/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Włamanie na maila Krajowej Izby Gospodarczej. Zagrożone numery paszportów",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wlamanie-na-maila-krajowej-izby-gospodarczej-zagrozone-numery-paszportow",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Krajowa Izba Rozliczeniowa (KIR) zgłosiła atak hakerski, w wyniku którego wyciekły dane osobowe klientów, w tym serie i numery paszportów. Incydent nie wpłynął na ważność wydanych certyfikatów, ale dostęp do niektórych usług został zakłócony.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Krajowa Izba Rozliczeniowa (KIR) zgłosiła atak hakerski, w wyniku którego wyciekły dane osobowe klientów, w tym numery i serie paszportów. Incydent nie wpłynął na ważność wydanych certyfikatów, ale dostęp do niektórych usług został zakłócony.",
+        "after": "Krajowa Izba Rozliczeniowa (KIR) zgłosiła atak hakerski, w wyniku którego wyciekły dane osobowe klientów, w tym serie i numery paszportów. Incydent nie wpłynął na ważność wydanych certyfikatów, ale dostęp do niektórych usług został zakłócony.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Krytyczna podatność CVE-2026-131524 w serwerze webowym VPN Cisco Secure Firewall ASA oraz FTD używana w realnych atakach.",
+    "link": "https://sekurak.pl/krytyczna-podatnosc-cve-2026-131524-w-serwerze-webowym-vpn-cisco-secure-firewall-asa-oraz-ftd-uzywana-w-realnych-atakach/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Cisco poinformowało o krytycznej luce CVE-2026-131524 w serwerze webowym VPN urządzeń ASA i FTD, której aktywne wykorzystanie odnotowano w atakach. Luka umożliwia atakującemu bez uwierzytelnienia wykonanie kodu z uprawnieniami root lub przeprowadzenie ataku DoS, a łatka została udostępniona 16 września.",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "kev": [
+      "CVE-2026-131524"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cisco poinformowało o krytycznej luce CVE-2026-131524 w serwerze webowym VPN urządzeń ASA i FTD, której aktywne wykorzystanie odnotowano w realnych atakach. Luka umożliwia nieuwierzytelnionemu atakującemu wykonanie kodu z uprawnieniami root lub DoS, a łatka została udostępniona 16 września.",
+        "after": "Cisco poinformowało o krytycznej luce CVE-2026-131524 w serwerze webowym VPN urządzeń ASA i FTD, której aktywne wykorzystanie odnotowano w atakach. Luka umożliwia atakującemu bez uwierzytelnienia wykonanie kodu z uprawnieniami root lub przeprowadzenie ataku DoS, a łatka została udostępniona 16 września.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [
+      "H097",
+      "H150",
+      "H164",
+      "H166",
+      "H189",
+      "H322",
+      "H351"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Sompo Japan Insurance poinformowało, że nieautoryzowany dostęp do serwerów systemu i-entry u dostawcy Scala Communications mógł spowodować wyciek 27,57 mln rekordów danych klientów. Firma zaznaczyła, że wewnętrzne systemy nie zostały naruszone i nie ma dowodów na publiczne udostępnienie lub niewłaściwe wykorzystanie wyciekłych danych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+        "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Apple wydało aktualizacje iOS 27.3.1 oraz iPadOS 27.3.1, aby naprawić zero-day CVE-2026-145459 w komponencie MobileBackup, który był wykorzystywany w wysoce ukierunkowanych atakach. Luka pozwalała na wykonanie dowolnego kodu przy przetwarzaniu złośliwej bazy SQLite.",
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "kev": [
+      "CVE-2026-145459"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze ujawnili atak na łańcuch dostaw PyMilvus, w którym wersja 3.0.6 pakietu PyPI zawierała złośliwego złodzieja poświadczeń uruchamianego przy imporcie. Złośliwa wersja była dostępna około 30 minut 22 grudnia, a najnowsza bezpieczna wersja to 3.0.5.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H063",
+      "H207"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+    "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Guitar Center potwierdziło wyciek danych kart płatniczych ponad 4,3 mln klientów po włamaniu do starszego serwera systemu handlu elektronicznego w listopadzie 2026. Hakerzy użyli klucza API w przestarzałej aplikacji chmurowej, wykorzystali podatność w publicznie dostępnym serwerze i skopiowali bazę transakcji oraz klucz szyfrujący numery kart.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H164",
+      "H411",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+    "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "USPS ogłosiło, że po wykryciu podejrzanej aktywności na serwerach udało się zawęzić i usunąć cyberatak, nie stwierdzając szerokiego zagrożenia dla infrastruktury. Grupa Cabal, która przyznała się do incydentu, opublikowała niewielki fragment wykradzionych danych w dark webie.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash-lite"
   }
 ]

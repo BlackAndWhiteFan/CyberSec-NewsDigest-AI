@@ -6327,5 +6327,334 @@
     "language": [],
     "terms": [],
     "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Jeden JSON może wystarczyć do przejęcia serwera. Krytyczna luka w Node.js zagraża aplikacjom Google Cloud",
+    "link": "https://kapitanhack.pl/jeden-json-moze-wystarczyc-do-przejecia-serwera-krytyczna-luka-w-node-js-zagraza-aplikacjom-google-cloud/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "Google ostrzegł o krytycznej luki w Node.js (CVE-2026-143945) wpływającej na funkcję JSON.parse() w wersjach do 26.15.1. Luka umożliwia atakującemu bez uwierzytelnienia zdalne wykonanie kodu lub odmowę usługi, a jej ocena to CVSS 9,8.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Google ostrzegło o krytycznej luce w Node.js (CVE-2026-143945) wpływającej na funkcję JSON.parse() w wersjach 26.15.1. Luka umożliwia nieuwierzytelnionemu atakującemu zdalne wykonanie kodu lub odmowę usług, a jej ocena to CVSS 9,8.",
+        "after": "Google ostrzegł o krytycznej luki w Node.js (CVE-2026-143945) wpływającej na funkcję JSON.parse() w wersjach do 26.15.1. Luka umożliwia atakującemu bez uwierzytelnienia zdalne wykonanie kodu lub odmowę usługi, a jej ocena to CVSS 9,8.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H151"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Pyszne.PL informuje o incydencie bezpieczeństwa / wycieku.",
+    "link": "https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [
+      {
+        "title": "Wyciek danych klientów Pyszne.pl. Mógł objąć adresy dostaw",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Pyszne.PL poinformowało, że w wyniku incydentu w firmie Stuart Polska nieuprawniony podmiot uzyskał dostęp do systemów i skopiował informacje o zamówieniach. Zagrożone są adresy dostaw i adresy e-mail dotyczące zamówień z 5 czerwca 2025 do 19 października 2026.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "autofix",
+        "id": "",
+        "rule": "miesiąc po polsku",
+        "used": "19 paź",
+        "fixed": "19 października"
+      },
+      {
+        "type": "proofreading",
+        "before": "Pyszne.PL poinformowało, że w wyniku incydentu w firmie Stuart Polska nieuprawniony podmiot uzyskał dostęp do systemów i skopiował informacje o zamówieniach. Zagrożone są adresy dostaw i adresy e-mail dotyczące zamówień od 5 gr 2025 do 19 października 2026.",
+        "after": "Pyszne.PL poinformowało, że w wyniku incydentu w firmie Stuart Polska nieuprawniony podmiot uzyskał dostęp do systemów i skopiował informacje o zamówieniach. Zagrożone są adresy dostaw i adresy e-mail dotyczące zamówień z 5 czerwca 2025 do 19 października 2026.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": false,
+    "summary": "Sprawcy rozprzestrzenili łańcuch exploitów Coruna i DarkSword na dziewięciu portalach informacyjnych, w tym Khaleej Times, wstawiając ukrytą ramkę z iOS exploitem. Finalny payload kradnie wiadomości, hasła z pęku kluczy i portfele kryptowalut.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "style",
+        "used": "threat actor",
+        "form": "threat actor*",
+        "suggestion": "sprawcy",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "inflection",
+        "id": "H153",
+        "used": "z iOS exploit",
+        "term": "exploit",
+        "fixed_by": "remains"
+      }
+    ],
+    "terms": [
+      "H119",
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+    "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "CISA wezwała agencje federalne do natychmiastowego zainstalowania łatki dla luki ServiceNow (CVE-2026-138442), wykorzystywanej w atakach w rzeczywistości. Luka umożliwia obejście sandboxu AI Platform i wykonanie dowolnego kodu. Poprawka jest dostępna w wydaniach Zurich, Australia, Brazil oraz Yokohama.",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "kev": [
+      "CVE-2026-138442"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA wezwała agencje federalne do natychmiastowego załatania luki ServiceNow (CVE-2026-138442) wykorzystywanej w rzeczywistych atakach, umożliwiającej obejście sandboxu AI Platform i uruchomienie dowolnego kodu. Łatka jest dostępna w wydaniach Zurich, Australia, Brazil oraz Yokohama.",
+        "after": "CISA wezwała agencje federalne do natychmiastowego zainstalowania łatki dla luki ServiceNow (CVE-2026-138442), wykorzystywanej w atakach w rzeczywistości. Luka umożliwia obejście sandboxu AI Platform i wykonanie dowolnego kodu. Poprawka jest dostępna w wydaniach Zurich, Australia, Brazil oraz Yokohama.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Tauron informuje klientów o incydencie / wycieku",
+    "link": "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": true,
+    "summary": "Tauron przesłał klientom informację o incydencie, w którym doszło do nieuprawnionego dostępu do danych osobowych klientów. Firma nie podała szczegółów technicznych ani harmonogramu naprawy.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Tauron przesłał do klientów informację o incydencie, w którym doszło do nieuprawnionego dostępu do danych osobowych klientów. Firma nie podała szczegółów technicznych ani planu naprawy.",
+        "after": "Tauron przesłał klientom informację o incydencie, w którym doszło do nieuprawnionego dostępu do danych osobowych klientów. Firma nie podała szczegółów technicznych ani harmonogramu naprawy.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Atak na ePUAP. Ministerstwo Cyfryzacji nadal wyjaśnia incydent",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-epuap-ministerstwo-cyfryzacji-nadal-wyjasnia-incydent",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Wykryto i zatrzymano cyberatak na państwowy system ePUAP, przeprowadzony z zagranicy i mający na celu szersze sparaliżowanie administracji. Ministerstwo Cyfryzacji nadal prowadzi wyjaśnianie incydentu.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Wykryto i zatrzymano cyberatak na państwowy system ePUAP, pochodzący z zagranicy i mający na celu szersze sparaliżowanie administracji. Ministerstwo Cyfryzacji nadal prowadzi wyjaśnianie incydentu.",
+        "after": "Wykryto i zatrzymano cyberatak na państwowy system ePUAP, przeprowadzony z zagranicy i mający na celu szersze sparaliżowanie administracji. Ministerstwo Cyfryzacji nadal prowadzi wyjaśnianie incydentu.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Co można znaleźć w Twojej infrastrukturze, zanim Ty to zauważysz?",
+    "link": "https://niebezpiecznik.pl/post/co-mozna-znalezc-w-twojej-infrastrukturze-zanim-ty-to-zauwazysz/",
+    "source": "niebezpiecznik.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "CERT Polska udostępnił darmowy serwis moje.cert.pl z narzędziem Artemis, które automatycznie skanuje domeny pod kątem podatności, w tym SQL Injection oraz możliwości wykonania kodu z odległości. Skany uruchamiane są domyślnie co dwa miesiące.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CERT Polska udostępnia darmowy serwis moje.cert.pl z narzędziem Artemis, które automatycznie skanuje domeny pod kątem podatności, m.in. SQL Injection i możliwości zdalnego wykonania kodu. Skany uruchamiane są domyślnie co dwa miesiące.",
+        "after": "CERT Polska udostępnił darmowy serwis moje.cert.pl z narzędziem Artemis, które automatycznie skanuje domeny pod kątem podatności, w tym SQL Injection oraz możliwości wykonania kodu z odległości. Skany uruchamiane są domyślnie co dwa miesiące.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H434"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Cyberatak może zatrzymać dostawy paczek. Są nowe zalecenia bezpieczeństwa",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberatak-moze-zatrzymac-dostawy-paczek-sa-nowe-zalecenia-bezpieczenstwa",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "law"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Ministerstwo Cyfryzacji wydało rekomendacje dla operatorów automatów paczkowych, nakazujące rejestrowanie i monitorowanie zdalnego otwierania skrytek oraz ograniczenie dostępu do funkcji generowania kodów odbioru. Dokument skierowany jest do operatorów usług pocztowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Ministerstwo Cyfryzacji wydało rekomendacje dla operatorów automatów paczkowych, nakazujące rejestrowanie i monitorowanie zdalnego otwierania skrytek oraz ograniczenie dostępu do funkcji generowania kodów odbioru. Dokument skierowany jest do sektora usług pocztowych.",
+        "after": "Ministerstwo Cyfryzacji wydało rekomendacje dla operatorów automatów paczkowych, nakazujące rejestrowanie i monitorowanie zdalnego otwierania skrytek oraz ograniczenie dostępu do funkcji generowania kodów odbioru. Dokument skierowany jest do operatorów usług pocztowych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Stracili pieniądze po cyberataku na bank. Dostaną zwrot",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/stracili-pieniadze-po-cyberataku-na-bank-dostana-zwrot",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Bank Fio stracił 500 tys. euro z kont słowackich i czeskich klientów w wyniku cyberataku, w którym sprawcy wykorzystali numery kont do nieautoryzowanych przelewów. Atak został wykryty i zatrzymany, a bank zobowiązał się zwrócić utracone środki poszkodowanym.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Bank Fio banka stracił 500 tys. euro z kont słowackich i czeskich klientów po cyberataku, w którym sprawcy wykorzystali numery kont do nieautoryzowanych przelewów. Atak został wykryty i zatrzymany, a bank zobowiązał się zwrócić utracone środki poszkodowanym.",
+        "after": "Bank Fio stracił 500 tys. euro z kont słowackich i czeskich klientów w wyniku cyberataku, w którym sprawcy wykorzystali numery kont do nieautoryzowanych przelewów. Atak został wykryty i zatrzymany, a bank zobowiązał się zwrócić utracone środki poszkodowanym.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+        "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Voya Financial ujawnił wyciek danych po tym, jak atakujący uzyskali dostęp bez uwierzytelnienia do dwóch portalów online i skradli dane osobowe tysięcy doradców finansowych. Incydent nie wpłynął na środki klientów ani na dostęp do kont, a firma poinformowała o nim regulatorów i poszkodowanych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Voya Financial ujawniło wyciek danych po tym, jak atakujący uzyskali nieautoryzowany dostęp do dwóch portalów online i skradli dane osobowe tysięcy doradców finansowych. Incydent nie wpłynął na środki klientów ani na dostęp do kont, a firma poinformowała regulatorów i poszkodowanych.",
+        "after": "Voya Financial ujawnił wyciek danych po tym, jak atakujący uzyskali dostęp bez uwierzytelnienia do dwóch portalów online i skradli dane osobowe tysięcy doradców finansowych. Incydent nie wpłynął na środki klientów ani na dostęp do kont, a firma poinformowała o nim regulatorów i poszkodowanych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

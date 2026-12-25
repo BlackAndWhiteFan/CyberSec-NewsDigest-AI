@@ -6656,5 +6656,343 @@
       "H411"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "CISA poinformowało o dwóch lukach zero-day w Quantum CatDV Server (CVE-2026-156441 i CVE-2026-156442) wykorzystywanych w atakach w rzeczywistości. Luka CVE-2026-156441 umożliwia zdalne tworzenie kont administratora, a CVE-2026-156442 jest podatnością SQL injection dla uwierzytelnionych atakujących. Brak dostępnej łatki, CISA żąda natychmiastowego jej wdrożenia.",
+    "cves": [
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "kev": [
+      "CVE-2026-156441",
+      "CVE-2026-156442"
+    ],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H088",
+      "H150",
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Wyciek danych ❌ kart płatniczych ze sklepu Flexispot (numer / data ważności / CVV).",
+    "link": "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Do sklepu internetowego flexispot.pl włamano się i zainstalowano malware kradnący dane kart płatniczych podczas transakcji. Firma zaleca poinformowanie banku o ewentualnym naruszeniu danych oraz monitorowanie i zgłaszanie nieautoryzowanych transakcji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "glossary",
+        "id": "H028",
+        "used": "złośliwe oprogramowanie",
+        "required": "malware",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Do sklepu internetowego flexispot.pl włamano się i zainstalowano malware kradnące dane kart płatniczych podczas płatności. Firma zaleca poinformowanie banku o możliwym naruszeniu oraz monitorowanie i zgłaszanie nieautoryzowanych transakcji.",
+        "after": "Do sklepu internetowego flexispot.pl włamano się i zainstalowano malware kradnący dane kart płatniczych podczas transakcji. Firma zaleca poinformowanie banku o ewentualnym naruszeniu danych oraz monitorowanie i zgłaszanie nieautoryzowanych transakcji.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H028",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "PaperCut ostrzega, że hakerzy wykorzystują rozwiązania oparte na sztucznej inteligencji do ataków wieloetapowych na serwery internetowe NG i MF, wykorzystując nieujawnione luki zero-day. Firma przygotowała poprawki i wydała wersje 26.0.8 oraz 25.0.15 w celu zabezpieczenia przed bieżącym wykorzystaniem podatności.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "PaperCut ostrzega, że hakerzy wykorzystują AI do ataków wieloetapowych na serwery internetowe NG i MF, wykorzystując nieujawnione zero-dayy. Firma przygotowała poprawki i wyda wersje 26.0.8 oraz 25.0.15 w celu zabezpieczenia przed bieżącym wykorzystaniem.",
+        "after": "PaperCut ostrzega, że hakerzy wykorzystują rozwiązania oparte na sztucznej inteligencji do ataków wieloetapowych na serwery internetowe NG i MF, wykorzystując nieujawnione luki zero-day. Firma przygotowała poprawki i wydała wersje 26.0.8 oraz 25.0.15 w celu zabezpieczenia przed bieżącym wykorzystaniem podatności.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H159",
+      "H693"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+        "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Sprawcy włamali się do platformy Scylla Cloud, najpierw wykorzystując lukę zero-day, a następnie podatność SSRF, aby przejąć token administratora Jenkins i wykraść poświadczenia oraz kod źródłowy. Atak doprowadził do dostępu do baz danych klientów. Firma wyłączyła klucz produkcyjny, zablokowała adresy IP i usunęła reguły sieciowe.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Sprawca włamał się do platformy Scylla Cloud, najpierw używając zero-day, potem luki SSRF, aby przejąć token administratora Jenkins i wykradać poświadczenia oraz kod źródłowy. Atak doprowadził do dostępu do baz danych klientów. Firma wyłączyła klucz produkcyjny, zablokowała adresy IP i usunęła reguły sieciowe.",
+        "after": "Sprawcy włamali się do platformy Scylla Cloud, najpierw wykorzystując lukę zero-day, a następnie podatność SSRF, aby przejąć token administratora Jenkins i wykraść poświadczenia oraz kod źródłowy. Atak doprowadził do dostępu do baz danych klientów. Firma wyłączyła klucz produkcyjny, zablokowała adresy IP i usunęła reguły sieciowe.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H067",
+      "H159",
+      "H164",
+      "H207",
+      "H221",
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Urządzenia Trellix HX zostały zaatakowane luką zero-day, której wykorzystanie w rzeczywistych atakach potwierdziło Centrum Cyberbezpieczeństwa Kanady. Luki CVE-2026-13403 (SSRF umożliwiający zdalne wykonanie kodu), CVE-2026-107101 (obejście uwierzytelniania i ujawnienie chronionych informacji) oraz dodatkowa luka uwierzytelniania zostały dodane do katalogu KEV CISA. Trellix wydało poprawkę 7 grudnia.",
+    "cves": [
+      "CVE-2026-107101"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Urządzenia Trellix HX zostały zaatakowane zero-dayem, którego wykorzystanie w rzeczywistych atakach potwierdziło Centrum Cyberbezpieczeństwa Kanady. Luki CVE-2026-13403 (SSRF umożliwiający zdalne wykonanie kodu), CVE-2026-107101 (obejście uwierzytelniania i ujawnienie chronionych informacji) oraz dodatkowa luka uwierzytelniania zostały dodane do katalogu KEV, a Trellix wydało poprawkę 7 grudnia.",
+        "after": "Urządzenia Trellix HX zostały zaatakowane luką zero-day, której wykorzystanie w rzeczywistych atakach potwierdziło Centrum Cyberbezpieczeństwa Kanady. Luki CVE-2026-13403 (SSRF umożliwiający zdalne wykonanie kodu), CVE-2026-107101 (obejście uwierzytelniania i ujawnienie chronionych informacji) oraz dodatkowa luka uwierzytelniania zostały dodane do katalogu KEV CISA. Trellix wydało poprawkę 7 grudnia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H067",
+      "H150",
+      "H159",
+      "H725"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Hakerzy wstrzyknęli złośliwy kod do skryptów firm DigiCert i Barnes & Noble, kradnąc dane kart płatniczych przy użyciu skrypty szyfrowanego kluczem RSA i przesyłanego przez WebRTC. Atak przypisano grupie QuickFetch, a zainfekowane skrypty zostały zgłoszone i usunięte tego samego dnia.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Hakerzy wstrzyknęli złośliwy kod do skryptów firm DigiCert i Barnes & Noble, kradnąc dane kart płatniczych przy użyciu skimmera szyfrowanego kluczem RSA i przesyłanego przez WebRTC. Atak przypisano grupie QuickFetch, a zainfekowane skrypty zostały zgłoszone i usunięte tego samego dnia.",
+        "after": "Hakerzy wstrzyknęli złośliwy kod do skryptów firm DigiCert i Barnes & Noble, kradnąc dane kart płatniczych przy użyciu skrypty szyfrowanego kluczem RSA i przesyłanego przez WebRTC. Atak przypisano grupie QuickFetch, a zainfekowane skrypty zostały zgłoszone i usunięte tego samego dnia.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H588"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Marketplace itch.io ujawnił wyciek danych kont zarejestrowanych przed kwietniem 2015 roku, w tym nazw użytkowników, adresów e-mail, hashy haseł i historię zakupów. Atakujący odczytali te informacje, ale nie uzyskali dostępu do aktualnej infrastruktury serwisu.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Marketplace itch.io ujawniło wyciek danych kont zarejestrowanych przed kwietniem 2015, w tym nazwy użytkowników, adresy e-mail, hashe haseł i historię zakupów. Atakujący odczytali te informacje, ale nie uzyskali dostępu do aktualnej infrastruktury serwisu.",
+        "after": "Marketplace itch.io ujawnił wyciek danych kont zarejestrowanych przed kwietniem 2015 roku, w tym nazw użytkowników, adresów e-mail, hashy haseł i historię zakupów. Atakujący odczytali te informacje, ale nie uzyskali dostępu do aktualnej infrastruktury serwisu.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Operacja PartyLine rozmieszcza loadery kart-skimmerów na ponad 300 stronach płatności w ośmiu krajach, w tym portalach podatkowych, parkingowych i sklepach meblowych. Loader jest wstawiany jako tag script odwołujący się do kodu na GitHub i pobiera szkodliwy komponent przez kanał WebRTC na porcie UDP 40000.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Operacja PartyLine rozmieszcza loadery kart-skimmery na ponad 300 stronach płatności w ośmiu krajach, w tym portalach podatkowych, parkingowych i sklepach meblowych. Loader jest wstawiany jako tag script odwołujący się do kodu na GitHub i pobiera szkodliwy komponent przez kanał WebRTC na porcie UDP 40000.",
+        "after": "Operacja PartyLine rozmieszcza loadery kart-skimmerów na ponad 300 stronach płatności w ośmiu krajach, w tym portalach podatkowych, parkingowych i sklepach meblowych. Loader jest wstawiany jako tag script odwołujący się do kodu na GitHub i pobiera szkodliwy komponent przez kanał WebRTC na porcie UDP 40000.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H010",
+      "H137"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Grafana Labs wydało poprawkę dla krytycznej luki CVE-2026-142621 w Grafanie, umożliwiającej użytkownikom z rolą Viewer wykonanie dowolnego kodu w procesie Grafany. Luka dotyczyła wersji 13.1.0 oraz starszych, gdy włączono funkcję sqlExpressions, a poprawki są dostępne w sześciu liniach wydań.",
+    "cves": [
+      "CVE-2026-142621"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grafana Labs wydało poprawkę dla krytycznej luki CVE-2026-142621 w Grafanie, umożliwiającej użytkownikom z rolą Viewer wykonanie dowolnego kodu w procesie Grafany. Luka była dostępna w wersji 13.1.0 i w starszych, gdy włączono sqlExpressions, a poprawki są dostępne w sześciu liniach wydań.",
+        "after": "Grafana Labs wydało poprawkę dla krytycznej luki CVE-2026-142621 w Grafanie, umożliwiającej użytkownikom z rolą Viewer wykonanie dowolnego kodu w procesie Grafany. Luka dotyczyła wersji 13.1.0 oraz starszych, gdy włączono funkcję sqlExpressions, a poprawki są dostępne w sześciu liniach wydań.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Redis poinformował, że po wycieku poświadczeń w grudniu atakujący wykorzystali je do niezalogowanego dostępu do niektórych systemów, a firma wciąż obserwuje próby ich wykorzystania. Nie wykryto modyfikacji oprogramowania ani dodatkowego wycieku danych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Redis poinformowało, że po wycieku poświadczeń w grudniu atakujący użyli ich do nieautoryzowanego dostępu do niektórych systemów, a firma wciąż obserwuje próby ich wykorzystania. Nie wykryto modyfikacji oprogramowania ani dodatkowego wycieku danych klientów.",
+        "after": "Redis poinformował, że po wycieku poświadczeń w grudniu atakujący wykorzystali je do niezalogowanego dostępu do niektórych systemów, a firma wciąż obserwuje próby ich wykorzystania. Nie wykryto modyfikacji oprogramowania ani dodatkowego wycieku danych klientów.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H207"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

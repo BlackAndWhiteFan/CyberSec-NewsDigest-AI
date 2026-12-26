@@ -6994,5 +6994,309 @@
       "H207"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Aktywnie wykorzystywana podatność Dirty Wrap w systemach Linux",
+    "link": "https://moje.cert.pl/komunikaty/2026/244/aktywnie-wykorzystywana-podatnosc-dirty-wrap-w-systemach-linux/",
+    "source": "moje.cert.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Analiza luki Dirty Wrap, która umożliwia dostęp do roota na Linuksie",
+        "link": "https://agus.red/DirtyWrap",
+        "source": "agus.red"
+      }
+    ],
+    "continuation": false,
+    "summary": "CERT Polska poinformował o luce Dirty Wrap (CVE-2026-145930) w jądrze Linux, umożliwiającej lokalnemu użytkownikowi podwyższenie uprawnień do root. Luka jest aktywnie wykorzystywana, dotyczy praktycznie wszystkich dystrybucji z jądrami od 2018 r., a poprawki są dostępne w wersjach 6.1.195, 6.6.165, 6.12.122, 6.18.68 i 7.3.9.",
+    "cves": [
+      "CVE-2026-145930"
+    ],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [],
+    "terms": [
+      "H150",
+      "H164",
+      "H182",
+      "H189",
+      "H434"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Wigilijny atak hakerski na polskie parafie. Sprawca żąda okupu",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wigilijny-atak-hakerski-na-polskie-parafie-sprawca-zada-okupu",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Niebezpiecznik poinformował, że w Wigilię, 24 grudnia, hakerzy włamali się do kilkudziesięciu stron parafialnych i zaszyfrowali dane gromadzone przez parafie. Sprawcy żądają 0,5 Bitcoina i wyznaczyli termin płatności na 27 grudnia do godziny 09:00 UTC.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Niebezpiecznik zgłosił, że w Wigilię 24 grudnia hakerzy zhakowali kilkadziesiąt stron parafialnych i zaszyfrowali dane gromadzone przez parafie. Sprawca żąda 0,5 Bitcoina i wyznaczył termin płatności na 27 grudnia 09:00 UTC.",
+        "after": "Niebezpiecznik poinformował, że w Wigilię, 24 grudnia, hakerzy włamali się do kilkudziesięciu stron parafialnych i zaszyfrowali dane gromadzone przez parafie. Sprawcy żądają 0,5 Bitcoina i wyznaczyli termin płatności na 27 grudnia do godziny 09:00 UTC.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Atak na zewnętrznego dostawcę Booking.com doprowadził do wycieku danych",
+    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Booking.com ostrzegł o wycieku danych w wyniku naruszenia u zewnętrznego dostawcy weryfikacji tożsamości, w którym nieuprawnione osoby uzyskały dostęp do danych z dokumentów tożsamości i zdjęć przesłanych w procesie weryfikacji. Osoby, których dane wyciekły, mogą stać się celem phishingu i oszustw, dlatego Booking.com zaleca zachowanie czujności.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Booking.com ostrzegło o wycieku danych w wyniku naruszenia u zewnętrznego dostawcy weryfikacji tożsamości, w którym nieuprawnione podmioty uzyskały dostęp do danych z dokumentów tożsamości i zdjęć przesłanych w procesie weryfikacji. Osoby, których dane wyciekły, mogą być celem phishingu i oszustw, dlatego Booking.com zaleca czujność.",
+        "after": "Booking.com ostrzegł o wycieku danych w wyniku naruszenia u zewnętrznego dostawcy weryfikacji tożsamości, w którym nieuprawnione osoby uzyskały dostęp do danych z dokumentów tożsamości i zdjęć przesłanych w procesie weryfikacji. Osoby, których dane wyciekły, mogą stać się celem phishingu i oszustw, dlatego Booking.com zaleca zachowanie czujności.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Krytyczna luka w serwerze webowym VPN Cisco Secure Firewall ASA i FTD",
+    "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+    "source": "sec.cloudapps.cisco.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Cisco opublikowało komunikat bezpieczeństwa o krytycznej luku w serwerze webowym VPN urządzeń ASA i FTD (CVE-2026-131524), umożliwiającej atakującemu bez uwierzytelnienia wykonanie dowolnego kodu jako root lub wywołanie ataku typu DoS. Luka była już wykorzystywana w atakach i nie ma dla niej obejścia, a poprawki zostały udostępnione w aktualizacjach oprogramowania.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "style",
+        "used": "advisory",
+        "form": "advisory",
+        "suggestion": "komunikat bezpieczeństwa",
+        "fixed_by": "ai"
+      },
+      {
+        "type": "proofreading",
+        "before": "Cisco wydało komunikat bezpieczeństwa o krytycznej luce w serwerze webowym VPN urządzeń ASA i FTD (CVE-2026-131524), pozwalającej nieuwierzytelnionemu atakującemu na wykonanie dowolnego kodu jako root lub wywołanie DoS. Luka była już odnotowana w atakach i nie ma obejścia, a poprawki zostały udostępnione w aktualizacjach oprogramowania.",
+        "after": "Cisco opublikowało komunikat bezpieczeństwa o krytycznej luku w serwerze webowym VPN urządzeń ASA i FTD (CVE-2026-131524), umożliwiającej atakującemu bez uwierzytelnienia wykonanie dowolnego kodu jako root lub wywołanie ataku typu DoS. Luka była już wykorzystywana w atakach i nie ma dla niej obejścia, a poprawki zostały udostępnione w aktualizacjach oprogramowania.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H097",
+      "H150",
+      "H189",
+      "H322",
+      "H351",
+      "H724"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Atakujący wykorzystali lukę w przetwarzaniu depozytów Coinbase, aby wyciągnąć własne środki. Firma potwierdziła utratę niewielkiej kwoty i poinformowała, że luka została naprawiona oraz że konta klientów nie zostały naruszone.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Atakujący wykorzystali błąd w przetwarzaniu depozytów Coinbase, aby wyciągnąć własne środki, firma potwierdziła utratę niewielkiej kwoty i poinformowała, że luka została załatana oraz konta klientów nie zostały naruszone.",
+        "after": "Atakujący wykorzystali lukę w przetwarzaniu depozytów Coinbase, aby wyciągnąć własne środki. Firma potwierdziła utratę niewielkiej kwoty i poinformowała, że luka została naprawiona oraz że konta klientów nie zostały naruszone.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H153"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Sprawcy, po przejęciu poświadczeń z usługi chmurowej Ivanti, utworzyli własne sekrety aplikacji i zalogowali się do środowisk Microsoft klientów, z których niektórzy mieli datę wygaśnięcia kont w grudniu 2028 roku. W niektórych przypadkach pobrano klucze kont magazynowych i poświadczenia administratorów AKS, ale nie wykazano ich dalszego wykorzystania.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Sprawcy, po przejęciu poświadczeń z usługi chmurowej Ivanti, utworzyli własne sekrety aplikacji i zalogowali się do środowisk Microsoft klientów, niektórzy z nich mieli datę wygaśnięcia w grudniu 2028 roku. W niektórych przypadkach pobrano klucze kont magazynowych i poświadczenia administratorów AKS, ale nie wykazano dalszego ich użycia.",
+        "after": "Sprawcy, po przejęciu poświadczeń z usługi chmurowej Ivanti, utworzyli własne sekrety aplikacji i zalogowali się do środowisk Microsoft klientów, z których niektórzy mieli datę wygaśnięcia kont w grudniu 2028 roku. W niektórych przypadkach pobrano klucze kont magazynowych i poświadczenia administratorów AKS, ale nie wykazano ich dalszego wykorzystania.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H207",
+      "H217",
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Władze miasta Omaha w stanie Nebraska potwierdziły atak ransomware przeprowadzony przez grupę INC, w wyniku którego skradziono dane prawie 500 000 mieszkańców i sparaliżowano sieci internetowe, telefoniczne oraz systemy policyjne. Grupa żąda okupu, grożąc ujawnieniem danych, a miasto współpracuje z FBI i innymi służbami w celu przywrócenia systemów. Usługa 911 działa, ale usługi urzędowe są ograniczone.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Władze miasta Omaha (Nebraska) potwierdziły atak ransomware grupy INC, w wyniku którego skradziono dane prawie 500 000 mieszkańców i sparaliżowano sieci internetowe, telefoniczne oraz systemy policji. Grupa żąda okupu, grożąc ujawnieniem danych, a miasto współpracuje z FBI i innymi służbami w celu odzyskania systemów. 911 działa, ale usługi urzędowe są ograniczone.",
+        "after": "Władze miasta Omaha w stanie Nebraska potwierdziły atak ransomware przeprowadzony przez grupę INC, w wyniku którego skradziono dane prawie 500 000 mieszkańców i sparaliżowano sieci internetowe, telefoniczne oraz systemy policyjne. Grupa żąda okupu, grożąc ujawnieniem danych, a miasto współpracuje z FBI i innymi służbami w celu przywrócenia systemów. Usługa 911 działa, ale usługi urzędowe są ograniczone.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H015"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Fidelity becomes latest UK investment platform to report data breach",
+    "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Fidelity International poinformowało klientów brytyjskiego działu inwestycyjnego o wycieku danych osobowych (imię, adres e-mail, data urodzenia, kod pocztowy) w wyniku nieokreślonego naruszenia bezpieczeństwa platformy e-mailowej. Firma ostrzega przed wiadomościami podszywającymi się pod Fidelity i kontaktuje się z poszkodowanymi w celu udzielenia wskazówek.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Fidelity International poinformowało klientów brytyjskiego działu inwestycyjnego o wycieku danych osobowych (imię, e-mail, data urodzenia, kod pocztowy) po nieokreślonym naruszeniu platformy e-mailowej. Firma ostrzega przed wiadomościami podszywającymi się pod Fidelity i kontaktuje się z poszkodowanymi w celu udzielenia wskazówek.",
+        "after": "Fidelity International poinformowało klientów brytyjskiego działu inwestycyjnego o wycieku danych osobowych (imię, adres e-mail, data urodzenia, kod pocztowy) w wyniku nieokreślonego naruszenia bezpieczeństwa platformy e-mailowej. Firma ostrzega przed wiadomościami podszywającymi się pod Fidelity i kontaktuje się z poszkodowanymi w celu udzielenia wskazówek.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Zhackowali systemy IT w Urzędzie Miasta Krakowa.",
+    "link": "https://sekurak.pl/zhackowali-systemy-it-w-urzedzie-miasta-krakowa/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Urząd Miasta Krakowa poinformował o incydencie cyberbezpieczeństwa wykrytym 24 grudnia, w wyniku którego ograniczono dostępność części systemów informatycznych. Dotyczą tego usługi aplikacji mKraków, portalu Open Data oraz usługi Karty Krakowskiej.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Urząd Miasta Krakowa poinformował o incydencie cyberbezpieczeństwa wykrytym 24 grudnia, w wyniku którego ograniczono dostępność części systemów informatycznych. Dotyczy to usług aplikacji mKraków, portalu Open Data oraz usługi Karty Krakowskiej.",
+        "after": "Urząd Miasta Krakowa poinformował o incydencie cyberbezpieczeństwa wykrytym 24 grudnia, w wyniku którego ograniczono dostępność części systemów informatycznych. Dotyczą tego usługi aplikacji mKraków, portalu Open Data oraz usługi Karty Krakowskiej.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H623"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Hackuj z nami systemy i pomagaj firmom z incydentami [oferta pracy w Sekuraku/Securitum]",
+    "link": "https://sekurak.pl/hackuj-z-nami-systemy-i-pomagaj-firmom-z-incydentami-oferta-pracy-w-sekuraku-securitum/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Securitum/Audytów Sp. z o.o. ogłosiło rekrutację 2–4 specjalistów pentestingowych (poziom MEDIUM, SENIOR) oraz nową rolę analityka powłamaniowego (poziom MEDIUM), z możliwością pracy zdalnej w całej Polsce.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Securitum/Audytów Sp. z o.o. ogłosiło rekrutację 2-4 specjalistów pentesterskich (MEDIUM, SENIOR) oraz nową rolę analityka powłamaniowego MEDIUM, z możliwością pracy zdalnej w całej Polsce.",
+        "after": "Securitum/Audytów Sp. z o.o. ogłosiło rekrutację 2–4 specjalistów pentestingowych (poziom MEDIUM, SENIOR) oraz nową rolę analityka powłamaniowego (poziom MEDIUM), z możliwością pracy zdalnej w całej Polsce.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

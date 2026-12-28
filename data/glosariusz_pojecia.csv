@@ -1,4 +1,4 @@
-# Mirror pojęciowy CyberSec Mozaika · plik-matka v111 · 2026-12-08 · CC BY-NC-ND 4.0 · © Jan Wolski.
+# Mirror pojęciowy CyberSec Mozaika · plik-matka v118 · 2026-12-28 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;kategoria;etap_ukc;technika_mitre;cwe;ciag
 H001;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;Z1
 H002;Złośliwe oprogramowanie;;;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
@@ -6,23 +6,23 @@ H003;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie
 H004;Złośliwe oprogramowanie;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);T1583.005 – Acquire Infrastructure: Botnet;;Z1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
 H005;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1657 – Financial Theft;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
 H006;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
-H007;Złośliwe oprogramowanie;;;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
+H007;Złośliwe oprogramowanie;;;;K1 – Kto atakuje i jak się to śledzi: aktorzy i wywiad o zagrożeniach
 H008;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1056.001 – Input Capture: Keylogging;;Z1
 H009;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1496 – Resource Hijacking;;Z1
 H010;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
 H011;Złośliwe oprogramowanie;I (Wejście) · 2 – Uzbrojenie (Weaponization);T1588.001 – Obtain Capabilities: Malware;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: fileless malware (szkodnik bezplikowy))
-H012;Złośliwe oprogramowanie;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;Z1
+H012;Złośliwe oprogramowanie;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;Z1, U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia
 H013;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1448 – Carrier Billing Fraud;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: eksfiltracja, wykradanie danych)
 H014;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji (najbliżej: malware (złośliwe oprogramowanie))
-H015;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1486 – Data Encrypted for Impact;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U10 – Robak ransomware przez lukę SMB (WannaCry)
-H016;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;Z1, U10 – Robak ransomware przez lukę SMB (WannaCry)
+H015;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1486 – Data Encrypted for Impact;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U10 – Robak ransomware przez lukę SMB (WannaCry), U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi, U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
+H016;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;Z1, U10 – Robak ransomware przez lukę SMB (WannaCry), U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
 H017;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1014 – Rootkit;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
 H018;Złośliwe oprogramowanie;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;Z1
-H019;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U7 – Od dostawcy do terminali płatniczych (Target)
+H019;Złośliwe oprogramowanie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U7 – Od dostawcy do terminali płatniczych (Target), U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz
 H020;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
 H021;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;Z1
 H022;Złośliwe oprogramowanie;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
-H023;Złośliwe oprogramowanie;I (Wejście) · 6 – Utrwalenie (Persistence);;CWE-506: Embedded Malicious Code;Z1 – Zoo złośliwego oprogramowania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H023;Złośliwe oprogramowanie;I (Wejście) · 6 – Utrwalenie (Persistence);;CWE-506: Embedded Malicious Code;Z1 – Zoo złośliwego oprogramowania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem
 H024;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
 H025;Złośliwe oprogramowanie;I (Wejście) · 3 – Dostarczenie (Delivery);;;Z1
 H026;Złośliwe oprogramowanie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1027 – Obfuscated Files or Information;;L1
@@ -42,7 +42,7 @@ H039;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engine
 H040;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S2
 H041;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1656 – Impersonation;;A2 – Phishing krok po kroku
 H042;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;A2 – Phishing krok po kroku, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD)
-H043;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566.004 – Phishing: Spearphishing Voice;;S1, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H043;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566.004 – Phishing: Spearphishing Voice;;S1, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U14 – Abbott / ShinyHunters: telefon, który otworzył Entra, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA
 H044;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S1
 H045;Socjotechnika i oszustwa;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1557 – Adversary-in-the-Middle;;A2 – Phishing krok po kroku
 H046;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;S1
@@ -54,15 +54,15 @@ H051;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engine
 H052;Socjotechnika i oszustwa;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;S3
 H053;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S1
 H054;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1660 – Phishing (Mobile);;S1
-H055;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
+H055;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem
 H056;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ A2 – Phishing krok po kroku (najbliżej: symulacja phishingu)
-H057;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1583.001 – Acquire Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
+H057;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1583.001 – Acquire Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia, U15 – Magecart przez WebRTC: skimmer, którego monitoring nie widzi
 H058;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S3
 H059;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);;;S1
 H060;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1566 – Phishing;;S1
 H061;Socjotechnika i oszustwa;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1451 – SIM Card Swap;;S2
 H062;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1583.008 – Acquire Infrastructure: Malvertising;;S3
-H063;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195 – Supply Chain Compromise;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, G2 – Dostawcy i łańcuch dostaw, U4 – Atak na łańcuch dostaw (SolarWinds), U7 – Od dostawcy do terminali płatniczych (Target), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
+H063;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195 – Supply Chain Compromise;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, G2 – Dostawcy i łańcuch dostaw, U4 – Atak na łańcuch dostaw (SolarWinds), U7 – Od dostawcy do terminali płatniczych (Target), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya), U15 – Magecart przez WebRTC: skimmer, którego monitoring nie widzi, U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki, U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów
 H064;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-611: XXE;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: IDOR (niezabezpieczone odwołanie do obiektu))
 H065;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: RCE (zdalne wykonanie kodu))
 H066;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-352: CSRF;W2 – Kontrola dostępu w aplikacjach
@@ -74,7 +74,7 @@ H071;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploita
 H072;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-601: Open Redirect;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
 H073;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: dependency confusion (pomylenie zależności))
 H074;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
-H075;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-22: Path Traversal;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: Broken Access Control (nieprawidłowa kontrola dostępu))
+H075;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-22: Path Traversal;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
 H076;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-1021: Clickjacking (UI Layers);→ W2 – Kontrola dostępu w aplikacjach (najbliżej: CSRF (fałszowanie żądań między witrynami))
 H077;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: SSRF (fałszowanie żądań po stronie serwera))
 H078;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-444: HTTP Request Smuggling;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: SSRF (fałszowanie żądań po stronie serwera))
@@ -82,17 +82,17 @@ H079;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defe
 H080;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-120: Classic Buffer Overflow;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: podpisywanie kodu)
 H081;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-362: Race Condition;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: walidacja danych wejściowych)
 H082;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-98: PHP File Inclusion;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
-H083;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1055.001 – Process Injection: Dynamic-link Library Injection;;L2
+H083;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1055.001 – Process Injection: Dynamic-link Library Injection;;L2, U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H084;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;CWE-117: Log Injection;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
 H085;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1055 – Process Injection;;L2
-H086;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-78: OS Command Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
+H086;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-78: OS Command Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu
 H087;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-1427: LLM Prompt Injection;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
 H088;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);T1190 – Exploit Public-Facing Application;CWE-89: SQL Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, N1 – Model OSI: mapa, na której dzieje się atak, U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
 H089;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-79: XSS;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
-H090;Ataki na aplikacje i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;CWE-94: Code Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax), U10 – Robak ransomware przez lukę SMB (WannaCry)
+H090;Ataki na aplikacje i kod;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);;CWE-94: Code Injection;W1 – Ataki na aplikacje: zaufanie do danych użytkownika, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax), U10 – Robak ransomware przez lukę SMB (WannaCry), U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem, U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
 H091;Ataki na aplikacje i kod;I (Wejście) · 3 – Dostarczenie (Delivery);T1195.002 – Supply Chain Compromise: Compromise Software Supply Chain;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U4 – Atak na łańcuch dostaw (SolarWinds), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
 H092;Techniki ataku: sieć, hasła, fizyczne;;;;A6
-H093;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;A6
+H093;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;A6, U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia
 H094;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110 – Brute Force;CWE-307: Excessive Authentication Attempts;T1
 H095;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1498 – Network Denial of Service;CWE-400: Uncontrolled Resource Consumption;P1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
 H096;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
@@ -113,7 +113,7 @@ H110;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – 
 H111;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: Golden Ticket (złoty bilet))
 H112;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;P1
 H113;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS spoofing / cache poisoning (zatruwanie pamięci DNS))
-H114;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H114;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U14 – Abbott / ShinyHunters: telefon, który otworzył Entra, U15 – Magecart przez WebRTC: skimmer, którego monitoring nie widzi, U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi, U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu, U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu, U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
 H115;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;N1 – Model OSI: mapa, na której dzieje się atak
 H116;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A6
 H117;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);T1593.002 – Search Open Websites/Domains: Search Engines;;S3
@@ -129,12 +129,12 @@ H126;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 8 – Sterowanie (C
 H127;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;T2, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
 H128;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1040 – Network Sniffing;;N1 – Model OSI: mapa, na której dzieje się atak
 H129;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1584.001 – Compromise Infrastructure: Domains;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
-H130;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A2 – Phishing krok po kroku, I4 – Wejście bez poprawnego uwierzytelnienia
+H130;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A2 – Phishing krok po kroku, I4 – Wejście bez poprawnego uwierzytelnienia, U14 – Abbott / ShinyHunters: telefon, który otworzył Entra, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz, U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów
 H131;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);T1584.001 – Compromise Infrastructure: Domains;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS spoofing / cache poisoning (zatruwanie pamięci DNS))
 H132;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 9 – Pivot / przeskok (Pivoting);;;→ N1 – Model OSI: mapa, na której dzieje się atak (najbliżej: MAC flooding (zalewanie przełącznika))
-H133;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu
-H134;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.003 – Password Spraying;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
-H135;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H133;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu, U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu, U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
+H134;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.003 – Password Spraying;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu
+H135;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;A1 – Anatomia ataku: od rozpoznania do celu, A5 – Ransomware od wejścia do odzyskania, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi, U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu
 H136;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);T1595 – Active Scanning;;A1 – Anatomia ataku: od rozpoznania do celu, U3 – Od rozpoznania do RCE (Log4Shell)
 H137;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: eksfiltracja, wykradanie danych)
 H138;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N1 – Model OSI: mapa, na której dzieje się atak
@@ -147,18 +147,18 @@ H144;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 17 – 
 H145;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N1 – Model OSI: mapa, na której dzieje się atak
 H146;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1557.002 – Adversary-in-the-Middle: ARP Cache Poisoning;;N1 – Model OSI: mapa, na której dzieje się atak
 H147;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
-H148;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U4 – Atak na łańcuch dostaw (SolarWinds), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H148;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji, U4 – Atak na łańcuch dostaw (SolarWinds), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu
 H149;Podatności i ich obsługa;;;;X2 – Chmura i wirtualizacja
 H150;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
 H151;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
 H152;Podatności i ich obsługa;I (Wejście) · 2 – Uzbrojenie (Weaponization);;;V1
 H153;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;A1 – Anatomia ataku: od rozpoznania do celu, U1 – Kill chain ransomware (LockBit 3.0), U10 – Robak ransomware przez lukę SMB (WannaCry), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
-H154;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H154;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax), U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
 H155;Podatności i ich obsługa;;;;V1
 H156;Podatności i ich obsługa;;;;V1
 H157;Podatności i ich obsługa;;;;V1
 H158;Podatności i ich obsługa;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: CISA KEV (katalog luk wykorzystywanych w atakach))
-H159;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;V1 – Zarządzanie podatnościami: od katalogu słabości do zero-day, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H159;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;V1 – Zarządzanie podatnościami: od katalogu słabości do zero-day, U3 – Od rozpoznania do RCE (Log4Shell), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki, U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia, U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu, U27 – NemesIIS: luka w IIS, robak i ransomware w cztery dni
 H160;Podatności i ich obsługa;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;V1, U10 – Robak ransomware przez lukę SMB (WannaCry), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
 H161;Podatności i ich obsługa;;;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji
 H162;Podatności i ich obsługa;;;;V1, U8 – Niezałatane RCE i wyciek danych (Equifax), U10 – Robak ransomware przez lukę SMB (WannaCry)
@@ -174,14 +174,14 @@ H171;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – D
 H172;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;W2 – Kontrola dostępu w aplikacjach
 H173;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
 H174;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: kontrola dostępu)
-H175;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku
+H175;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów
 H176;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
 H177;Tożsamość i uwierzytelnianie;;;;T2
 H178;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
 H179;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T1
 H180;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: MAC (obowiązkowa kontrola dostępu))
 H181;Tożsamość i uwierzytelnianie;;;CWE-1392: Use of Default Credentials;T1, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
-H182;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;CWE-269: Improper Privilege Management;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U3 – Od rozpoznania do RCE (Log4Shell)
+H182;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;CWE-269: Improper Privilege Management;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, U1 – Kill chain ransomware (LockBit 3.0), U2 – Od phishingu do domeny (AD), U3 – Od rozpoznania do RCE (Log4Shell), U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia
 H183;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
 H184;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-1004: Cookie Without HttpOnly;W2 – Kontrola dostępu w aplikacjach
 H185;Tożsamość i uwierzytelnianie;;;;→ A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory (najbliżej: Kerberoasting)
@@ -197,16 +197,16 @@ H194;Tożsamość i uwierzytelnianie;;;;A3 – Od hasła do domeny: ataki na po�
 H195;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: IAM (zarządzanie tożsamością i dostępem))
 H196;Tożsamość i uwierzytelnianie;;;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory
 H197;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T1
-H198;Tożsamość i uwierzytelnianie;;;;I3 – API i tożsamość w chmurze
+H198;Tożsamość i uwierzytelnianie;;;;I3 – API i tożsamość w chmurze, U14 – Abbott / ShinyHunters: telefon, który otworzył Entra
 H199;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: potwierdzanie tożsamości)
 H200;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja
 H201;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;CWE-384: Session Fixation;I4 – Wejście bez poprawnego uwierzytelnienia
-H202;Tożsamość i uwierzytelnianie;;;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: OpenID Connect)
+H202;Tożsamość i uwierzytelnianie;;;;U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu
 H203;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
 H204;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
 H205;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM)
-H206;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja, I4 – Wejście bez poprawnego uwierzytelnienia
-H207;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H206;Tożsamość i uwierzytelnianie;;;;I2 – Uprawnienia: modele i ich pielęgnacja, I4 – Wejście bez poprawnego uwierzytelnienia, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz
+H207;Tożsamość i uwierzytelnianie;;;;A2 – Phishing krok po kroku, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U7 – Od dostawcy do terminali płatniczych (Target), U8 – Niezałatane RCE i wyciek danych (Equifax), U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U14 – Abbott / ShinyHunters: telefon, który otworzył Entra, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów
 H208;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
 H209;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: czynniki uwierzytelniania)
 H210;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;T2
@@ -216,7 +216,7 @@ H213;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w si
 H214;Tożsamość i uwierzytelnianie;;;;T2
 H215;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: zasada najmniejszych uprawnień)
 H216;Tożsamość i uwierzytelnianie;;;;I1 – Tożsamość od podstaw: kim jesteś i co ci wolno
-H217;Tożsamość i uwierzytelnianie;;;;I4 – Wejście bez poprawnego uwierzytelnienia
+H217;Tożsamość i uwierzytelnianie;;;;I4 – Wejście bez poprawnego uwierzytelnienia, U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD
 H218;Tożsamość i uwierzytelnianie;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;A2 – Phishing krok po kroku
 H219;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1558.002 – Silver Ticket (+ T1550.003 Pass the Ticket);;T2 – Active Directory od środka: bilety, przekaźniki, trwałość, U2 – Od phishingu do domeny (AD), U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
 H220;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I2 – Uprawnienia: modele i ich pielęgnacja (najbliżej: kontrola dostępu)
@@ -231,7 +231,7 @@ H228;Tożsamość i uwierzytelnianie;;;;T2
 H229;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
 H230;Tożsamość i uwierzytelnianie;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
 H231;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ I1 – Tożsamość od podstaw: kim jesteś i co ci wolno (najbliżej: MFA / 2FA (uwierzytelnianie wieloskładnikowe))
-H232;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), I4 – Wejście bez poprawnego uwierzytelnienia
+H232;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;A3 – Od hasła do domeny: ataki na poświadczenia i Active Directory, I1 – Tożsamość od podstaw: kim jesteś i co ci wolno, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U9 – Socjotechnika na help desk i tożsamość (Scattered Spider / MGM), I4 – Wejście bez poprawnego uwierzytelnienia, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi, U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu
 H233;Tożsamość i uwierzytelnianie;;;;F1 – Po co to wszystko: triada CIA i zabezpieczenia
 H234;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;W2 – Kontrola dostępu w aplikacjach
 H235;Tożsamość i uwierzytelnianie;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;I2 – Uprawnienia: modele i ich pielęgnacja
@@ -288,10 +288,10 @@ H285;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eska
 H286;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;O2 – Reagowanie na incydent: od wykrycia do wniosków
 H287;Infrastruktura i obrona;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
 H288;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 6 – Utrwalenie (Persistence);;;O6
-H289;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: etapy reagowania na incydent)
+H289;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;U14 – Abbott / ShinyHunters: telefon, który otworzył Entra
 H290;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;O6
 H291;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;O5
-H292;Infrastruktura i obrona;;;;→ O2 – Reagowanie na incydent: od wykrycia do wniosków (najbliżej: etapy reagowania na incydent)
+H292;Infrastruktura i obrona;I (Wejście) · 3 – Dostarczenie (Delivery);;;U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H293;Infrastruktura i obrona;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
 H294;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
 H295;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;P1
@@ -316,13 +316,13 @@ H313;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 4 – Socjotechnika
 H314;Infrastruktura i obrona;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
 H315;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;O5
 H316;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: SIEM (system zarządzania informacjami i zdarzeniami bezpieczeństwa))
-H317;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy, U7 – Od dostawcy do terminali płatniczych (Target)
-H318;Infrastruktura i obrona;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A1 – Anatomia ataku: od rozpoznania do celu, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
-H319;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: jump server, jump box (serwer przesiadkowy))
+H317;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy, U7 – Od dostawcy do terminali płatniczych (Target), U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
+H318;Infrastruktura i obrona;I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;A1 – Anatomia ataku: od rozpoznania do celu, U1 – Kill chain ransomware (LockBit 3.0), U4 – Atak na łańcuch dostaw (SolarWinds), U13 – Domyślne hasła IoT i botnet DDoS (Mirai), U19 – Operation Triangulation: iPhone przejęty bez jednego kliknięcia
+H319;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;N2 – Obrona sieci: segmentacja i strefy
 H320;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
 H321;Infrastruktura i obrona;przeciwdziała: II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);;;O5
 H322;Infrastruktura i obrona;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline)
-H323;Infrastruktura i obrona;II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);T1046 – Network Service Discovery;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U1 – Kill chain ransomware (LockBit 3.0), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax)
+H323;Infrastruktura i obrona;II (Rozprzestrzenianie w sieci) · 10 – Rozpoznanie wewnętrzne (Discovery);T1046 – Network Service Discovery;;O3 – Zarządzanie podatnościami: od skanu do weryfikacji, U1 – Kill chain ransomware (LockBit 3.0), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U8 – Niezałatane RCE i wyciek danych (Equifax), U20 – Snowflake: stare hasła bez MFA, 165 firm naraz
 H324;Infrastruktura i obrona;;;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: CVE)
 H325;Infrastruktura i obrona;III (Działania na celu) · 18 – Realizacja celu (Objectives);;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: źródła logów w dochodzeniu)
 H326;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
@@ -337,7 +337,7 @@ H334;Infrastruktura i obrona;;;;O6
 H335;Infrastruktura i obrona;;;;O4
 H336;Infrastruktura i obrona;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: IDS / IPS (system wykrywania / zapobiegania włamaniom))
 H337;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;U10 – Robak ransomware przez lukę SMB (WannaCry)
-H338;Infrastruktura i obrona;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: rozmieszczenie urządzeń i strefy bezpieczeństwa)
+H338;Infrastruktura i obrona;;;;U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu
 H339;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;O6
 H340;Infrastruktura i obrona;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;L1
 H341;Infrastruktura i obrona;;;;O1 – Dzień analityka SOC: od logu do eskalacji
@@ -370,7 +370,7 @@ H367;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania d
 H368;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
 H369;Aktorzy i rynek przestępczy;;;;K1
 H370;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: etapy reagowania na incydent)
-H371;Aktorzy i rynek przestępczy;;;;K1, U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H371;Aktorzy i rynek przestępczy;;;;K1, U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD, U23 – Midnight Blizzard: konto testowe bez MFA, skrzynki zarządu Microsoftu, U24 – Salt Typhoon: dwa lata w routerach operatorów, tuż przy podsłuchu
 H372;Aktorzy i rynek przestępczy;;;;K1
 H373;Aktorzy i rynek przestępczy;;;;K1
 H374;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: kopia zapasowa)
@@ -380,8 +380,8 @@ H377;Aktorzy i rynek przestępczy;;;;K1
 H378;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: etapy reagowania na incydent)
 H379;Aktorzy i rynek przestępczy;;;;K1
 H380;Aktorzy i rynek przestępczy;;;;→ A5 – Ransomware od wejścia do odzyskania (najbliżej: IAB (broker dostępu początkowego))
-H381;Aktorzy i rynek przestępczy;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1090.003 – Proxy: Multi-hop Proxy;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
-H382;Aktorzy i rynek przestępczy;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;A5 – Ransomware od wejścia do odzyskania, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P)
+H381;Aktorzy i rynek przestępczy;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1090.003 – Proxy: Multi-hop Proxy;;U14 – Abbott / ShinyHunters: telefon, który otworzył Entra
+H382;Aktorzy i rynek przestępczy;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;A5 – Ransomware od wejścia do odzyskania, U5 – Kill chain na infrastrukturę krytyczną (Colonial Pipeline), U6 – Od zero-daya SQL do masowego wycieku (MOVEit, CL0P), U14 – Abbott / ShinyHunters: telefon, który otworzył Entra, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U20 – Snowflake: stare hasła bez MFA, 165 firm naraz, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi
 H383;Aktorzy i rynek przestępczy;;;;→ A1 – Anatomia ataku: od rozpoznania do celu (najbliżej: cyber kill chain (łańcuch cyberataku))
 H384;Aktorzy i rynek przestępczy;;;;O5
 H385;Aktorzy i rynek przestępczy;;;;K1
@@ -416,7 +416,7 @@ H413;Prawo, standardy i instytucje;III (Działania na celu) · 17 – Oddziaływ
 H414;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
 H415;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: DPIA / PIA (ocena skutków dla ochrony danych))
 H416;Prawo, standardy i instytucje;;;;W1 – Ataki na aplikacje: zaufanie do danych użytkownika
-H417;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H417;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
 H418;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: dyrektywa NIS2)
 H419;Prawo, standardy i instytucje;;;;→ G2 – Dostawcy i łańcuch dostaw (najbliżej: C-SCRM (zarządzanie ryzykiem w łańcuchu dostaw))
 H420;Prawo, standardy i instytucje;;;;V1
@@ -431,14 +431,14 @@ H428;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce 
 H429;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: zgodność)
 H430;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: prawa osób w zakresie prywatności)
 H431;Prawo, standardy i instytucje;;;;G2 – Dostawcy i łańcuch dostaw
-H432;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
+H432;Prawo, standardy i instytucje;;;;D2 – Prywatność i RODO w praktyce
 H433;Prawo, standardy i instytucje;;;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
 H434;Prawo, standardy i instytucje;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
-H435;Prawo, standardy i instytucje;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: Krajowy System Cyberbezpieczeństwa)
+H435;Prawo, standardy i instytucje;;;;O2 – Reagowanie na incydent: od wykrycia do wniosków
 H436;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: AI w operacjach bezpieczeństwa)
 H437;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
 H438;AI w cyberbezpieczeństwie;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: manipulacja modelem i zatruwanie danych)
-H439;AI w cyberbezpieczeństwie;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S3
+H439;AI w cyberbezpieczeństwie;I (Wejście) · 4 – Socjotechnika (Social Engineering);;;S3, U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD
 H440;AI w cyberbezpieczeństwie;;;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: shadow AI)
 H441;AI w cyberbezpieczeństwie;;;;X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6)
 H442;AI w cyberbezpieczeństwie;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ X1 – AI w cyberbezpieczeństwie (nowy cel V8 2.6) (najbliżej: shadow AI)
@@ -461,7 +461,7 @@ H458;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
 H459;Aplikacje, wirtualizacja i kod;;;;→ X2 – Chmura i wirtualizacja (najbliżej: IaaS (infrastruktura jako usługa))
 H460;Aplikacje, wirtualizacja i kod;;;;X2 – Chmura i wirtualizacja
 H461;Aplikacje, wirtualizacja i kod;I (Wejście) · 3 – Dostarczenie (Delivery);;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: WAF (zapora aplikacji webowych))
-H462;Aplikacje, wirtualizacja i kod;;;;I3 – API i tożsamość w chmurze
+H462;Aplikacje, wirtualizacja i kod;;;;I3 – API i tożsamość w chmurze, U14 – Abbott / ShinyHunters: telefon, który otworzył Entra
 H463;Aplikacje, wirtualizacja i kod;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);;;→ X2 – Chmura i wirtualizacja (najbliżej: błędna konfiguracja)
 H464;Aplikacje, wirtualizacja i kod;;;;→ W1 – Ataki na aplikacje: zaufanie do danych użytkownika (najbliżej: command injection (wstrzyknięcie poleceń systemowych))
 H465;Aplikacje, wirtualizacja i kod;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;→ W3 – Bezpieczny kod i łańcuch dostaw oprogramowania (najbliżej: DAST (dynamiczne testowanie bezpieczeństwa))
@@ -500,7 +500,7 @@ H497;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na cel
 H498;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: bezpieczne protokoły i porty)
 H499;Urządzenia, sieci i telekomunikacja;;;;U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
 H500;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
-H501;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: segmentacja sieci)
+H501;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H502;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
 H503;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy, U7 – Od dostawcy do terminali płatniczych (Target)
 H504;Urządzenia, sieci i telekomunikacja;;;;N1 – Model OSI: mapa, na której dzieje się atak
@@ -510,9 +510,9 @@ H507;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność:
 H508;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: mikrosegmentacja)
 H509;Urządzenia, sieci i telekomunikacja;;;;X2 – Chmura i wirtualizacja
 H510;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
-H511;Urządzenia, sieci i telekomunikacja;;;;U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon)
+H511;Urządzenia, sieci i telekomunikacja;;;;U12 – Włamanie bez malware: życie z ziemi (Volt Typhoon), U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H512;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
-H513;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: bezpieczne protokoły i porty)
+H513;Urządzenia, sieci i telekomunikacja;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H514;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: IPsec)
 H515;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ N4 – Bezpieczna łączność: od Wi-Fi do VPN (najbliżej: zabezpieczenia Wi-Fi WPA3)
 H516;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS / NTP / ICMP amplification (wzmocniony DDoS))
@@ -527,7 +527,7 @@ H524;Urządzenia, sieci i telekomunikacja;;;;→ N4 – Bezpieczna łączność:
 H525;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: VLAN (wirtualna sieć lokalna))
 H526;Urządzenia, sieci i telekomunikacja;przeciwdziała: I (Wejście) · 8 – Sterowanie (C2) (Command & Control);;;N3 – DNS: książka telefoniczna internetu i jej nadużycia, U13 – Domyślne hasła IoT i botnet DDoS (Mirai)
 H527;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
-H528;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: typosquatting (domeny z literówką))
+H528;Urządzenia, sieci i telekomunikacja;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);;;U17 – Stuxnet: robak, który przez pendrive'a zniszczył wirówki
 H529;Urządzenia, sieci i telekomunikacja;przeciwdziała: II (Rozprzestrzenianie w sieci) · 14 – Ruch boczny (Lateral Movement);;;N2 – Obrona sieci: segmentacja i strefy
 H530;Urządzenia, sieci i telekomunikacja;;;;N3 – DNS: książka telefoniczna internetu i jej nadużycia
 H531;Urządzenia, sieci i telekomunikacja;;;;→ N3 – DNS: książka telefoniczna internetu i jej nadużycia (najbliżej: DNS (system nazw domenowych))
@@ -542,7 +542,7 @@ H539;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na cel
 H540;Urządzenia, sieci i telekomunikacja;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
 H541;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
 H542;Urządzenia, sieci i telekomunikacja;;;;→ N2 – Obrona sieci: segmentacja i strefy (najbliżej: Zero Trust (architektura zerowego zaufania))
-H543;Urządzenia, sieci i telekomunikacja;;;;A5 – Ransomware od wejścia do odzyskania
+H543;Urządzenia, sieci i telekomunikacja;;;;A5 – Ransomware od wejścia do odzyskania, U22 – Change Healthcare: jeden portal bez MFA, pół systemu zdrowia stoi
 H544;Prywatność i kryptografia;;;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
 H545;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis (najbliżej: AES)
 H546;Prywatność i kryptografia;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);;;→ D2 – Prywatność i RODO w praktyce (najbliżej: naruszenie ochrony danych, wyciek)
@@ -580,7 +580,7 @@ H577;Prywatność i kryptografia;;;;→ C1 – Kryptografia w trzech krokach: sz
 H578;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ C2 – PKI i certyfikaty: komu ufać w internecie (najbliżej: HTTPS/TLS)
 H579;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;D1 – Ochrona danych: od klasyfikacji do usunięcia
 H580;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;C1 – Kryptografia w trzech krokach: szyfrowanie, skrót, podpis
-H581;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;CWE-494: Download of Code Without Integrity Check;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H581;Prywatność i kryptografia;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;CWE-494: Download of Code Without Integrity Check;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem
 H582;Prywatność i kryptografia;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: FDE (pełne szyfrowanie dysku))
 H583;Prywatność i kryptografia;;;;→ D1 – Ochrona danych: od klasyfikacji do usunięcia (najbliżej: retencja danych)
 H584;Prywatność i kryptografia;;;;C2 – PKI i certyfikaty: komu ufać w internecie
@@ -673,7 +673,7 @@ H670;Architektura, procesy i dobre praktyki;;;;→ R1 – Odporność i ciągło
 H671;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: AUP (zasady dopuszczalnego użytkowania))
 H672;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
 H673;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 3 – Dostarczenie (Delivery);;;→ R1 – Odporność i ciągłość działania (najbliżej: hot / warm / cold site (ośrodek zapasowy))
-H674;Architektura, procesy i dobre praktyki;;;CWE-1395: Vulnerable Third-Party Component;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania
+H674;Architektura, procesy i dobre praktyki;;;CWE-1395: Vulnerable Third-Party Component;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U21 – XZ Utils: backdoor wszczepiony cierpliwością, nie exploitem
 H675;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: polityka, standard, procedura, wytyczne)
 H676;Architektura, procesy i dobre praktyki;;;;F2 – Ryzyko w pigułce: od zagrożenia do decyzji
 H677;Architektura, procesy i dobre praktyki;przeciwdziała: I (Wejście) · 4 – Socjotechnika (Social Engineering);;;G1 – Dokumenty i zgodność: od polityki do audytu
@@ -705,7 +705,7 @@ H702;Architektura, procesy i dobre praktyki;;;;→ G1 – Dokumenty i zgodność
 H703;Architektura, procesy i dobre praktyki;;;;G1 – Dokumenty i zgodność: od polityki do audytu
 H704;Branża, edukacja i wydarzenia;;;;G1 – Dokumenty i zgodność: od polityki do audytu
 H705;Branża, edukacja i wydarzenia;;;;→ O1 – Dzień analityka SOC: od logu do eskalacji (najbliżej: zdarzenie / incydent bezpieczeństwa)
-H706;Branża, edukacja i wydarzenia;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu
+H706;Branża, edukacja i wydarzenia;I (Wejście) · 1 – Rozpoznanie (Reconnaissance);;;A1 – Anatomia ataku: od rozpoznania do celu, U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA
 H707;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
 H708;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
 H709;Branża, edukacja i wydarzenia;;;;→ G1 – Dokumenty i zgodność: od polityki do audytu (najbliżej: audyt bezpieczeństwa)
@@ -724,9 +724,9 @@ H721;Aplikacje, wirtualizacja i kod;przeciwdziała: I (Wejście) · 5 – Wykorz
 H722;Ataki na aplikacje i kod;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ W2 – Kontrola dostępu w aplikacjach (najbliżej: flagi ochronne ciasteczek)
 H723;Złośliwe oprogramowanie;III (Działania na celu) · 17 – Oddziaływanie / szkoda (Impact);T1485 – Data Destruction;;U11 – Fałszywy ransomware, prawdziwy wiper (NotPetya)
 H724;Podatności i ich obsługa;przeciwdziała: I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;;→ O3 – Zarządzanie podatnościami: od skanu do weryfikacji (najbliżej: poprawka, łatka)
-H725;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-287, CWE-288;I4 – Wejście bez poprawnego uwierzytelnienia
+H725;Ataki na aplikacje i kod;I (Wejście) · 5 – Wykorzystanie luki (Exploitation);;CWE-287, CWE-288;I4 – Wejście bez poprawnego uwierzytelnienia, U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu
 H726;Ataki na aplikacje i kod;I (Wejście) · 7 – Omijanie zabezpieczeń (Defense Evasion);T1574.002 – Hijack Execution Flow: DLL Side-Loading;;→ L2 – Kod w cudzym procesie: wstrzykiwanie i porywanie DLL (najbliżej: DLL hijacking (porwanie biblioteki DLL))
-H727;Ataki na aplikacje i kod;I (Wejście) · 6 – Utrwalenie (Persistence);T1505.003 – Web Shell;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
+H727;Ataki na aplikacje i kod;I (Wejście) · 6 – Utrwalenie (Persistence);T1505.003 – Web Shell;;U26 – Ivanti Connect Secure: dwa zero-daye w bramce VPN, web shell na brzegu
 H728;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1053.005 – Scheduled Task;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
 H729;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1547.001 – Registry Run Keys / Startup Folder;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
 H730;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 6 – Utrwalenie (Persistence);T1543.003 – Windows Service;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: backdoor (tylna furtka))
@@ -738,7 +738,7 @@ H735;Złośliwe oprogramowanie;I (Wejście) · 2 – Uzbrojenie (Weaponization);
 H736;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 12 – Wykonanie kodu (Execution);T1047 – Windows Management Instrumentation;;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: lateral movement (ruch boczny, pivot))
 H737;Socjotechnika i oszustwa;I (Wejście) · 3 – Dostarczenie (Delivery);T1204.002 – User Execution: Malicious File (+ T1137 Office App Startup);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: fałszywy załącznik)
 H738;Techniki ataku: sieć, hasła, fizyczne;III (Działania na celu) · 16 – Eksfiltracja (Exfiltration);T1048.003 – Exfiltration Over Unencrypted Non-C2 Protocol (+ T1071.004 DNS);;→ U1 – Kill chain ransomware (LockBit 3.0) (najbliżej: eksfiltracja, wykradanie danych)
-H739;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);T1134.001 – Access Token Manipulation: Token Impersonation/Theft;;→ T2 – Active Directory od środka: bilety, przekaźniki, trwałość (najbliżej: token)
+H739;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 11 – Eskalacja uprawnień (Privilege Escalation);T1134.001 – Access Token Manipulation: Token Impersonation/Theft;;U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA, U25 – Okta: pliki HAR z systemu wsparcia i porwane sesje klientów
 H740;Tożsamość i uwierzytelnianie;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1003.006 – OS Credential Dumping: DCSync;;→ U2 – Od phishingu do domeny (AD) (najbliżej: Golden Ticket (złoty bilet))
 H741;Techniki ataku: sieć, hasła, fizyczne;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1110.002 – Password Cracking;;T1
 H742;Techniki ataku: sieć, hasła, fizyczne;I (Wejście) · 3 – Dostarczenie (Delivery);T1557 – Adversary-in-the-Middle;;N4 – Bezpieczna łączność: od Wi-Fi do VPN
@@ -753,3 +753,9 @@ H750;Prywatność i kryptografia;;;;C3 – Migracja kryptograficzna: od słabych
 H751;Prywatność i kryptografia;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
 H752;Architektura, procesy i dobre praktyki;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
 H753;Architektura, procesy i dobre praktyki;;;;C3 – Migracja kryptograficzna: od słabych szyfrów po postkwantową — i dalej
+H754;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1204.002 – User Execution: Malicious File;;S3 – Socjotechnika bez e-maila: fizycznie i przez strony, U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD
+H755;Ataki na aplikacje i kod;III (Działania na celu) · 15 – Zbieranie danych (Collection);T1056.003 – Input Capture: Web Portal Capture;CWE-829 (dołączenie funkcji z niezaufanego źródła);W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U15 – Magecart przez WebRTC: skimmer, którego monitoring nie widzi
+H756;Ataki na aplikacje i kod;II (Rozprzestrzenianie w sieci) · 13 – Dostęp do danych logowania – poświadczeń (Credential Access);T1552 – Unsecured Credentials;CWE-522 (niedostatecznie chronione poświadczenia);W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U16 – Contagious Interview / Binance: rozmowa o pracę za 6,3 mld USD
+H757;Złośliwe oprogramowanie;I (Wejście) · 6 – Utrwalenie (Persistence);T1542.003 – Pre-OS Boot: Bootkit;;A4 – Złośliwe oprogramowanie: rodzina i łańcuch infekcji
+H758;Aplikacje, wirtualizacja i kod;przeciwdziała: III (Działania na celu) · 15 – Zbieranie danych (Collection);;;W3 – Bezpieczny kod i łańcuch dostaw oprogramowania, U15 – Magecart przez WebRTC: skimmer, którego monitoring nie widzi
+H759;Socjotechnika i oszustwa;I (Wejście) · 4 – Socjotechnika (Social Engineering);T1621 – Multi-Factor Authentication Request Generation;;U18 – Lapsus$: telefon do helpdesku i zmęczenie MFA

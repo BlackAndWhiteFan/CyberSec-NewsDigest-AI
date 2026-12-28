@@ -75,6 +75,13 @@ Zmienione pliki: `src/summary_quality.py`, `src/event_grouping.py`,
 `.github/workflows/daily-digest.yml`, `docs/karton.html`,
 `README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
 
+**Dopisek 28.12.2026 (krok K5: nowy mirror do Prasówki):** mirror
+językowy i mirror pojęciowy z pliku-matki v118 (2026-12-28). Sześć nowych
+haseł: H754 fałszywa rekrutacja (Contagious Interview), H755 web skimming
+(Magecart), H756 kradzież sekretów z CI/CD, H757 bootkit, H758 SRI / CSP,
+H759 zmęczenie MFA. Mirror pojęciowy dostaje też nowe miejsca haseł
+w ciągach (m.in. path traversal i UODO). Kod bez zmian.
+
 ## v68 · Swojskie sprawy --- 18.12.2026
 
 **Polskie incydenty i firmy dostają punkty; angielskie „hack”,
@@ -3370,6 +3377,14 @@ story of the same firm; a sentence without its subject is corrected.**
   minutes instead of 20 (two branch runs were cancelled on 18 Dec).
 - **Karton Prasówki** refreshed to v69. **Tests**: `src/test_v69.py`; 602
   in total.
+
+**Addendum 2026-12-28 (step K5: new mirror for the digest):** language
+and concept mirrors from mother workbook v118 (2026-12-28). Six new
+entries: H754 fake job offer (Contagious Interview), H755 web skimming
+(Magecart), H756 CI/CD secrets theft, H757 bootkit, H758 SRI / CSP, H759
+MFA fatigue. The concept mirror also gets the new route positions (incl.
+path traversal and UODO). No code change.
+
 
 ## v68 · Home affairs --- 2026-12-18
 

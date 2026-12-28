@@ -1,4 +1,4 @@
-﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v111 · 2026-12-08 · CC BY-NC-ND 4.0 · © Jan Wolski.
+﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v118 · 2026-12-28 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;termin_en;forma;nawias;regula;unikaj
 H001;adware;adware;;;
 H002;bloatware;bloatware;;;
@@ -753,6 +753,12 @@ H750;lattice-based cryptography;kryptografia kratowa;;;
 H751;hybrid (PQC) scheme;schemat hybrydowy;;;
 H752;cryptographic agility (crypto-agility);zwinność kryptograficzna;;;
 H753;algorithm deprecation and migration;wycofywanie słabych algorytmów;;;
+H754;fake job offer / Contagious Interview;fałszywa rekrutacja;;;
+H755;web skimming / Magecart / formjacking;web skimming;;;
+H756;CI/CD secrets theft;kradzież sekretów z CI/CD;;;
+H757;bootkit;bootkit;;;
+H758;Subresource Integrity (SRI) / Content Security Policy (CSP);SRI / CSP;;;
+H759;MFA fatigue / push bombing;zmęczenie MFA;;;
 DOP-18;write blocker;bloker zapisu;;;
 DOP-19;dwell time / mean time to detect;czas przebywania / MTTD;;;
 DOP-20;beaconing;sygnalizowanie C2;;;

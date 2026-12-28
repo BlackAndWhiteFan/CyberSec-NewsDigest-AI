@@ -1,0 +1,220 @@
+[
+  {
+    "period": "2026-W52",
+    "kind": "week",
+    "rank": 1,
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "summary": "Sąd w Rotterdamie oskarżył 24-letniego hakera Pepijna van der Stapa z grupy ShinyHunters o wynajęcie zabójców w celu zabicia badacza bezpieczeństwa z Google, Austina Larsena, oraz byłego członka grupy, Adela E. Prokuratura podała, że van der Stap obiecał zapłatę i przekazał zamawiającemu informacje o ofiarach, używając pseudonimu „Alex”.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-22",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "source": "thehackernews.com",
+        "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+        "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+      },
+      {
+        "date": "2026-12-22",
+        "source": "therecord.media",
+        "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+        "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+      },
+      {
+        "date": "2026-12-22",
+        "source": "krebsonsecurity.com",
+        "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      }
+    ],
+    "terms": []
+  },
+  {
+    "period": "2026-W52",
+    "kind": "week",
+    "rank": 2,
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "summary": "Apple naprawiło lukę zero-day CVE-2026-145459 w MobileBackup, wykorzystywaną w atakach na wybrane osoby. Luka umożliwiała RCE przy przetwarzaniu złośliwej bazy SQLite i była aktywnie eksploatowana przed wydaniem łatki w wersji iOS 27.3.1. Luka jest w katalogu CISA KEV.",
+    "story_model": "Mistral ministral-14b-2512",
+    "articles": 3,
+    "sources": 3,
+    "first_date": "2026-12-22",
+    "kev": [
+      "CVE-2026-145459"
+    ],
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "source": "thehackernews.com",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      },
+      {
+        "date": "2026-12-23",
+        "source": "bleepingcomputer.com",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-23",
+        "source": "securityweek.com",
+        "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+        "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H159",
+      "H164"
+    ]
+  },
+  {
+    "period": "2026-W52",
+    "kind": "week",
+    "rank": 3,
+    "title": "Tauron informuje klientów o incydencie / wycieku",
+    "link": "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/",
+    "summary": "Tauron poinformował klientów o incydencie, w którym doszło do nieuprawnionego dostępu do danych osobowych. Firma nie podała szczegółów technicznych ani harmonogramu naprawy.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 2,
+    "first_date": "2026-12-21",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "source": "cyberdefence24.pl",
+        "title": "Służby są w Orlenie i Tauronie. Wiceminister cyfryzacji: nie siejmy paniki",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki"
+      },
+      {
+        "date": "2026-12-21",
+        "source": "cyberdefence24.pl",
+        "title": "Orlen padł ofiarą ataku ransomware. Gawkowski potwierdza",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-padl-ofiara-ataku-ransomware-gawkowski-potwierdza"
+      },
+      {
+        "date": "2026-12-24",
+        "source": "sekurak.pl",
+        "title": "Tauron informuje klientów o incydencie / wycieku",
+        "link": "https://sekurak.pl/tauron-informuje-klientow-o-incydencie-wycieku/"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H372",
+      "H386"
+    ]
+  },
+  {
+    "period": "2026-W52",
+    "kind": "week",
+    "rank": 4,
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "summary": "CISA dodała do katalogu KEV dwie luki wysokiego ryzyka we wtyczce Acronis Backup dla cPanel i WHM przed wersją 1.9.3.1039, które są aktywnie wykorzystywane i umożliwiają podwyższenie uprawnień lokalnych. Łatka została wydana w wersji 1.9.3 HF5, a klienci korzystający z wersji 1.9.4 powinni przejść na wersję 1.9.3.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 2,
+    "first_date": "2026-12-21",
+    "kev": [
+      "CVE-2026-152070"
+    ],
+    "cves": [
+      "CVE-2026-152070"
+    ],
+    "links": [
+      "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-21",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      },
+      {
+        "date": "2026-12-21",
+        "source": "securityweek.com",
+        "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+        "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+      },
+      {
+        "date": "2026-12-21",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+      }
+    ],
+    "terms": [
+      "H153",
+      "H166",
+      "H182",
+      "H284"
+    ]
+  },
+  {
+    "period": "2026-W52",
+    "kind": "week",
+    "rank": 5,
+    "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+    "summary": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w atakach, a poprawka nadal nie jest dostępna.",
+    "story_model": "",
+    "articles": 3,
+    "sources": 2,
+    "first_date": "2026-12-22",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+      },
+      {
+        "date": "2026-12-22",
+        "source": "stepsecurity.io",
+        "title": "Przejęte konta dwóch inżynierów Redis posłużyły do ataku na repozytoria",
+        "link": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline"
+      },
+      {
+        "date": "2026-12-25",
+        "source": "thehackernews.com",
+        "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+        "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+      }
+    ],
+    "terms": [
+      "H049",
+      "H207",
+      "H725"
+    ]
+  }
+]

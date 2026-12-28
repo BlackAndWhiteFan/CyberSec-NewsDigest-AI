@@ -7298,5 +7298,301 @@
     ],
     "terms": [],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Zhakowano strony polskich parafii. Dostawca usług uspokaja",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-strony-polskich-parafii-dostawca-uslug-uspokaja",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": true,
+    "summary": "Zhakowano strony internetowe kilku polskich parafii, co potwierdził dostawca usług hostingowych Tech Studio. Atak dotyczył jedynie publicznie dostępnych treści i nie doprowadził do wycieku poufnych danych parafian.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Giełda Coinbase zhakowana. Kryptowaluty skradziono w Boże Narodzenie",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gielda-coinbase-zhakowana-skradziono-kryptowaluty-w-boze-narodzenie",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "W dniu Bożego Narodzenia sprawcy wykorzystali lukę w platformie Coinbase, co pozwoliło na kradzież korporacyjnych środków kryptowalutowych o wartości ok. 80 mln USD. Luka została usunięta tego samego dnia, a Coinbase potwierdziło, że incydent nie wpływa na środki klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W dniu Bożego Narodzenia sprawcy wykorzystali lukę w platformie Coinbase, co pozwoliło na kradzież korporacyjnych środków kryptowalutowych o wartości ok. 80 mln USD. Luka została usunięta w tym samym dniu, a Coinbase potwierdziło, że incydent nie wpływa na środki klientów.",
+        "after": "W dniu Bożego Narodzenia sprawcy wykorzystali lukę w platformie Coinbase, co pozwoliło na kradzież korporacyjnych środków kryptowalutowych o wartości ok. 80 mln USD. Luka została usunięta tego samego dnia, a Coinbase potwierdziło, że incydent nie wpływa na środki klientów.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Badacz odkrył lukę 0-day w iOS, która pozwala na ucieczkę z sandboxa",
+    "link": "https://github.com/lostfnm/hotd0g",
+    "source": "github.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze odkryli podatność typu sandbox escape o nazwie Hotd0g dla iOS 15.0-27.3 (RC), która umożliwia odczyt i zapis plików systemowych poza sandboxem. Jest to luka zero-day i nie ma jeszcze dostępnej łatki.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze odkryli sandbox escape o nazwie Hotd0g dla iOS 15.0-27.3 (RC), które umożliwia odczyt i zapis plików systemowych poza sandboxem. Luka jest zero-day i nie ma jeszcze dostępnej łatki.",
+        "after": "Badacze odkryli podatność typu sandbox escape o nazwie Hotd0g dla iOS 15.0-27.3 (RC), która umożliwia odczyt i zapis plików systemowych poza sandboxem. Jest to luka zero-day i nie ma jeszcze dostępnej łatki.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H159",
+      "H164",
+      "H473"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Luka we wtyczce 1Password mogła doporowadzić do wyciek danych",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "source": "terra.security",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Badacze wykazali, że wtyczka 1Password ujawnia imiona, adresy e-mail i cztery cyfry kart na każdej odwiedzanej stronie przy odblokowanym sejfie. Poprawki zostały wydane w wersjach 8.12.48.25 (karty) i 8.12.50.20 (imiona), a dalsze wycieki e-mailów można ograniczyć, wyłączając odpowiednią opcję w ustawieniach.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze wykazali, że wtyczka 1Password wycieka imiona, adresy e-mail i cztery cyfry kart na każdej odwiedzanej stronie przy odblokowanym sejfie. Poprawki zostały wydane w wersjach 8.12.48.25 (karty) i 8.12.50.20 (imiona), a dalsze wycieki e-mailów można ograniczyć wyłączając odpowiednią opcję w ustawieniach.",
+        "after": "Badacze wykazali, że wtyczka 1Password ujawnia imiona, adresy e-mail i cztery cyfry kart na każdej odwiedzanej stronie przy odblokowanym sejfie. Poprawki zostały wydane w wersjach 8.12.48.25 (karty) i 8.12.50.20 (imiona), a dalsze wycieki e-mailów można ograniczyć, wyłączając odpowiednią opcję w ustawieniach.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Luka w serwerze CrushFTP wspomaga dystrybucję ransomware'u INC",
+    "link": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+    "source": "thedfirreport.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Grupa wykorzystała lukę CVE-2025-54309 w publicznie dostępnym serwerze CrushFTP, aby w wyniku błędu typu race condition utworzyć konto administracyjne i rozprzestrzenić ransomware INC. Luka znajduje się w katalogu CISA KEV. Atakujący zainstalowali złośliwe narzędzia RMM SimpleHelp, AnyDesk oraz narzędzia do kradzieży poświadczeń.",
+    "cves": [
+      "CVE-2025-54309"
+    ],
+    "kev": [
+      "CVE-2025-54309"
+    ],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa wykorzystała lukę CVE-2025-54309 w publicznie dostępnym serwerze CrushFTP, aby w wyniku wyścigu warunków utworzyć konto administracyjne i rozprzestrzenić ransomware INC. Luka jest w katalogu CISA KEV. Atakujący zainstalowali złośliwy RMM SimpleHelp, AnyDesk i narzędzia do kradzieży poświadczeń.",
+        "after": "Grupa wykorzystała lukę CVE-2025-54309 w publicznie dostępnym serwerze CrushFTP, aby w wyniku błędu typu race condition utworzyć konto administracyjne i rozprzestrzenić ransomware INC. Luka znajduje się w katalogu CISA KEV. Atakujący zainstalowali złośliwe narzędzia RMM SimpleHelp, AnyDesk oraz narzędzia do kradzieży poświadczeń.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H015",
+      "H081",
+      "H150",
+      "H154",
+      "H358"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Ktoś wrzucił backdoora do jednego z pakietów w Debianie (pakiet: anacron). Na szczęście zaktualizowany pakiet wylądował tylko w testowych wersjach dystrybucji.",
+    "link": "https://sekurak.pl/ktos-wrzucil-backdoora-do-jednego-z-pakietow-w-debianie-pakiet-anacron-na-szczescie-zaktualizowany-pakiet-wyladowal-tylko-w-testowych-wersjach-dystrybucji/",
+    "source": "sekurak.pl",
+    "categories": [
+      "threats"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+        "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "W pakiecie anacron Debiana w wersjach 2.3-46-53 wykryto backdoora umożliwiającego podwyższenie uprawnień do root. Backdoor nie trafił do stabilnej dystrybucji, a jedynie do wersji testowych, więc nie został rozpowszechniony w produkcyjnych systemach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H023",
+      "H182",
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": true,
+    "summary": "Urząd Miasta Krakowa poinformował o cyberataku, w wyniku którego usługi mKraków, parkowania, biletów i KKR3+ są niedostępne. Zespół kryzysowy pracuje nad przywróceniem usług, a dotychczas nie wykryto ani szyfrowania danych, ani ich masowego usuwania.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Urząd Miasta Krakowa poinformował o cyberataku, w wyniku którego usługi mKraków, parkowania, biletu i KKR3+ są niedostępne. Zespół kryzysowy pracuje nad przywróceniem usług, a dotychczas nie wykryto zaszyfrowania ani masowego usunięcia danych.",
+        "after": "Urząd Miasta Krakowa poinformował o cyberataku, w wyniku którego usługi mKraków, parkowania, biletów i KKR3+ są niedostępne. Zespół kryzysowy pracuje nad przywróceniem usług, a dotychczas nie wykryto ani szyfrowania danych, ani ich masowego usuwania.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Zhakowali Rosjanom choinkę. Ukraińskie drzewko w centrum Petersburga",
+    "link": "https://cyberdefence24.pl/armia-i-sluzby/wojna-w-ukrainie/zhakowali-rosjanom-choinke-ukrainskie-drzewko-w-centrum-petersburga",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Choinka w centrum Petersburga została włamana i wyświetliła niebiesko-żółtą flagę Ukrainy zamiast planowanego symbolu jedności Rosji. Incydent nie wpłynął na infrastrukturę krytyczną i nie wymaga działań technicznych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Choinka w centrum Petersburga została zhakowana i wyświetliła niebiesko-żółtą flagę Ukrainy zamiast planowanego symbolu jedności Rosji. Incydent nie wpłynął na infrastrukturę krytyczną i nie wymaga działań technicznych.",
+        "after": "Choinka w centrum Petersburga została włamana i wyświetliła niebiesko-żółtą flagę Ukrainy zamiast planowanego symbolu jedności Rosji. Incydent nie wpłynął na infrastrukturę krytyczną i nie wymaga działań technicznych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Pokazali pełne, bezprzewodowe przejęcie iPhone (przez AirDrop).",
+    "link": "https://sekurak.pl/pokazali-pelne-bezprzewodowe-przejecie-iphone-przez-airdrop/",
+    "source": "sekurak.pl",
+    "categories": [
+      "vulnerabilities"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+        "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Badacze z Calif wykazali, że luka w bibliotece kryptograficznej (boringssl) umożliwiła bezprzewodowe podszycie się pod właściciela iPhone’a w AirDrop i zdalne wykonanie kodu w jądrze iOS. Luka, oznaczona jako CVE-2026-114015, jest już załatana w iOS 27.3.1 oraz iOS 18.7.13.",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Vodafone potwierdził wyciek danych dotyczących mniej niż 25 000 brytyjskich klientów, w tym informacji osobistych oraz częściowych danych kart płatniczych, ale bez PIN-ów i haseł. Dostęp do nich uzyskała nieuprawniona strona trzecia 22 grudnia 2026 roku. Firma natychmiast wyłączyła zainfekowane systemy i powiadomiła zarówno klientów, jak i organy regulacyjne.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Vodafone potwierdziło wyciek danych mniej niż 25 000 brytyjskich klientów, w tym informacje osobiste i częściowe dane kart płatniczych, ale bez PIN-ów i haseł. Dostęp uzyskała nieautoryzowana strona trzecia 22 grudnia 2026, a firma od razu wyłączyła zainfekowane systemy i powiadomiła klientów oraz regulatorów.",
+        "after": "Vodafone potwierdził wyciek danych dotyczących mniej niż 25 000 brytyjskich klientów, w tym informacji osobistych oraz częściowych danych kart płatniczych, ale bez PIN-ów i haseł. Dostęp do nich uzyskała nieuprawniona strona trzecia 22 grudnia 2026 roku. Firma natychmiast wyłączyła zainfekowane systemy i powiadomiła zarówno klientów, jak i organy regulacyjne.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

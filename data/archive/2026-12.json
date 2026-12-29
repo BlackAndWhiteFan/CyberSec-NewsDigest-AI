@@ -7594,5 +7594,361 @@
       "H411"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Red Hat Investigating Ansible Galaxy Hack",
+    "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+        "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Red Hat bada incydent bezpieczeństwa w Ansible Galaxy, oficjalnym rejestrze kodu Ansible, w którym wykryto wykorzystanie luki zero-day pozwalającej na uruchomienie kodu przy przetwarzaniu nowo wgranych kolekcji. Lava zidentyfikowała w logach 31 tokenów API Galaxy, 62 tokeny użytkowników GitHuba, hasło do bazy danych i klucz AWS, co umożliwia potencjalne wprowadzenie złośliwych aktualizacji do dowolnej kolekcji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Red Hat bada incydent bezpieczeństwa w Ansible Galaxy, oficjalnym rejestrze kodu Ansible, w którym wykryto wykorzystanie luki zero-day pozwalającej na uruchomienie kodu przy przetwarzaniu nowo wgranych kolekcji. Lava zidentyfikowało w logach 31 tokenów API Galaxy, 62 tokeny użytkowników GitHub, hasło do bazy danych i klucz AWS, co umożliwia potencjalne wprowadzenie złośliwych aktualizacji do dowolnej kolekcji.",
+        "after": "Red Hat bada incydent bezpieczeństwa w Ansible Galaxy, oficjalnym rejestrze kodu Ansible, w którym wykryto wykorzystanie luki zero-day pozwalającej na uruchomienie kodu przy przetwarzaniu nowo wgranych kolekcji. Lava zidentyfikowała w logach 31 tokenów API Galaxy, 62 tokeny użytkowników GitHuba, hasło do bazy danych i klucz AWS, co umożliwia potencjalne wprowadzenie złośliwych aktualizacji do dowolnej kolekcji.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H159",
+      "H462"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Cyberatak na Mistral AI. Zagrożone dane użytkowników",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-mistral-ai-zagrozone-dane-uzytkownikow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+        "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+        "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Mistral AI poinformowało, że nieuprawniony podmiot uzyskał dostęp do kilku sandboxów Vibe na początku listopada, co mogło obejmować kody źródłowe z GitHuba i pliki użytkowników. Firma nie potrafi określić, jakie dane zostały skopiowane, ale dostęp został zablokowany w ciągu kilku godzin. Skradzione poświadczenia zostały unieważnione, a zainfekowane środowiska wyłączono.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Mistral AI poinformowało, że nieuprawniony podmiot uzyskał dostęp do kilku sandboxów Vibe w początkach listopada, co mogło obejmować kody źródłowe z GitHub i pliki użytkowników. Firma nie potrafi określić, jakie dane zostały skopiowane, ale dostęp został zablokowany w ciągu kilku godzin. Skradzione poświadczenia zostały unieważnione, a zainfekowane środowiska wyłączono.",
+        "after": "Mistral AI poinformowało, że nieuprawniony podmiot uzyskał dostęp do kilku sandboxów Vibe na początku listopada, co mogło obejmować kody źródłowe z GitHuba i pliki użytkowników. Firma nie potrafi określić, jakie dane zostały skopiowane, ale dostęp został zablokowany w ciągu kilku godzin. Skradzione poświadczenia zostały unieważnione, a zainfekowane środowiska wyłączono.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H207"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Cyberatak na czeską platformę biletową. Możliwy wyciek danych Polaków",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Czeskie serwisy GoOut.net i Ticketportal.cz zostały zaatakowane. Sprawcy uzyskali nieuprawniony dostęp do systemu w chmurze poprzez podatność w kodzie. Atak umożliwił wyciek danych osobowych, w tym hashy (skrótów haseł), co może skutkować phishingiem i próbami logowania na innych serwisach. GoOut wyłączył zainfekowany kod i apeluje do użytkowników o zmianę hasła.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Czeskie serwisy GoOut.net i Ticketportal.cz zostały zaatakowane. Sprawcy uzyskali nieuprawniony dostęp do systemu w chmurze poprzez podatność w kodzie. Atak umożliwił wyciek danych osobowych, w tym hashy (skróty haseł), co może skutkować phishingiem i próbami logowania na innych serwisach. GoOut wyłączył zainfekowany kod i apeluje do użytkowników o zmianę hasła.",
+        "after": "Czeskie serwisy GoOut.net i Ticketportal.cz zostały zaatakowane. Sprawcy uzyskali nieuprawniony dostęp do systemu w chmurze poprzez podatność w kodzie. Atak umożliwił wyciek danych osobowych, w tym hashy (skrótów haseł), co może skutkować phishingiem i próbami logowania na innych serwisach. GoOut wyłączył zainfekowany kod i apeluje do użytkowników o zmianę hasła.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H164",
+      "H372",
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Atak na właściciela polskich systemów płatności. Wyciekły dane kart kredytowych",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-wlasciciela-polskich-systemow-platnosci-wyciekly-dane-kart-kredytowych",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Nexi, właściciel polskich systemów płatności, potwierdził wyciek danych po nieuprawnionym dostępie wykrytym 10 grudnia i opublikował komunikat 21 grudnia. Hakerzy przejęli część danych transakcyjnych, w tym numery kart i kody CVV, co objęło 42 tys. transakcji (0,0001% rocznego wolumenu).",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Nexi, właściciel polskich systemów płatności, potwierdził wyciek danych po nieautoryzowanym dostępie wykrytym 10 grudnia i opublikował komunikat 21 grudnia. Hakerzy przejęli część danych transakcji, w tym numery kart i kody CVV, obejmując 42 tys. transakcji (0,0001 % rocznego wolumenu).",
+        "after": "Nexi, właściciel polskich systemów płatności, potwierdził wyciek danych po nieuprawnionym dostępie wykrytym 10 grudnia i opublikował komunikat 21 grudnia. Hakerzy przejęli część danych transakcyjnych, w tym numery kart i kody CVV, co objęło 42 tys. transakcji (0,0001% rocznego wolumenu).",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Cyberatak na Springer Nature. Naukowcy z ograniczonym dostępem do wiedzy",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-springer-nature-naukowcy-z-ograniczonym-dostepem-do-wiedzy",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "source": "bleepingcomputer.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Springer Nature odnotowało cyberatak wykryty 24 grudnia 2026 r., w wyniku którego wyłączono serwisy Nature, Springer Nature Link, BioMed Central oraz system SNAPP używany przez ponad tysiąc czasopism. Atak spowodował błąd 503 i opóźnienia w publikacjach, ale nie wykryto dowodów naruszenia zasobów naukowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "source": "securityweek.com",
+    "categories": [
+      "threats"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "Cyberatak na Vodafone. Dane bankowe klientów zagrożone",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-vodafone-dane-bankowe-klientow-zagrozone",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": true,
+    "summary": "Vodafone poinformował o cyberataku wykrytym 22 grudnia 2026 r., w którym nieuprawnione osoby uzyskały dostęp do ograniczonych danych części klientów, w tym danych bankowych. Atak nie wpłynął na usługi komunikacyjne, a firma wyłączyła zainfekowane systemy i powiadomiła klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Vodafone poinformowało o cyberataku wykrytym 22 grudnia 2026 r., w którym nieuprawnieni uzyskali dostęp do ograniczonych danych części klientów, w tym danych bankowych. Atak nie wpłynął na usługi komunikacyjne, a firma wyłączyła zainfekowane systemy i powiadomiła klientów.",
+        "after": "Vodafone poinformował o cyberataku wykrytym 22 grudnia 2026 r., w którym nieuprawnione osoby uzyskały dostęp do ograniczonych danych części klientów, w tym danych bankowych. Atak nie wpłynął na usługi komunikacyjne, a firma wyłączyła zainfekowane systemy i powiadomiła klientów.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+        "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+        "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Citrix ujawnił, że atakujący wykorzystali lukę Apache Axis CVE-2026-90436, aby włamać się do chmurowej usługi Citrix Endpoint Management i skopiować dane klientów, w tym poświadczenia i klucze API. Citrix odciął dostęp napastnika, odbudował środowisko i wygenerował wszystkie sekrety w usłudze.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Citrix ujawniło, że atakujący wykorzystali lukę Apache Axis CVE-2026-90436, aby włamać się do chmurowej usługi Endpoint Management i skopiować dane klientów, w tym poświadczenia i klucze API. Citrix odwołało dostęp napastnika, odbudowało środowisko i obróciło wszystkie sekrety w usłudze.",
+        "after": "Citrix ujawnił, że atakujący wykorzystali lukę Apache Axis CVE-2026-90436, aby włamać się do chmurowej usługi Citrix Endpoint Management i skopiować dane klientów, w tym poświadczenia i klucze API. Citrix odciął dostęp napastnika, odbudował środowisko i wygenerował wszystkie sekrety w usłudze.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H207",
+      "H217",
+      "H462"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "source": "thehackernews.com"
+      },
+      {
+        "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+        "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach Halo PSA jest wykorzystywana bez uwierzytelnienia i umożliwia zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie łatek, które wprowadzono w hostowanych wersjach.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach HaloPSA jest wykorzystywana bez uwierzytelnienia, umożliwiając zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie poprawek, które wprowadzono w hostowanych wersjach.",
+        "after": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach Halo PSA jest wykorzystywana bez uwierzytelnienia i umożliwia zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie łatek, które wprowadzono w hostowanych wersjach.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Chyba największy cyberatak na Kraków ever. “Większość elektronicznych usług magistratu pozostaje niedostępna”",
+    "link": "https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "W dniach 23–24 grudnia Urząd Miasta Krakowa padł ofiarą cyberataku, w wyniku którego odłączono infrastrukturę od Internetu i ograniczono dostęp do usług urzędu, w tym wydawania dokumentów i płatności. Nie stwierdzono szyfrowania ani masowego uszkodzenia danych, a przyczynę włamania oraz ewentualny wyciek danych osobowych nadal badają organy ścigania.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W dniach 23-24 grudnia Urząd Miasta Krakowa padł ofiarą cyberataku, w wyniku którego odłączono infrastrukturę od Internetu i ograniczono dostęp do usług urzędu, w tym wydawania dokumentów i płatności. Nie stwierdzono szyfrowania ani masowego zniszczenia danych, a przyczynę włamania oraz ewentualny wyciek danych osobowych nadal badają organy.",
+        "after": "W dniach 23–24 grudnia Urząd Miasta Krakowa padł ofiarą cyberataku, w wyniku którego odłączono infrastrukturę od Internetu i ograniczono dostęp do usług urzędu, w tym wydawania dokumentów i płatności. Nie stwierdzono szyfrowania ani masowego uszkodzenia danych, a przyczynę włamania oraz ewentualny wyciek danych osobowych nadal badają organy ścigania.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+        "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": true,
+    "summary": "Apple wydało aktualizację iOS i iPadOS naprawiającą lukę CVE-2026-145459, która umożliwia wykonanie kodu w procesie MobileBackup. Producent poinformował, że podatność może być wykorzystywana w zaawansowanych atakach. W tym samym czasie Coinbase zgłosiło kradzież ponad 80 mln USD w kryptowalutach w wyniku incydentu bezpieczeństwa.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Apple wydało aktualizację iOS i iPadOS naprawiającą lukę CVE-2026-145459, umożliwiającą wykonanie kodu w procesie MobileBackup, a producent poinformował o możliwym wykorzystaniu jej w zaawansowanych atakach. W tym samym czasie Coinbase zgłosiło kradzież ponad 80 mln USD kryptowalut w wyniku incydentu bezpieczeństwa.",
+        "after": "Apple wydało aktualizację iOS i iPadOS naprawiającą lukę CVE-2026-145459, która umożliwia wykonanie kodu w procesie MobileBackup. Producent poinformował, że podatność może być wykorzystywana w zaawansowanych atakach. W tym samym czasie Coinbase zgłosiło kradzież ponad 80 mln USD w kryptowalutach w wyniku incydentu bezpieczeństwa.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H164"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]

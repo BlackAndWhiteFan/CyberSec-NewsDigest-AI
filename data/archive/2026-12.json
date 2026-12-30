@@ -7950,5 +7950,333 @@
       "H164"
     ],
     "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "source": "bleepingcomputer.com"
+      },
+      {
+        "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+        "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon).",
+        "link": "https://sekurak.pl/niezydentyfikowani-atakujacy-wykradli-kod-modeli-ai-od-google-gemini-4-hydrogen-oraz-gemini-4-carbon/",
+        "source": "sekurak.pl"
+      },
+      {
+        "title": "Google wprowadza ograniczenia w Gemini. Chodzi o bezpieczeństwo kryptografii",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/google-wprowadza-ograniczenia-w-gemini-chodzi-o-bezpieczenstwo-kryptografii",
+        "source": "cyberdefence24.pl"
+      }
+    ],
+    "continuation": false,
+    "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Google poinformowało, że nieznany napastnik wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp intruza i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "after": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+        "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+        "source": "securityweek.com"
+      },
+      {
+        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+        "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15, które usuwają siedem podatności. Cztery z nich łączono w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF dla systemów Windows, Linux i macOS.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "PaperCut wydało aktualizacje bezpieczeństwa wersje 26.0.8 i 25.0.15, które usuwają siedem podatności, z których cztery były łączone w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF na Windows, Linux i macOS.",
+        "after": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15, które usuwają siedem podatności. Cztery z nich łączono w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF dla systemów Windows, Linux i macOS.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H159"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Cyberataki na sektor finansowy. Nowa Zelandia zaleca posiadanie gotówki",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki-na-sektor-finansowy-nowa-zelandia-zaleca-posiadanie-gotowki",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Nowozelandzka Narodowa Agencja Zarządzania Kryzysowego (NEMA) wydała zalecenie przechowywania w domu niewielkiej ilości gotówki po serii cyberataków, w tym incydencie na ORLEN, który wymusił płatności gotówkowe na stacjach paliw. Narodowe Centrum Cyberbezpieczeństwa odnotowało 1694 zgłoszenia incydentów w Q3 2026, czyli o 50 % więcej niż w poprzednim kwartale.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Cyberataki na chińskie firmy płatnicze. Hakerzy wykorzystali AI",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberataki-na-chinskie-firmy-platnicze-hakerzy-wykorzystali-ai",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Chińskie firmy płatnicze padły ofiarą ataków, w których sprawcy użyli narzędzi sztucznej inteligencji do wykorzystania podatności w systemach ERP i OA, co umożliwiło manipulację oprogramowaniem płatniczym. Ataki miały miejsce w nocy 24 grudnia i dotknęły rozwiązania dostawców Kingdee i Yonyou.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Chińskie firmy płatnicze padły ofiarą ataków, w których sprawcy użyli narzędzi sztucznej inteligencji do wykorzystania podatności w systemach ERP i OA, umożliwiając manipulację oprogramowaniem płatności. Ataki miały miejsce w nocy 24 grudnia i dotknęły rozwiązania dostawców Kingdee i Yonyou.",
+        "after": "Chińskie firmy płatnicze padły ofiarą ataków, w których sprawcy użyli narzędzi sztucznej inteligencji do wykorzystania podatności w systemach ERP i OA, co umożliwiło manipulację oprogramowaniem płatniczym. Ataki miały miejsce w nocy 24 grudnia i dotknęły rozwiązania dostawców Kingdee i Yonyou.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Cyberatak na Maybank. Wykonano nieautoryzowane przelewy",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-maybank-wykonano-nieautoryzowane-przelewy",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Maybank Singapore wykrył nieautoryzowane przelewy, które dotknęły około 1160 klientów, z czego 138 osób straciło środki. Bank tymczasowo zawiesił dostęp do platformy Maybank2u SG, obniżył limity przelewów i zapewnił zwrot skradzionych pieniędzy.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Maybank Singapore wykrył nieautoryzowane przelewy, które dotknęły około 1160 klientów, z czego 138 klientów straciło środki. Bank tymczasowo zawiesił dostęp do platformy Maybank2u SG, obniżył limity przelewów i zapewnił zwrot skradzionych pieniędzy.",
+        "after": "Maybank Singapore wykrył nieautoryzowane przelewy, które dotknęły około 1160 klientów, z czego 138 osób straciło środki. Bank tymczasowo zawiesił dostęp do platformy Maybank2u SG, obniżył limity przelewów i zapewnił zwrot skradzionych pieniędzy.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Cyberatak na Urząd Miasta Krakowa. Audytorzy ostrzegali przed zagrożeniem",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-urzad-miasta-krakowa-audytorzy-ostrzegali-przed-zagrozeniem",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Urząd Miasta Krakowa padł ofiarą cyberataku, w wyniku którego odłączono sieć, zawieszono część usług e-administracji i ograniczono działalność Urzędu Stanu Cywilnego. Incydent jest obsługiwany przez CSIRT NASK, Centrum Obsługi Informatycznej UMK oraz jednostki policji.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H412",
+      "H435"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Badacze z Pluto Security wykryli krytyczną lukę CVE-2026-81735 w projekcie UI-TARS firmy ByteDance, umożliwiającą wykonanie dowolnych poleceń bez uwierzytelnienia. Luka została dodana do katalogu CISA KEV po wykryciu prób eksploatacji w sieci kanaryjnej. Poprawka została wprowadzona w kodzie na GitHubie 1 lipca, lecz nie została opublikowana w pakiecie npm.",
+    "cves": [
+      "CVE-2026-81735"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze z Pluto Security wykryli krytyczną lukę CVE-2026-81735 w projekcie UI-TARS firmy ByteDance, umożliwiającą wykonanie dowolnych poleceń bez uwierzytelnienia. Luka została dodana do katalogu CISA KEV po wykryciu prób eksploatacji w sieci kanaryjnej. Poprawka została wprowadzona w kodzie na GitHub 1 lipca, lecz nie została opublikowana w pakiecie npm.",
+        "after": "Badacze z Pluto Security wykryli krytyczną lukę CVE-2026-81735 w projekcie UI-TARS firmy ByteDance, umożliwiającą wykonanie dowolnych poleceń bez uwierzytelnienia. Luka została dodana do katalogu CISA KEV po wykryciu prób eksploatacji w sieci kanaryjnej. Poprawka została wprowadzona w kodzie na GitHubie 1 lipca, lecz nie została opublikowana w pakiecie npm.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H090",
+      "H150",
+      "H153",
+      "H154",
+      "H436"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "threats"
+    ],
+    "score": 2,
+    "related": [
+      {
+        "title": "Stan wyjątkowy w Wyoming. Powodem seria cyberataków",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/stan-wyjatkowy-w-wyoming-powodem-seria-cyberatakow",
+        "source": "cyberdefence24.pl"
+      },
+      {
+        "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+        "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+        "source": "therecord.media"
+      }
+    ],
+    "continuation": false,
+    "summary": "Władze stanu Wyoming ogłosiły stan wyjątkowy po serii cyberataków, w wyniku których skradziono dane osobowe pracowników i obywateli oraz wyłączono usługi informatyczne. Dekret upoważnia Gwardię Narodową do wsparcia oraz nakazuje agencjom przeprowadzenie kompleksowej oceny bezpieczeństwa infrastruktury.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H399"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Apache Software Foundation poinformowała o włamaniu do wewnętrznych systemów przez publiczne demo Apache Syncope, w którym luka CVE-2026-149407 umożliwiała administratorowi uruchamianie poleceń na serwerze. Demo zostało wyłączone, a dla dwóch starszych gałęzi nie ma jeszcze dostępnej poprawki, natomiast zalecane jest korzystanie z nowszych wersji.",
+    "cves": [
+      "CVE-2026-149407"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Apache Software Foundation poinformowało o włamaniu do wewnętrznych systemów przez publiczny demo Apache Syncope, w którym luka CVE-2026-149407 umożliwiała administratorowi uruchamianie poleceń na serwerze. Demo zostało wyłączone, a dla dwóch starszych gałęzi nie ma jeszcze dostępnej poprawki, natomiast nowsze wersje są zalecane.",
+        "after": "Apache Software Foundation poinformowała o włamaniu do wewnętrznych systemów przez publiczne demo Apache Syncope, w którym luka CVE-2026-149407 umożliwiała administratorowi uruchamianie poleceń na serwerze. Demo zostało wyłączone, a dla dwóch starszych gałęzi nie ma jeszcze dostępnej poprawki, natomiast zalecane jest korzystanie z nowszych wersji.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H207",
+      "H454"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Luka w iOS pozwalała ominąć potwierdzenie AirDrop. iPhone mógł automatycznie otworzyć złośliwy plik PDF",
+    "link": "https://kapitanhack.pl/luka-w-ios-pozwalala-ominac-potwierdzenie-airdrop-iphone-mogl-automatycznie-otworzyc-zlosliwy-plik-pdf/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Badacze z Calif odkryli lukę w obsłudze certyfikatów TLS w iOS, umożliwiającą automatyczne przyjęcie złośliwego pliku PDF przez AirDrop bez interakcji użytkownika. Luka oznaczona jako CVE-2026-114015 została załatana w aktualizacji iOS 27.3.1.",
+    "cves": [
+      "CVE-2026-114015"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze z Calif odkryli lukę w obsłudze certyfikatów TLS w iOS, umożliwiającą automatyczne przyjęcie złośliwego pliku PDF przez AirDrop bez interakcji użytkownika. Luka oznaczona CVE-2026-114015 została załatana w aktualizacji iOS 27.3.1.",
+        "after": "Badacze z Calif odkryli lukę w obsłudze certyfikatów TLS w iOS, umożliwiającą automatyczne przyjęcie złośliwego pliku PDF przez AirDrop bez interakcji użytkownika. Luka oznaczona jako CVE-2026-114015 została załatana w aktualizacji iOS 27.3.1.",
+        "model": "Gemini gemini-3.5-flash"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H561"
+    ],
+    "proofread": "Gemini gemini-3.5-flash"
   }
 ]

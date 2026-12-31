@@ -71,6 +71,7 @@ Prasówka działa produkcyjnie od października 2026 (wersja v36). Każda zmiana
 | 53 | Na miarę: paczka za duża dla modelu (HTTP 413) dzielona na połówki dla tego samego modelu; „hackerzy”, „w Rustu” i „voice phishing” na liście stylu (v67) | zakończony; zweryfikowany testami jednostkowymi |
 | 54 | Swojskie sprawy: polskie incydenty i firmy (Orlen, Tauron, Comarch, ePUAP…) dostają punkty; „hack”, „intrusion”, „data theft” i „extortion” też (v68) | zakończony; zweryfikowany testami jednostkowymi |
 | 55 | Bez plotek: zastrzeżenie z artykułu („reportedly”) zostaje w streszczeniu; artykuł zbiorczy łączy się ze sprawą tej samej firmy; zdanie bez podmiotu do poprawki (v69) | zakończony; zweryfikowany testami jednostkowymi |
+| 56 | Co nowego: każdy wpis osi czasu zestawień (data/tops/) ma streszczenie artykułu i jedno zdanie (do 160 znaków) o tym, co wnosi nowego względem wcześniejszych artykułów sprawy (v70, List 63) | zakończony; zweryfikowany testami jednostkowymi |
 
 ## Obecna implementacja
 
@@ -213,7 +214,7 @@ Dane i narzędzia:
 - `data/last_digest.json`, `data/last_top.json` — znaczniki ostatniej prasówki i zestawień.
 - `data/tops/RRRR-Www.json`, `data/tops/RRRR-MM.json` — wysłane zestawienia tygodniowe i miesięczne z historiami wydarzeń (od v38; materiał dla mostu do CyberSec Mozaika); od v55 każda sprawa ma `timeline` (wszystkie artykuły od najstarszego) i `terms` (`H###`).
 - `data/glosariusz_pojecia.csv` i `data/nazwy_wlasne.csv` — mirror pojęciowy CyberSec Mozaika (od v59, List 57): kategoria, krok Unified Kill Chain, technika MITRE, CWE i ciąg pojęć dla każdego `H###` oraz nazwy własne z typem. Generuje je most `cybersec-most`; służą do linijki z tagami w zestawieniach.
-- `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (6 kolumn; wersja pliku-matki w nagłówku pliku). Eksportuje go prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
+- `data/glosariusz_mirror.csv` — mirror glosariusza CyberSec Mozaika (6 kolumn; wersja pliku-matki w nagłówku pliku). Eksportuje go (od Partytury 15 dostarcza go automat Mostu jako Pull Request z gałęzi `most/mirror`) prywatne repozytorium mostu `cybersec-most` (od v38; wcześniej `tools/eksport_mirrora.py` w tym repo).
 - `data/styl_unikaj.csv` — lista stylu: kalki i anglicyzmy z propozycjami, edytowana ręcznie (`*` = dowolna końcówka).
 - `data/reguly_jezyka.md` — Reguły języka Prasówki, edytowane przez JW: sekcja „Nakazy dla modeli” trafia do promptów (od v46).
 - `data/slowa_angielskie_ok.csv` — angielskie słowa, które mogą zostać w streszczeniach bez przekładu, edytowane ręcznie (`*` = dowolna końcówka; od v42).

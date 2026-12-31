@@ -24,6 +24,39 @@ przeanalizowane diffy.
 
 ------------------------------------------------------------------------
 
+## v70 · Co nowego --- 31.12.2026
+
+**W osi czasu zestawień każdy artykuł ma streszczenie i jedno zdanie
+o tym, co wnosi nowego (List 63 Mozaiki, część dla Prasówki).**
+
+- **`summary`** w każdym wpisie `timeline[]` w `data/tops/RRRR-Www.json`
+  (i w zestawieniach miesięcznych): streszczenie z `data/archive/` tego
+  rekordu, z którym artykuł został opublikowany. Artykuły powiązane
+  („także: …”) mają streszczenie swojego rekordu.
+- **`whats_new`** (`whats_new_for_events`): jedno zdanie, najwyżej 160
+  znaków, co artykuł wnosi nowego względem wcześniejszych artykułów tej
+  samej sprawy. Pisze je AI tym samym łańcuchem co historie wydarzeń
+  (Gemini, Mistral, Groq), jedna prośba na zestawienie. `null` przy
+  pierwszym artykule sprawy, przy artykułach powiązanych (zdanie ma
+  pierwszy artykuł rekordu), gdy artykuł nic nie wnosi (AI odpowiada
+  „BRAK”) i gdy żaden model nie odpowie.
+- **Te same zasady co w streszczeniach**: zdanie przechodzi wszystkie
+  kontrole (fakty względem materiału, ogólniki, kalki, zastrzeżenia),
+  musi mieć konkret (nazwę, liczbę albo datę) i nie może być po
+  angielsku; inaczej zostaje `null`. „Sytuacja się zaostrza.” i „Sprawa
+  nabiera tempa.” odpadają.
+- Pozostałe pola osi czasu bez zmian; wewnętrzny numer rekordu nie trafia
+  do pliku. Most czyta oba pola do `studium_kandydat`
+  (`raporty/na-czasie.json`, Partytura 16).
+- **README**: mirrory dostarcza od Partytury 15 automat Mostu (Pull Request
+  z gałęzi `most/mirror`).
+- **Karton Prasówki** odświeżony do v70. **Testy**: `src/test_v70.py`;
+  razem 608.
+
+Zmienione pliki: `src/monthly_top.py`, `src/ai_summaries.py`,
+`src/test_v55.py`, `src/test_v70.py` (nowy), `docs/karton.html`,
+`README.md`, `README_PL.md`, `CHANGELOG_PL_EN.md`.
+
 ## v69 · Bez plotek --- 18.12.2026
 
 **Zastrzeżenie z artykułu zostaje w streszczeniu; artykuł zbiorczy łączy
@@ -3359,6 +3392,23 @@ Sources for v1--v10: Git history (113 commits), commit descriptions,
 and reviewed diffs.
 
 ------------------------------------------------------------------------
+
+## v70 · What's new --- 2026-12-31
+
+**Every timeline entry of the tops has its summary and one sentence on
+what it adds (List 63 of CyberSec Mozaika, the part for the digest).**
+
+- **`summary`** in every `timeline[]` entry of `data/tops/`: the summary of
+  the archive record the article was published with.
+- **`whats_new`**: one sentence, at most 160 characters, on what the article
+  adds to the earlier articles of the story, written by the event-story
+  chain; `null` for the first article, for related articles, when nothing
+  is new and when no model answers. It passes all summary checks and must
+  carry a fact.
+- **README**: mirrors come from the bridge's automation (branch
+  `most/mirror`) since Partytura 15.
+- **Karton Prasówki** refreshed to v70. **Tests**: `src/test_v70.py`; 608
+  in total.
 
 ## v69 · No rumours --- 2026-12-18
 

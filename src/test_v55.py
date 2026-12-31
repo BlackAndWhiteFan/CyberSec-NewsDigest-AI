@@ -19,8 +19,10 @@ class TestTimeline(unittest.TestCase):
         timeline = monthly_top.event_timeline(event)
 
         self.assertEqual([item["link"] for item in timeline], ["https://a.pl/1", "https://b.com/1", "https://c.com/1"])
-        self.assertEqual(timeline[0], {"date": "2026-11-18", "source": "a.pl", "title": "A", "link": "https://a.pl/1"})
-        self.assertEqual(set(timeline[0]), {"date", "source", "title", "link"})
+        # v70 (List 63): plus summary and whats_new; _record is not saved.
+        self.assertEqual({key: timeline[0][key] for key in ("date", "source", "title", "link")},
+                         {"date": "2026-11-18", "source": "a.pl", "title": "A", "link": "https://a.pl/1"})
+        self.assertEqual(set(timeline[0]), {"date", "source", "title", "link", "summary", "whats_new", "_record"})
 
     def test_fields_are_saved(self):
         self.assertIn("timeline", monthly_top.TOP_FIELDS)

@@ -267,10 +267,18 @@ def summarize_event(event):
 
 def event_timeline(event):
     """v55: [{date, source, title, link}] of all articles of an event, oldest
-    first; related articles carry the date of the record they were found with."""
+    first; related articles carry the date of the record they were found with.
+
+    v70 (List 63): also "summary" – the summary of the archive record the
+    article was published with (the same for its related articles) – and
+    "whats_new": one sentence on what the record adds to the earlier ones,
+    written by polish_events (whats_new_for_events); None until then and for
+    the first record of the event. "_record" (the record's place in the
+    event) is used for that and is not saved.
+    """
     timeline = []
 
-    for record in event:
+    for index, record in enumerate(event):
         items = [record] + list(record.get("related", []))
 
         for item in items:
@@ -280,6 +288,9 @@ def event_timeline(event):
                     "source": item.get("source", ""),
                     "title": item.get("title", ""),
                     "link": item["link"],
+                    "summary": record.get("summary", "") or "",
+                    "whats_new": None,
+                    "_record": index,
                 })
 
     seen = set()
@@ -383,6 +394,10 @@ def polish_events(events):
 
     summarize_events(events)
     proofread_top([event for event in events if event.get("summary")])
+    # v70 (List 63): what each later article adds, for the bridge.
+    from ai_summaries import whats_new_for_events
+
+    whats_new_for_events(events)
     return events
 
 
@@ -454,6 +469,14 @@ def save_top(kind, period, events, tops_dir):
         {"period": period, "kind": kind, "rank": rank, **{field: event.get(field, "") for field in TOP_FIELDS}}
         for rank, event in enumerate(events, start=1)
     ]
+
+    # v70: the timeline keeps date, source, title, link, summary, whats_new.
+    for record in records:
+        if isinstance(record.get("timeline"), list):
+            record["timeline"] = [
+                {key: value for key, value in item.items() if not key.startswith("_")}
+                for item in record["timeline"]
+            ]
     path = tops_dir / f"{period}.json"
     path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"ZAPIS ZESTAWIENIA: {path.name}, wydarzenia: {len(records)}")

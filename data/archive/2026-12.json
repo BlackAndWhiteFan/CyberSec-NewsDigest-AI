@@ -8278,5 +8278,322 @@
       "H561"
     ],
     "proofread": "Gemini gemini-3.5-flash"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Zero-day w ServiceNow wykorzystywany w atakach",
+    "link": "https://kapitanhack.pl/zero-day-w-servicenow-wykorzystywany-w-atakach/",
+    "source": "kapitanhack.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": true,
+    "summary": "Amerykańska agencja CISA poinformowała, że luka CVE-2026-138442 w platformie ServiceNow umożliwia bez uwierzytelnienia zdalne wykonanie kodu przez obejście sandboxu AI. Luka jest już wykorzystywana w atakach i została dodana do katalogu CISA KEV. Agencja wezwała agencje federalne do zainstalowania poprawek do 25 grudnia. Poprawki dostępne są w wersjach ServiceNow Zurich, Australia i Brazil.",
+    "cves": [
+      "CVE-2026-138442"
+    ],
+    "kev": [
+      "CVE-2026-138442"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Amerykańska agencja CISA poinformowała, że luka CVE-2026-138442 w platformie ServiceNow umożliwia zdalnemu, nieuwierzytelnionemu napastnikowi obejście sandboxu AI i wykonanie dowolnego kodu. Luka jest już wykorzystywana w atakach i została dodana do katalogu CISA KEV, a CISA wezwała agencje federalne do instalacji poprawek do 25 grudnia. Poprawki dostępne są w wersjach Zurich, Australia i Brazil.",
+        "after": "Amerykańska agencja CISA poinformowała, że luka CVE-2026-138442 w platformie ServiceNow umożliwia bez uwierzytelnienia zdalne wykonanie kodu przez obejście sandboxu AI. Luka jest już wykorzystywana w atakach i została dodana do katalogu CISA KEV. Agencja wezwała agencje federalne do zainstalowania poprawek do 25 grudnia. Poprawki dostępne są w wersjach ServiceNow Zurich, Australia i Brazil.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H154",
+      "H159"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Cyberatak na polską firmę pożyczkową. Wyciekły dane klientów",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-polska-firme-pozyczkowa-wyciekly-dane-klientow",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland",
+      "threats"
+    ],
+    "score": 6,
+    "related": [],
+    "continuation": false,
+    "summary": "Firma pożyczkowa Profimo potwierdziła wyciek danych osobowych, loginów, hashy i historii logowania około 407 tysięcy klientów. Spółka odcięła dostęp do zaatakowanej strony, zresetowała hasła i powiadomiła UODO. Przygotowuje również zawiadomienie o podejrzeniu przestępstwa.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Firma pożyczkowa Profimo potwierdziła wyciek danych osobowych, loginów, skrótów haseł i historii logowania około 407 tys. klientów. Spółka odcięła dostęp do zaatakowanej strony, zresetowała hasła i powiadomiła UODO oraz przygotowuje zawiadomienie o podejrzeniu przestępstwa.",
+        "after": "Firma pożyczkowa Profimo potwierdziła wyciek danych osobowych, loginów, hashy i historii logowania około 407 tysięcy klientów. Spółka odcięła dostęp do zaatakowanej strony, zresetowała hasła i powiadomiła UODO. Przygotowuje również zawiadomienie o podejrzeniu przestępstwa.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H432"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Włamanie do PSZOK w Zawierciu. Skradziono sprzęt z nieszyfrowanymi danymi",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wlamanie-do-pszok-w-zawierciu-skradziono-sprzet-z-nieszyfrowanymi-danymi",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "ZGK Zawiercie poinformowało o włamaniu do systemu PSZOK i kradzieży sprzętu zawierającego niezaszyfrowane dane. Dane mogą zostać wykorzystane do prób oszustwa, np. fałszywych wezwań do zapłaty.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "ZGK Zawiercie poinformowało o włamaniu do PSZOK i kradzieży sprzętu zawierającego niezaszyfrowane dane. Dane mogą zostać użyte do prób oszustwa, np. fałszywych wezwań do zapłaty.",
+        "after": "ZGK Zawiercie poinformowało o włamaniu do systemu PSZOK i kradzieży sprzętu zawierającego niezaszyfrowane dane. Dane mogą zostać wykorzystane do prób oszustwa, np. fałszywych wezwań do zapłaty.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Kradzież kodu modeli Gemini. Atakujący włamali się do chmury Google'a",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "Google ogłosiło włamanie do środowiska testowego Gemini w chmurze, w wyniku którego hakerzy skopiowali kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma nie wykryła wycieku danych użytkowników ani modyfikacji modeli i zablokowała dostęp sprawcy.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H372"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Atakujący, wykorzystujący warianty malware SynkLoader w kampanii fałszywego wsparcia IT, wykradli ponad 43 GB danych z jednej organizacji w około 80 minut. Podszywali się pod pracowników w czatach i połączeniach głosowych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Atakujący używający wariantów malware SynkLoader w kampanii fałszywego wsparcia IT wykradli ponad 43 GB danych z jednej organizacji w około 80 minut, podszywając się pod pracowników w czatach i połączeniach głosowych.",
+        "after": "Atakujący, wykorzystujący warianty malware SynkLoader w kampanii fałszywego wsparcia IT, wykradli ponad 43 GB danych z jednej organizacji w około 80 minut. Podszywali się pod pracowników w czatach i połączeniach głosowych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H028"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Badacze wykryli 26-letnią podatność CVE-2026-136270 w bibliotece GNU C (skrót od GNU C Library), umożliwiającą nieuprawnionemu użytkownikowi podwyższenie uprawnień do roota na domyślnych instalacjach głównych dystrybucji Linuksa. Nie istnieje jeszcze łatka, a publiczny exploit nie został opublikowany.",
+    "cves": [
+      "CVE-2026-136270"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Badacze wykryli 26-letnią podatność CVE-2026-136270 w bibliotece GNU C (glibc), umożliwiającą nieuprawnionemu użytkownikowi podwyższenie uprawnień do roota na domyślnych instalacjach głównych dystrybucji Linuksa. Nie istnieje jeszcze łatka, a publiczny exploit nie został opublikowany.",
+        "after": "Badacze wykryli 26-letnią podatność CVE-2026-136270 w bibliotece GNU C (skrót od GNU C Library), umożliwiającą nieuprawnionemu użytkownikowi podwyższenie uprawnień do roota na domyślnych instalacjach głównych dystrybucji Linuksa. Nie istnieje jeszcze łatka, a publiczny exploit nie został opublikowany.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H164",
+      "H166",
+      "H182",
+      "H189"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Zoho poinformowało, że atakujący przejęli dwa konta pracowników firmy poprzez socjotechnikę i skopiowali dane klientów, w tym imiona, nazwiska, adresy e-mail, numery telefonów, nazwy firm oraz szczegóły subskrypcji i faktur. Firma zamknęła dostęp do kont, powiadomiła poszkodowanych klientów i zaleciła weryfikację żądań płatności przed ich realizacją.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": true,
+    "summary": "W dniu 24 grudnia 2026 roku grupa hakerów przeprowadziła masową kampanię, wykorzystując lukę CVE-2026-19490 w Citrix NetScaler, i uzyskała 94 niezalogowane sesje w ciągu ośmiu sekund. Luka, będąca obejściem uwierzytelniania, jest aktywnie wykorzystywana w atakach, a Citrix wydał łatkę w sierpniu 2026 roku.",
+    "cves": [
+      "CVE-2026-19490"
+    ],
+    "kev": [
+      "CVE-2026-19490"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W dniu 24 grudnia 2026 roku grupa hakerów przeprowadziła masową kampanię wykorzystując lukę CVE-2026-19490 w Citrix NetScaler, uzyskując 94 nieautoryzowane sesje w ciągu ośmiu sekund. Luka, będąca obejściem uwierzytelniania, jest aktywnie wykorzystywana w rzeczywistych atakach, a Citrix wydał łatkę w sierpniu 2026 roku.",
+        "after": "W dniu 24 grudnia 2026 roku grupa hakerów przeprowadziła masową kampanię, wykorzystując lukę CVE-2026-19490 w Citrix NetScaler, i uzyskała 94 niezalogowane sesje w ciągu ośmiu sekund. Luka, będąca obejściem uwierzytelniania, jest aktywnie wykorzystywana w atakach, a Citrix wydał łatkę w sierpniu 2026 roku.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "CISA umieściła w katalogu KEV cztery podatności dotyczące GLPI, wtyczki pluginsGLPI, systemu nadzorców CAREL boss oraz Nu.Validator, potwierdzając ich aktywne wykorzystywanie. Luka CVE-2026-52728 umożliwia niezalogowane zdalne wykonanie kodu po połączeniu z luką autoryzacji, a CVE-2026-46422 to podatność wysokiego ryzyka typu XSS we wtyczce umożliwiającej tworzenie formularzy.",
+    "cves": [
+      "CVE-2020-15175",
+      "CVE-2026-52728"
+    ],
+    "kev": [
+      "CVE-2020-15175",
+      "CVE-2026-52728"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "autofix",
+        "id": "",
+        "rule": "przyimek we",
+        "used": "w ",
+        "fixed": "we "
+      },
+      {
+        "type": "proofreading",
+        "before": "CISA umieściła w katalogu KEV cztery podatności dotyczące GLPI, wtyczki pluginsGLPI, systemu nadzorców CAREL boss oraz Nu.Validator, potwierdzając ich aktywne wykorzystywanie. Luka CVE-2026-52728 umożliwia nieautoryzowane zdalne wykonanie kodu po połączeniu z luką autoryzacji, a CVE-2026-46422 to wysokiego ryzyka XSS we wtyczce umożliwiającej tworzenie formularzy.",
+        "after": "CISA umieściła w katalogu KEV cztery podatności dotyczące GLPI, wtyczki pluginsGLPI, systemu nadzorców CAREL boss oraz Nu.Validator, potwierdzając ich aktywne wykorzystywanie. Luka CVE-2026-52728 umożliwia niezalogowane zdalne wykonanie kodu po połączeniu z luką autoryzacji, a CVE-2026-46422 to podatność wysokiego ryzyka typu XSS we wtyczce umożliwiającej tworzenie formularzy.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H089",
+      "H150",
+      "H164"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+    "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "source": "securityweek.com",
+    "categories": [
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 4,
+    "related": [
+      {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "CISA dodała do katalogu KEV dwie podatności – CVE-2026-139968 w Six Apart Movable Type i CVE-2026-152654 w SonicWall SMA 1000 – które są wykorzystywane w atakach. Dodatkowo Rocket Software wydało łatkę w wersji 10.3.1.5, usuwając lukę bez uwierzytelnienia w Rocket Terminal Emulator Web Edition.",
+    "cves": [
+      "CVE-2026-139968"
+    ],
+    "kev": [
+      "CVE-2026-139968"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA dodało do katalogu KEV dwie podatności – CVE-2026-139968 w Six Apart Movable Type i CVE-2026-152654 w SonicWall SMA 1000 – które są wykorzystywane w rzeczywistych atakach. Dodatkowo Rocket Software wydało łatkę w wersji 10.3.1.5, usuwając lukę brak uwierzytelnienia w Rocket Terminal Emulator Web Edition.",
+        "after": "CISA dodała do katalogu KEV dwie podatności – CVE-2026-139968 w Six Apart Movable Type i CVE-2026-152654 w SonicWall SMA 1000 – które są wykorzystywane w atakach. Dodatkowo Rocket Software wydało łatkę w wersji 10.3.1.5, usuwając lukę bez uwierzytelnienia w Rocket Terminal Emulator Web Edition.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
   }
 ]

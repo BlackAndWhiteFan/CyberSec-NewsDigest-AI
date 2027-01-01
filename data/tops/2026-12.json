@@ -1,0 +1,1149 @@
+[
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 1,
+    "title": "NemesIIS: Krytyczna podatność w oprogramowaniu .NET Framework umożliwiająca zdalne wykonanie kodu",
+    "link": "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+    "summary": "Podatność NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atakującemu bez uwierzytelnienia zdalne wykonanie kodu. Ataki z użyciem jednego żądania HTTP rozpoczęły się 8 grudnia, a grupy ransomware szyfrowały systemy w mniej niż 24 godziny. Ofiarami padły między innymi NASA oraz Trend Micro. Microsoft wydał poprawki w grudniowym Patch Tuesday i zaleca ponowne uruchomienie serwerów oraz rotację kluczy machineKey.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 37,
+    "sources": 12,
+    "first_date": "2026-12-09",
+    "kev": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "cves": [
+      "CVE-2026-105519",
+      "CVE-2026-142748",
+      "CVE-2026-145705"
+    ],
+    "links": [
+      "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+      "https://moje.cert.pl/komunikaty/2026/231/kolejna-krytyczna-aktywnie-wykorzystywana-podatnosc-cve-2026-105519-serwera-www-iis/",
+      "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/",
+      "https://kapitanhack.pl/co-zagraza-serwerom-iis-nemesiis-i-iis2bleed/",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/nasa-i-departament-energii-usa-ofiarami-cyberatakow-z-uzyciem-ai",
+      "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "https://nemesiis.org/",
+      "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "summary": "Microsoft w ramach grudniowego Patch Tuesday 2026 wydał aktualizacje naprawiające 1 541 podatności, w tym cztery luki zero-day wykorzystywane w atakach. Dwie z nich są publicznie znane i już wykorzystywane, a poprawki zostały udostępnione w ramach aktualizacji.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-09",
+        "source": "securityweek.com",
+        "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+        "summary": "Microsoft w ramach grudniowego Patch Tuesday 2026 wydał aktualizacje naprawiające 1 541 podatności, w tym cztery luki zero-day wykorzystywane w atakach. Dwie z nich są publicznie znane i już wykorzystywane, a poprawki zostały udostępnione w ramach aktualizacji.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-10",
+        "source": "bleepingcomputer.com",
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "whats_new": "Pojawia się luka NemesIIS (CVE-2026-142748) w IIS i ASP.NET, umożliwiająca atak bez uwierzytelnienia jednym żądaniem HTTP."
+      },
+      {
+        "date": "2026-12-10",
+        "source": "thehackernews.com",
+        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+        "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-10",
+        "source": "thehackernews.com",
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+        "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-10",
+        "source": "securityweek.com",
+        "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+        "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+        "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-10",
+        "source": "therecord.media",
+        "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+        "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+        "summary": "Luka NemesIIS (CVE-2026-142748) w Microsoft IIS i ASP.NET umożliwia atak bez uwierzytelnienia zaledwie jednym żądaniem HTTP. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach z cyklu Patch Tuesday.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "sekurak.pl",
+        "title": "Uwaga, kolejna krytyczna podatność dotykająca IIS / Windows.",
+        "link": "https://sekurak.pl/uwaga-kolejna-krytyczna-podatnosc-dotykajaca-iis-windows/",
+        "summary": "Microsoft wydał awaryjną łatkę na krytyczną lukę w IIS (CVE-2026-105519) umożliwiającą zdalne wykonanie kodu. Luka jest aktywnie wykorzystywana, dlatego Microsoft zaznaczył konieczność szybkiego zastosowania poprawki.",
+        "whats_new": "Microsoft wydał awaryjną łatkę na krytyczną lukę CVE-2026-105519 w IIS, umożliwiającą zdalne wykonanie kodu."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "summary": "Microsoft wydał awaryjną łatkę na krytyczną lukę w IIS (CVE-2026-105519) umożliwiającą zdalne wykonanie kodu. Luka jest aktywnie wykorzystywana, dlatego Microsoft zaznaczył konieczność szybkiego zastosowania poprawki.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "kapitanhack.pl",
+        "title": "Co zagraża serwerom IIS? NemesIIS i IIS2Bleed",
+        "link": "https://kapitanhack.pl/co-zagraza-serwerom-iis-nemesiis-i-iis2bleed/",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "thehackernews.com",
+        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+        "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "securityweek.com",
+        "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+        "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-11",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+        "summary": "",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "NemesIIS: Krytyczna podatność w oprogramowaniu .NET Framework umożliwiająca zdalne wykonanie kodu",
+        "link": "https://moje.cert.pl/komunikaty/2026/225/krytyczna-podatnosc-w-oprogramowaniu-net-framework-umozliwiajaca-zdalne-wykonanie-kodu/",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "huntress.com",
+        "title": "Luka NemesIIS użyta w atakach zaledwie kilka godzin po jej ujawnieniu",
+        "link": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "slcyber.io",
+        "title": "Analiza wykorzystania podatności NemesIIS",
+        "link": "https://www.slcyber.io/research/nemesiis-writeup",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "thehackernews.com",
+        "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+        "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "IIS2Bleed: Krytyczna podatność w składniku HTTP.sys systemu operacyjnego Windows",
+        "link": "https://moje.cert.pl/komunikaty/2026/226/krytyczna-podatnosc-w-skladniku-httpsys-systemu-operacyjnego-windows/",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "equixly.com",
+        "title": "Analiza wykorzystania podatności IIS2Bleed",
+        "link": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+        "summary": "CERT Polska zgłosił krytyczną lukę CVE-2026-142748 w .NET Framework, umożliwiającą zdalne wykonanie kodu na serwerach IIS z ASP.NET bez uwierzytelnienia. Luka jest aktywnie wykorzystywana, a Microsoft wydał poprawkę w grudniowych aktualizacjach Patch Tuesday. Dla środowisk korzystających z Azure WAF udostępniono tymczasowe reguły blokujące atak.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-12",
+        "source": "moje.cert.pl",
+        "title": "Kolejna krytyczna, aktywnie wykorzystywana podatność CVE-2026-105519 serwera WWW IIS",
+        "link": "https://moje.cert.pl/komunikaty/2026/231/kolejna-krytyczna-aktywnie-wykorzystywana-podatnosc-cve-2026-105519-serwera-www-iis/",
+        "summary": "CERT Polska poinformował o krytycznej luce CVE-2026-105519 w serwerze IIS, pozwalającej atakującemu bez uwierzytelnienia obejść ograniczenia i potencjalnie zdalnie wykonać kod. Luka jest aktywnie wykorzystywana, a Microsoft wydał awaryjną łatkę wymagającą ponownego uruchomienia. Po aktualizacji zaleca się rotację kluczy machineKey, aby zablokować ewentualny dostęp napastnika.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-15",
+        "source": "cyberdefence24.pl",
+        "title": "NASA i Departament Energii USA ofiarami cyberataków z użyciem AI",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/nasa-i-departament-energii-usa-ofiarami-cyberatakow-z-uzyciem-ai",
+        "summary": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "whats_new": "Lukę CVE-2026-142748 wykorzystano w atakach na NASA, Departament Energii USA i Urząd Patentowy."
+      },
+      {
+        "date": "2026-12-15",
+        "source": "thehackernews.com",
+        "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+        "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+        "summary": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-15",
+        "source": "securityweek.com",
+        "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+        "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+        "summary": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-15",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+        "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+        "summary": "NASA, Departament Energii USA i Urząd Patentowy zostały zaatakowane przez cyberprzestępców wykorzystujących lukę CVE-2026-142748 w Microsoft IIS. Luka znajduje się w katalogu CISA KEV i ponad 300 instytucji może być zagrożonych. CERT Polska zaleca niezwłoczną instalację aktualizacji i ponowne uruchomienie serwerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-16",
+        "source": "bleepingcomputer.com",
+        "title": "Trend Micro discloses data breach after NemesIIS attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+        "summary": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę w Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+        "whats_new": "Trend Micro potwierdził wyciek ponad 50 000 zasobów i kradzież poświadczeń klientów w ataku na lukę CVE-2026-142748."
+      },
+      {
+        "date": "2026-12-16",
+        "source": "thehackernews.com",
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "summary": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę w Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-16",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "summary": "Trend Micro poinformowało o wycieku danych po ataku wykorzystującym lukę w Microsoft IIS NemesIIS (CVE-2026-142748). Luka była aktywnie wykorzystywana w atakach od 8 grudnia, dotknęła ponad 50 000 zasobów firmy i umożliwiła kradzież poświadczeń klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "therecord.media",
+        "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+        "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+        "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "securityweek.com",
+        "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+        "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na giganta cyberbezpieczeństwa. Trend Micro potwierdza wyciek danych",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-giganta-cyberbezpieczenstwa-trend-micro-potwierdza-wyciek-danych",
+        "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "kapitanhack.pl",
+        "title": "Włamanie do Trend Micro. Krytyczna luka w Microsoft IIS doprowadziła do wycieku danych klientów i partnerów",
+        "link": "https://kapitanhack.pl/wlamanie-do-trend-micro-krytyczna-luka-w-microsoft-iis-doprowadzila-do-wycieku-danych-klientow-i-partnerow/",
+        "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "bleepingcomputer.com",
+        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+        "summary": "Badacze zgłosili, że luka CVE-2026-142748 w Microsoft IIS, znana jako NemesIIS, umożliwia atak bez uwierzytelnienia jednym żądaniem HTTP i jest aktywnie wykorzystywana przez grupy ransomware, które w niektórych przypadkach szyfrują systemy w mniej niż 24 godziny. Luka została zgłoszona 9 grudnia, a już w grudniowych aktualizacjach Patch Tuesday Microsoft wydał poprawkę.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-18",
+        "source": "bleepingcomputer.com",
+        "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+        "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+        "summary": "Zespół ThreatLocker ujawnił exploit NemesIIS (CVE-2026-142748), krytyczną lukę zdalnego wykonania kodu w klasycznym ASP.NET na IIS, wykorzystywaną do ataków ransomware i kradzieży kluczy ASP.NET. Microsoft wydał łatkę 8 grudnia, a ataki były obserwowane od 9 grudnia.",
+        "whats_new": "Zespół ThreatLocker ujawnił, że luka CVE-2026-142748 umożliwia kradzież kluczy ASP.NET."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "securityweek.com",
+        "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+        "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+        "summary": "Zespół ThreatLocker ujawnił exploit NemesIIS (CVE-2026-142748), krytyczną lukę zdalnego wykonania kodu w klasycznym ASP.NET na IIS, wykorzystywaną do ataków ransomware i kradzieży kluczy ASP.NET. Microsoft wydał łatkę 8 grudnia, a ataki były obserwowane od 9 grudnia.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-21",
+        "source": "nemesiis.org",
+        "title": "Krytyczna luka NemesIIS jest wykorzystywana w atakach ransomware",
+        "link": "https://nemesiis.org/",
+        "summary": "Searchlight opisało lukę logiczną NemesIIS w ASP.NET, umożliwiającą wykonanie kodu bez uwierzytelnienia i interakcji użytkownika, a jej eksploatacja w rzeczywistych atakach została udokumentowana 9 grudnia. Luka dotyczy wszystkich aplikacji używających dynamicznej kompilacji w ASP.NET i wymaga aktualizacji .NET Framework.",
+        "whats_new": "Searchlight opisało lukę jako logiczną i podkreśliło, że dotyczy wszystkich aplikacji ASP.NET z dynamiczną kompilacją."
+      }
+    ],
+    "terms": [
+      "H015",
+      "H093",
+      "H150",
+      "H153",
+      "H154",
+      "H159",
+      "H164",
+      "H166",
+      "H349",
+      "H411",
+      "H434"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 2,
+    "title": "Krytyczna podatność w Microsoft Exchange. Zagrożona poczta elektroniczna",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+    "summary": "Podatność zero-day CVE-2026-145693 w Outlook Web Access dla Microsoft Exchange Server pozwala czytać i wysyłać e-maile w imieniu ofiary. Niezalogowany atakujący wykorzystuje błąd XSS w aktywnych atakach, o czym Microsoft poinformował 4 grudnia 2026 roku. Luka znajduje się w katalogu CISA KEV. Dostępne jest tymczasowe obejście problemu, a stała aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 12,
+    "sources": 8,
+    "first_date": "2026-12-08",
+    "kev": [
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "cves": [
+      "CVE-2026-116709",
+      "CVE-2026-116711",
+      "CVE-2026-116713",
+      "CVE-2026-118158",
+      "CVE-2026-122804",
+      "CVE-2026-130143",
+      "CVE-2026-130228",
+      "CVE-2026-130273",
+      "CVE-2026-141671",
+      "CVE-2026-145693",
+      "CVE-2026-42897"
+    ],
+    "links": [
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+      "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-08",
+        "source": "bleepingcomputer.com",
+        "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-08",
+        "source": "thehackernews.com",
+        "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+        "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-08",
+        "source": "securityweek.com",
+        "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+        "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+        "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-08",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+        "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+        "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-08",
+        "source": "securityweek.com",
+        "title": "US Power Giant NRG Reveals Customer Data Theft",
+        "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+        "summary": "Microsoft ostrzegł o luce zero-day CVE-2026-145693 w Exchange Server, która pozwala na ataki XSS na użytkowników OWA i jest już wykorzystywana w atakach. Dostępne jest tymczasowe obejście problemu, ale nie jest to stała aktualizacja zabezpieczeń.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-09",
+        "source": "cyberdefence24.pl",
+        "title": "Krytyczna podatność w Microsoft Exchange. Zagrożona poczta elektroniczna",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krytyczna-podatnosc-w-microsoft-exchange-zagrozona-poczta-elektroniczna",
+        "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "whats_new": "Luka CVE-2026-145693 w Exchange umożliwia atakującemu bez uwierzytelnienia odczytywanie i wysyłanie e-maili w imieniu ofiary."
+      },
+      {
+        "date": "2026-12-09",
+        "source": "kapitanhack.pl",
+        "title": "Nowy zero-day w Microsoft Exchange. Luka CVE-2026-145693 jest aktywnie wykorzystywana, a poprawki nie ma",
+        "link": "https://kapitanhack.pl/nowy-zero-day-w-microsoft-exchange-luka-cve-2026-145693-jest-aktywnie-wykorzystywana-a-poprawki-nie-ma/",
+        "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-09",
+        "source": "thehackernews.com",
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-09",
+        "source": "bleepingcomputer.com",
+        "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+        "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-09",
+        "source": "krebsonsecurity.com",
+        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "summary": "Microsoft poinformował 4 grudnia 2026 r., że w Outlook Web Access serwera Exchange występuje krytyczna podatność XSS CVE-2026-145693, już wykorzystywana w atakach. Luka pozwala atakującemu bez uwierzytelnienia odczytywać i wysyłać e-maile w imieniu ofiary. Aktualizacja bezpieczeństwa jest dostępna tylko dla Exchange Server Subscription Edition.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-14",
+        "source": "crowdstrike.com",
+        "title": "W grudniu Microsoft załatał 1314 podatności, w tym cztery typu 0-day",
+        "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+        "summary": "Microsoft wydał w grudniu 2026 aktualizację zabezpieczeń, w której załatano 1 314 podatności, w tym cztery luki zero-day, m.in. CVE-2026-116709 i CVE-2026-116711 umożliwiające zdalne wykonanie kodu w Hyper-V. Luka znajduje się w katalogu CISA KEV i jest wykorzystywana w atakach.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-14",
+        "source": "moje.cert.pl",
+        "title": "Podatność XSS w Microsoft Exchange Server SE wykorzystywana w atakach",
+        "link": "https://moje.cert.pl/komunikaty/2026/224/podatnosc-xss-w-microsoft-exchange-server-se-wykorzystywana-w-atakach/",
+        "summary": "Microsoft wydał w grudniu 2026 aktualizację zabezpieczeń, w której załatano 1 314 podatności, w tym cztery luki zero-day, m.in. CVE-2026-116709 i CVE-2026-116711 umożliwiające zdalne wykonanie kodu w Hyper-V. Luka znajduje się w katalogu CISA KEV i jest wykorzystywana w atakach.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H089",
+      "H150",
+      "H154",
+      "H159",
+      "H164"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 3,
+    "title": "Giełda Coinbase zhakowana. Kryptowaluty skradziono w Boże Narodzenie",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gielda-coinbase-zhakowana-skradziono-kryptowaluty-w-boze-narodzenie",
+    "summary": "W Boże Narodzenie sprawcy wykorzystali błąd w przetwarzaniu depozytów giełdy Coinbase. Cyberprzestępcy ukradli korporacyjne kryptowaluty o wartości około 80 milionów dolarów. Atak nie objął środków klientów, lecz w osobnym incydencie u dostawcy AU10TIX wyciekły dane KYC 17 382 mieszkańców Teksasu. Firma usunęła lukę w przetwarzaniu depozytów tego samego dnia.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 12,
+    "sources": 5,
+    "first_date": "2026-12-22",
+    "kev": [
+      "CVE-2026-145459"
+    ],
+    "cves": [
+      "CVE-2026-145459"
+    ],
+    "links": [
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gielda-coinbase-zhakowana-skradziono-kryptowaluty-w-boze-narodzenie",
+      "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-22",
+        "source": "bleepingcomputer.com",
+        "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+        "summary": "Coinbase poinformowało, że w wyniku ataku na dostawcę usług weryfikacji tożsamości AU10TIX wykradziono dane KYC 17 382 mieszkańców Teksasu. Atak nie dotyczył systemów Coinbase, a sprawcy wykorzystali lukę w platformie AU10TIX.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-22",
+        "source": "thehackernews.com",
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+        "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "summary": "Apple wydało aktualizacje iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1 i Safari 27.3.1, które naprawiają lukę CVE-2026-145459 w MobileBackup umożliwiającą wykonanie kodu przy przetwarzaniu złośliwej bazy SQLite. Firma wskazała, że luka mogła być wykorzystywana w wysoce ukierunkowanych atakach na wybrane osoby przed wersją iOS 27.3.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-23",
+        "source": "bleepingcomputer.com",
+        "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "summary": "Apple wydało aktualizacje iOS 27.3.1 oraz iPadOS 27.3.1, aby naprawić zero-day CVE-2026-145459 w komponencie MobileBackup, który był wykorzystywany w wysoce ukierunkowanych atakach. Luka pozwalała na wykonanie dowolnego kodu przy przetwarzaniu złośliwej bazy SQLite.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-23",
+        "source": "securityweek.com",
+        "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+        "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+        "summary": "Apple wydało aktualizacje iOS 27.3.1 oraz iPadOS 27.3.1, aby naprawić zero-day CVE-2026-145459 w komponencie MobileBackup, który był wykorzystywany w wysoce ukierunkowanych atakach. Luka pozwalała na wykonanie dowolnego kodu przy przetwarzaniu złośliwej bazy SQLite.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-26",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+        "summary": "Atakujący wykorzystali lukę w przetwarzaniu depozytów Coinbase, aby wyciągnąć własne środki. Firma potwierdziła utratę niewielkiej kwoty i poinformowała, że luka została naprawiona oraz że konta klientów nie zostały naruszone.",
+        "whats_new": "Wykorzystanie luki w przetwarzaniu depozytów Coinbase doprowadziło do wyciągnięcia własnych środków przez atakujących, co potwierdziło naruszenie systemu."
+      },
+      {
+        "date": "2026-12-28",
+        "source": "cyberdefence24.pl",
+        "title": "Giełda Coinbase zhakowana. Kryptowaluty skradziono w Boże Narodzenie",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gielda-coinbase-zhakowana-skradziono-kryptowaluty-w-boze-narodzenie",
+        "summary": "W dniu Bożego Narodzenia sprawcy wykorzystali lukę w platformie Coinbase, co pozwoliło na kradzież korporacyjnych środków kryptowalutowych o wartości ok. 80 mln USD. Luka została usunięta tego samego dnia, a Coinbase potwierdziło, że incydent nie wpływa na środki klientów.",
+        "whats_new": "Sprawcy skradli w dniu Bożego Narodzenia 80 mln USD w kryptowalutach z korporacyjnych środków Coinbase, wykorzystując lukę usuniętą tego samego dnia."
+      },
+      {
+        "date": "2026-12-28",
+        "source": "bleepingcomputer.com",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "summary": "W dniu Bożego Narodzenia sprawcy wykorzystali lukę w platformie Coinbase, co pozwoliło na kradzież korporacyjnych środków kryptowalutowych o wartości ok. 80 mln USD. Luka została usunięta tego samego dnia, a Coinbase potwierdziło, że incydent nie wpływa na środki klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-29",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+        "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+        "summary": "Apple wydało aktualizację iOS i iPadOS naprawiającą lukę CVE-2026-145459, która umożliwia wykonanie kodu w procesie MobileBackup. Producent poinformował, że podatność może być wykorzystywana w zaawansowanych atakach. W tym samym czasie Coinbase zgłosiło kradzież ponad 80 mln USD w kryptowalutach w wyniku incydentu bezpieczeństwa.",
+        "whats_new": "Pojawia się potwierdzenie, że Coinbase straciło ponad 80 mln USD w kryptowalutach w wyniku incydentu bezpieczeństwa."
+      },
+      {
+        "date": "2026-12-29",
+        "source": "therecord.media",
+        "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+        "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+        "summary": "Apple wydało aktualizację iOS i iPadOS naprawiającą lukę CVE-2026-145459, która umożliwia wykonanie kodu w procesie MobileBackup. Producent poinformował, że podatność może być wykorzystywana w zaawansowanych atakach. W tym samym czasie Coinbase zgłosiło kradzież ponad 80 mln USD w kryptowalutach w wyniku incydentu bezpieczeństwa.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-29",
+        "source": "bleepingcomputer.com",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "summary": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach Halo PSA jest wykorzystywana bez uwierzytelnienia i umożliwia zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie łatek, które wprowadzono w hostowanych wersjach.",
+        "whats_new": "Luka zero-day w Halo PSA umożliwia niezalogowane zdalne wykonanie kodu z uprawnieniami SYSTEM."
+      },
+      {
+        "date": "2026-12-29",
+        "source": "thehackernews.com",
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+        "summary": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach Halo PSA jest wykorzystywana bez uwierzytelnienia i umożliwia zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie łatek, które wprowadzono w hostowanych wersjach.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-29",
+        "source": "securityweek.com",
+        "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+        "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+        "summary": "Halo ostrzegło, że krytyczna luka zero-day w niezałatanych, samodzielnie hostowanych instalacjach Halo PSA jest wykorzystywana bez uwierzytelnienia i umożliwia zdalne wykonanie kodu z uprawnieniami SYSTEM. Dostawca zaleca wyłączenie własnych instancji i zastosowanie łatek, które wprowadzono w hostowanych wersjach.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H150",
+      "H153",
+      "H159",
+      "H164",
+      "H372",
+      "H411"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 4,
+    "title": "Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+    "link": "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/",
+    "summary": "Sprawcy podający się za rekruterów na LinkedIn zaatakowali dewelopera firmy 1Password. Atakujący przekazali złośliwe zadanie programistyczne na prywatny komputer, przejęli token OAuth GitHub CLI i pobrali dane. W wyniku incydentu wyciekły imiona, nazwiska i adresy e-mail klientów, lecz sejfy pozostały bezpieczne. Osobny błąd ujawniający dane we wtyczce poprawiono w wersjach 8.12.48.25 oraz 8.12.50.20.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 8,
+    "sources": 7,
+    "first_date": "2026-12-19",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/",
+      "https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/",
+      "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "source": "sekurak.pl",
+        "title": "Włamanie do 1Password rozpoczęło się od fałszywej rekrutacji na LinkedIn.",
+        "link": "https://sekurak.pl/wlamanie-do-1password-rozpoczelo-sie-od-falszywej-rekrutacji-na-linkedin/",
+        "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "1Password links November security breach to fake job interview",
+        "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "securityweek.com",
+        "title": "Fake Job Interview Led to 1Password Data Breach",
+        "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+        "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "Side-channel attack could leak 1Password vault data to any site",
+        "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+        "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "thehackernews.com",
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "summary": "Fałszywy rekruter z LinkedIn skontaktował się z programistą 1Password i przekazał mu złośliwe zadanie programistyczne na prywatnym komputerze. Atakujący wykradli token OAuth GitHub CLI, pobrali dane i wprowadzili złośliwy kod do repozytorium.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-23",
+        "source": "niebezpiecznik.pl",
+        "title": "Atak na 1Password to cenna lekcja, ale wnioski z niej są inne niż sądzicie",
+        "link": "https://niebezpiecznik.pl/post/atak-na-1password-to-cenna-lekcja-ale-wnioski-z-niej-sa-inne-niz-sadzicie/",
+        "summary": "1Password odnotował atak, w wyniku którego wykradnięto imiona, nazwiska i adresy e-mail klientów, ale sejfy i klucze szyfrujące pozostały nienaruszone. Według nieoficjalnych informacji atak umożliwił phishing skierowany do użytkowników menedżera haseł. Firma przywróciła usługi z kopii i nie wymagała działań od klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-23",
+        "source": "kapitanhack.pl",
+        "title": "Atak na 1Password rozpoczął się od fałszywej rekrutacji. Hakerzy przejęli konto dewelopera i wdrożyli złośliwy kod na produkcję",
+        "link": "https://kapitanhack.pl/atak-na-1password-rozpoczal-sie-od-falszywej-rekrutacji-hakerzy-przejeli-konto-dewelopera-i-wdrozyli-zlosliwy-kod-na-produkcje/",
+        "summary": "1Password odnotował atak, w wyniku którego wykradnięto imiona, nazwiska i adresy e-mail klientów, ale sejfy i klucze szyfrujące pozostały nienaruszone. Według nieoficjalnych informacji atak umożliwił phishing skierowany do użytkowników menedżera haseł. Firma przywróciła usługi z kopii i nie wymagała działań od klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-28",
+        "source": "terra.security",
+        "title": "Luka we wtyczce 1Password mogła doporowadzić do wyciek danych",
+        "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "summary": "Badacze wykazali, że wtyczka 1Password ujawnia imiona, adresy e-mail i cztery cyfry kart na każdej odwiedzanej stronie przy odblokowanym sejfie. Poprawki zostały wydane w wersjach 8.12.48.25 (karty) i 8.12.50.20 (imiona), a dalsze wycieki e-mailów można ograniczyć, wyłączając odpowiednią opcję w ustawieniach.",
+        "whats_new": "Wtyczka 1Password wyciekała imiona, adresy e-mail i cztery cyfry kart kredytowych przy odwiedzanych stronach."
+      }
+    ],
+    "terms": [
+      "H042",
+      "H221",
+      "H411"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 5,
+    "title": "Krytyczna podatność CVE-2026-131524 w serwerze webowym VPN Cisco Secure Firewall ASA oraz FTD używana w realnych atakach.",
+    "link": "https://sekurak.pl/krytyczna-podatnosc-cve-2026-131524-w-serwerze-webowym-vpn-cisco-secure-firewall-asa-oraz-ftd-uzywana-w-realnych-atakach/",
+    "summary": "Krytyczna podatność CVE-2026-131524 w serwerze VPN urządzeń Cisco ASA i FTD pozwala bez uwierzytelnienia zdalnie wykonać kod z uprawnieniami root. Luka o ocenie CVSS 10,0 jest aktywnie wykorzystywana w atakach. Podatność znajduje się w katalogu CISA KEV. Producent wydał poprawki w aktualizacjach oprogramowania 16 września i nie udostępnił dla niej obejścia.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 7,
+    "sources": 5,
+    "first_date": "2026-12-17",
+    "kev": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "cves": [
+      "CVE-2026-120017",
+      "CVE-2026-131524"
+    ],
+    "links": [
+      "https://sekurak.pl/krytyczna-podatnosc-cve-2026-131524-w-serwerze-webowym-vpn-cisco-secure-firewall-asa-oraz-ftd-uzywana-w-realnych-atakach/",
+      "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-17",
+        "source": "thehackernews.com",
+        "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+        "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+        "summary": "Cisco ostrzegło przed aktywnym wykorzystywaniem krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD. Luka umożliwia zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Znajduje się ona w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji zabezpieczeń. Urządzenia podatne to te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "bleepingcomputer.com",
+        "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+        "summary": "Cisco ostrzegło przed aktywnym wykorzystywaniem krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD. Luka umożliwia zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Znajduje się ona w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji zabezpieczeń. Urządzenia podatne to te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-17",
+        "source": "securityweek.com",
+        "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+        "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+        "summary": "Cisco ostrzegło przed aktywnym wykorzystywaniem krytycznej podatności CVE-2026-131524 (CVSS 10,0) w firewallach ASA i FTD. Luka umożliwia zdalne wykonanie kodu z uprawnieniami root bez uwierzytelnienia. Znajduje się ona w katalogu CISA KEV, a łatka była dostępna od 16 września w ramach planowanej aktualizacji zabezpieczeń. Urządzenia podatne to te, które mają włączone SSL VPN lub IKEv2 remote-access VPN z usługami klienta.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-18",
+        "source": "bleepingcomputer.com",
+        "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+        "summary": "Atakujący wykorzystują krytyczną lukę uwierzytelniania w SAP NetWeaver AS ABAP (CVE-2026-120017), umożliwiającą obejście uwierzytelnienia i podszywanie się pod uprzywilejowane konta. Luka jest aktywnie wykorzystywana, mimo że SAP wydał poprawkę w listopadzie 2026 w Security Note 3849308.",
+        "whats_new": "Grupa atakuje lukę CVE-2026-120017 w SAP NetWeaver AS ABAP, pomimo dostępnej od listopada 2026 poprawki."
+      },
+      {
+        "date": "2026-12-18",
+        "source": "thehackernews.com",
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "summary": "Atakujący wykorzystują krytyczną lukę uwierzytelniania w SAP NetWeaver AS ABAP (CVE-2026-120017), umożliwiającą obejście uwierzytelnienia i podszywanie się pod uprzywilejowane konta. Luka jest aktywnie wykorzystywana, mimo że SAP wydał poprawkę w listopadzie 2026 w Security Note 3849308.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-23",
+        "source": "sekurak.pl",
+        "title": "Krytyczna podatność CVE-2026-131524 w serwerze webowym VPN Cisco Secure Firewall ASA oraz FTD używana w realnych atakach.",
+        "link": "https://sekurak.pl/krytyczna-podatnosc-cve-2026-131524-w-serwerze-webowym-vpn-cisco-secure-firewall-asa-oraz-ftd-uzywana-w-realnych-atakach/",
+        "summary": "Cisco poinformowało o krytycznej luce CVE-2026-131524 w serwerze webowym VPN urządzeń ASA i FTD, której aktywne wykorzystanie odnotowano w atakach. Luka umożliwia atakującemu bez uwierzytelnienia wykonanie kodu z uprawnieniami root lub przeprowadzenie ataku DoS, a łatka została udostępniona 16 września.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-26",
+        "source": "sec.cloudapps.cisco.com",
+        "title": "Krytyczna luka w serwerze webowym VPN Cisco Secure Firewall ASA i FTD",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+        "summary": "Cisco opublikowało komunikat bezpieczeństwa o krytycznej luku w serwerze webowym VPN urządzeń ASA i FTD (CVE-2026-131524), umożliwiającej atakującemu bez uwierzytelnienia wykonanie dowolnego kodu jako root lub wywołanie ataku typu DoS. Luka była już wykorzystywana w atakach i nie ma dla niej obejścia, a poprawki zostały udostępnione w aktualizacjach oprogramowania.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H090",
+      "H097",
+      "H150",
+      "H151",
+      "H153",
+      "H154",
+      "H164",
+      "H166",
+      "H189",
+      "H322",
+      "H351",
+      "H724"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 6,
+    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "summary": "Nieznani sprawcy wykradli kod modeli sztucznej inteligencji Gemini 4 Hydrogen i Gemini 4 Carbon z chmurowego środowiska testowego Google. Włamanie dokonano przy wykorzystaniu luki związanej z poświadczeniami pracownika. Zespół Google zablokował dostęp sprawcom i nie wykrył modyfikacji modeli ani wycieku danych klientów.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 6,
+    "sources": 5,
+    "first_date": "2026-12-30",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-30",
+        "source": "thehackernews.com",
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "bleepingcomputer.com",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "securityweek.com",
+        "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+        "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+        "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "sekurak.pl",
+        "title": "Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon).",
+        "link": "https://sekurak.pl/niezydentyfikowani-atakujacy-wykradli-kod-modeli-ai-od-google-gemini-4-hydrogen-oraz-gemini-4-carbon/",
+        "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "cyberdefence24.pl",
+        "title": "Google wprowadza ograniczenia w Gemini. Chodzi o bezpieczeństwo kryptografii",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/google-wprowadza-ograniczenia-w-gemini-chodzi-o-bezpieczenstwo-kryptografii",
+        "summary": "Google poinformowało, że nieznany sprawca wykorzystał lukę związaną z poświadczeniami pracownika i włamał się do środowiska testowego w chmurze, kradnąc kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zablokowała dostęp sprawcy i nie wykryła modyfikacji modeli ani wycieku danych klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-31",
+        "source": "cyberdefence24.pl",
+        "title": "Kradzież kodu modeli Gemini. Atakujący włamali się do chmury Google'a",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea",
+        "summary": "Google ogłosiło włamanie do środowiska testowego Gemini w chmurze, w wyniku którego hakerzy skopiowali kod modeli Gemini 4 Hydrogen i Gemini 4 Carbon. Firma nie wykryła wycieku danych użytkowników ani modyfikacji modeli i zablokowała dostęp sprawcy.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H372"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 7,
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "summary": "Firma Redis potwierdziła cyberatak, w wyniku którego wyciekły poświadczenia i zagrożone zostały dane klientów. Sprawca odczytał poświadczenia z repozytoriów, wykorzystując złośliwy workflow w GitHub Actions. Do 18 grudnia firma Redis wyłączyła usługę GitHub Actions oraz obróciła klucze. Nie wykryto modyfikacji pakietów ani obrazów kontenerów.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 5,
+    "sources": 4,
+    "first_date": "2026-12-18",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-18",
+        "source": "securityweek.com",
+        "title": "Redis Development Systems Hacked, Customer Data Exposed",
+        "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+        "summary": "Redis potwierdziło cyberatak, w którym zagrożony został dostęp do danych klientów poprzez złośliwy przepływ pracy w GitHub Actions. Atakujący odczytał poświadczenia z wewnętrznych i publicznych repozytoriów, a firma wyłączyła GitHub Actions i obróciła klucze. Nie wykryto modyfikacji pakietów ani obrazów kontenerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-18",
+        "source": "bleepingcomputer.com",
+        "title": "Redis suffers security breach exposing customer database backups",
+        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "summary": "Redis potwierdziło cyberatak, w którym zagrożony został dostęp do danych klientów poprzez złośliwy przepływ pracy w GitHub Actions. Atakujący odczytał poświadczenia z wewnętrznych i publicznych repozytoriów, a firma wyłączyła GitHub Actions i obróciła klucze. Nie wykryto modyfikacji pakietów ani obrazów kontenerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-18",
+        "source": "thehackernews.com",
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "summary": "Redis potwierdziło cyberatak, w którym zagrożony został dostęp do danych klientów poprzez złośliwy przepływ pracy w GitHub Actions. Atakujący odczytał poświadczenia z wewnętrznych i publicznych repozytoriów, a firma wyłączyła GitHub Actions i obróciła klucze. Nie wykryto modyfikacji pakietów ani obrazów kontenerów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-22",
+        "source": "thehackernews.com",
+        "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+        "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+        "summary": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w atakach, a poprawka nie jest jeszcze dostępna.",
+        "whats_new": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek w ramach kampanii SoftSeal."
+      },
+      {
+        "date": "2026-12-22",
+        "source": "stepsecurity.io",
+        "title": "Przejęte konta dwóch inżynierów Redis posłużyły do ataku na repozytoria",
+        "link": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+        "summary": "Microsoft 365 zawiera lukę umożliwiającą podszywanie się pod ponad 100 marek i obejście uwierzytelniania e-mail w ramach kampanii SoftSeal. Luka jest wykorzystywana w atakach, a poprawka nie jest jeszcze dostępna.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H049",
+      "H207",
+      "H725"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 8,
+    "title": "Comarch informuje o incydencie / potencjalnym wycieku w swojej platformie Business Intelligence (BI Point). Incydentem dotknięte są dane finansowe / biznesowe / osobowe.",
+    "link": "https://sekurak.pl/comarch-informuje-o-incydencie-potencjalnym-wycieku-w-swojej-platformie-business-intelligence-bi-point-incydentem-dotkniete-sa-dane-finansowe-biznesowe-osobowe/",
+    "summary": "W platformie Comarch BI Point doszło do nieuprawnionego dostępu do danych biznesowych i osobowych klientów. Incydent wykryto 7 grudnia 2026 roku, gdy sprawcy przeglądali tabele z informacjami o kontrahentach, sprzedaży i zakupach. Firma Comarch wyłączyła usługę BI Point w celu zabezpieczenia środowiska.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 5,
+    "sources": 3,
+    "first_date": "2026-12-03",
+    "kev": [
+      "CVE-2026-16232"
+    ],
+    "cves": [
+      "CVE-2026-16232"
+    ],
+    "links": [
+      "https://sekurak.pl/comarch-informuje-o-incydencie-potencjalnym-wycieku-w-swojej-platformie-business-intelligence-bi-point-incydentem-dotkniete-sa-dane-finansowe-biznesowe-osobowe/",
+      "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/",
+      "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-03",
+        "source": "sekurak.pl",
+        "title": "Co najmniej 22 organizacje dotknięte cyberatakiem na Check Point Security Management (CVE-2026-16232). Kulisy kampanii GT13",
+        "link": "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/",
+        "summary": "Grupa GT13 skutecznie zaatakowała co najmniej 22 organizacje, wykorzystując lukę w serwerach Check Point Security Management. Aktywność zaobserwowano między 17 października a 2 listopada 2026 r., a atakujący używali 99 adresów IP oraz narzędzi opartych na sztucznej inteligencji. Celem kampanii była eksfiltracja danych oraz zapewnienie stałego dostępu do infrastruktury.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "sekurak.pl",
+        "title": "Comarch informuje o incydencie / potencjalnym wycieku w swojej platformie Business Intelligence (BI Point). Incydentem dotknięte są dane finansowe / biznesowe / osobowe.",
+        "link": "https://sekurak.pl/comarch-informuje-o-incydencie-potencjalnym-wycieku-w-swojej-platformie-business-intelligence-bi-point-incydentem-dotkniete-sa-dane-finansowe-biznesowe-osobowe/",
+        "summary": "W dniu 7 grudnia 2026 r. wykryto nieuprawniony dostęp do platformy Comarch BI Point i wyłączono usługę. Atakujący przeglądali tabele z informacjami o kontrahentach, sprzedaży i zakupach, co może obejmować dane organizacji klientów.",
+        "whats_new": "W dniu 7 grudnia 2026 r. wykryto nieuprawniony dostęp do platformy Comarch BI Point i wyłączono usługę."
+      },
+      {
+        "date": "2026-12-19",
+        "source": "cyberdefence24.pl",
+        "title": "Incydent w Comarch BI Point. Zagrożone dane klientów",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/incydent-w-comarch-bi-point-zagrozone-dane-klientow",
+        "summary": "W dniu 7 grudnia 2026 r. wykryto nieuprawniony dostęp do platformy Comarch BI Point i wyłączono usługę. Atakujący przeglądali tabele z informacjami o kontrahentach, sprzedaży i zakupach, co może obejmować dane organizacji klientów.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-29",
+        "source": "securityweek.com",
+        "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+        "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+        "summary": "Vodafone poinformował o cyberataku wykrytym 22 grudnia 2026 r., w którym nieuprawnione osoby uzyskały dostęp do ograniczonych danych części klientów, w tym danych bankowych. Atak nie wpłynął na usługi komunikacyjne, a firma wyłączyła zainfekowane systemy i powiadomiła klientów.",
+        "whats_new": "Vodafone poinformował o cyberataku z 22 grudnia 2026 r., w którym nieuprawnione osoby uzyskały dostęp do danych części klientów."
+      },
+      {
+        "date": "2026-12-29",
+        "source": "cyberdefence24.pl",
+        "title": "Cyberatak na Vodafone. Dane bankowe klientów zagrożone",
+        "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/cyberatak-na-vodafone-dane-bankowe-klientow-zagrozone",
+        "summary": "Vodafone poinformował o cyberataku wykrytym 22 grudnia 2026 r., w którym nieuprawnione osoby uzyskały dostęp do ograniczonych danych części klientów, w tym danych bankowych. Atak nie wpłynął na usługi komunikacyjne, a firma wyłączyła zainfekowane systemy i powiadomiła klientów.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H150"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 9,
+    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "summary": "Podatność CVE-2026-152654 w urządzeniach SonicWall SMA 1000 umożliwia obejście uwierzytelniania w API zarządzania. Pierwsze ostrzeżenia o próbach ataków pojawiły się 19 grudnia, a 31 grudnia luka trafiła do katalogu CISA KEV. Ataki na podstawie tej podatności mają charakter aktywny. Producent usunął lukę w wersji 12.4.3-04052.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 5,
+    "sources": 3,
+    "first_date": "2026-12-19",
+    "kev": [
+      "CVE-2026-139968",
+      "CVE-2026-152654"
+    ],
+    "cves": [
+      "CVE-2026-139968",
+      "CVE-2026-152654"
+    ],
+    "links": [
+      "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-19",
+        "source": "thehackernews.com",
+        "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+        "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+        "summary": "SonicWall ostrzegł przed próbami wykorzystania luki CVE-2026-152654 w serii SMA 1000, umożliwiającej obejście uwierzytelniania w API zarządzania. Łatka została wydana w wersji 12.4.3-04052 i wyżej.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "bleepingcomputer.com",
+        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "summary": "SonicWall ostrzegł przed próbami wykorzystania luki CVE-2026-152654 w serii SMA 1000, umożliwiającej obejście uwierzytelniania w API zarządzania. Łatka została wydana w wersji 12.4.3-04052 i wyżej.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-19",
+        "source": "securityweek.com",
+        "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+        "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+        "summary": "SonicWall ostrzegł przed próbami wykorzystania luki CVE-2026-152654 w serii SMA 1000, umożliwiającej obejście uwierzytelniania w API zarządzania. Łatka została wydana w wersji 12.4.3-04052 i wyżej.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-31",
+        "source": "securityweek.com",
+        "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+        "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+        "summary": "CISA dodała do katalogu KEV dwie podatności – CVE-2026-139968 w Six Apart Movable Type i CVE-2026-152654 w SonicWall SMA 1000 – które są wykorzystywane w atakach. Dodatkowo Rocket Software wydało łatkę w wersji 10.3.1.5, usuwając lukę bez uwierzytelnienia w Rocket Terminal Emulator Web Edition.",
+        "whats_new": "CISA dodała do katalogu KEV dwie podatności – CVE-2026-139968 i CVE-2026-152654 – a Rocket Software wydało łatkę."
+      },
+      {
+        "date": "2026-12-31",
+        "source": "thehackernews.com",
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "summary": "CISA dodała do katalogu KEV dwie podatności – CVE-2026-139968 w Six Apart Movable Type i CVE-2026-152654 w SonicWall SMA 1000 – które są wykorzystywane w atakach. Dodatkowo Rocket Software wydało łatkę w wersji 10.3.1.5, usuwając lukę bez uwierzytelnienia w Rocket Terminal Emulator Web Edition.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H150",
+      "H164",
+      "H166",
+      "H462",
+      "H725"
+    ]
+  },
+  {
+    "period": "2026-12",
+    "kind": "month",
+    "rank": 10,
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "summary": "Hakerzy zaatakowali serwery PaperCut NG oraz PaperCut MF w wieloetapowych atakach, wykorzystując sztuczną inteligencję. Sprawcy łącząc cztery luki zero-day uzyskali zdalne wykonanie kodu na serwerach internetowych. Dnia 30 grudnia producent wydał aktualizacje bezpieczeństwa, eliminujące siedem podatności. Lukę usunięto w wersjach 26.0.8 i 25.0.15.",
+    "story_model": "Gemini gemini-3.5-flash",
+    "articles": 5,
+    "sources": 3,
+    "first_date": "2026-12-25",
+    "kev": [],
+    "cves": [],
+    "links": [
+      "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-25",
+        "source": "bleepingcomputer.com",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "summary": "PaperCut ostrzega, że hakerzy wykorzystują rozwiązania oparte na sztucznej inteligencji do ataków wieloetapowych na serwery internetowe NG i MF, wykorzystując nieujawnione luki zero-day. Firma przygotowała poprawki i wydała wersje 26.0.8 oraz 25.0.15 w celu zabezpieczenia przed bieżącym wykorzystaniem podatności.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-25",
+        "source": "thehackernews.com",
+        "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+        "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "summary": "PaperCut ostrzega, że hakerzy wykorzystują rozwiązania oparte na sztucznej inteligencji do ataków wieloetapowych na serwery internetowe NG i MF, wykorzystując nieujawnione luki zero-day. Firma przygotowała poprawki i wydała wersje 26.0.8 oraz 25.0.15 w celu zabezpieczenia przed bieżącym wykorzystaniem podatności.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "bleepingcomputer.com",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "summary": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15, które usuwają siedem podatności. Cztery z nich łączono w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF dla systemów Windows, Linux i macOS.",
+        "whats_new": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15 usuwające siedem podatności, z czego cztery w atakach."
+      },
+      {
+        "date": "2026-12-30",
+        "source": "securityweek.com",
+        "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+        "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+        "summary": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15, które usuwają siedem podatności. Cztery z nich łączono w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF dla systemów Windows, Linux i macOS.",
+        "whats_new": null
+      },
+      {
+        "date": "2026-12-30",
+        "source": "thehackernews.com",
+        "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+        "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+        "summary": "PaperCut wydało aktualizacje bezpieczeństwa w wersjach 26.0.8 i 25.0.15, które usuwają siedem podatności. Cztery z nich łączono w atakach wieloetapowych umożliwiających zdalne wykonanie kodu na serwerach internetowych. Poprawki obejmują wszystkie wcześniejsze wersje NG i MF dla systemów Windows, Linux i macOS.",
+        "whats_new": null
+      }
+    ],
+    "terms": [
+      "H159",
+      "H693"
+    ]
+  }
+]

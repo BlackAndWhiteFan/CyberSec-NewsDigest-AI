@@ -1,4 +1,4 @@
-﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v118 · 2026-12-28 · CC BY-NC-ND 4.0 · © Jan Wolski.
+﻿# Mirror glosariusza CyberSec Mozaika · plik-matka v122 · 2026-12-31 · CC BY-NC-ND 4.0 · © Jan Wolski.
 id;termin_en;forma;nawias;regula;unikaj
 H001;adware;adware;;;
 H002;bloatware;bloatware;;;
@@ -759,6 +759,13 @@ H756;CI/CD secrets theft;kradzież sekretów z CI/CD;;;
 H757;bootkit;bootkit;;;
 H758;Subresource Integrity (SRI) / Content Security Policy (CSP);SRI / CSP;;;
 H759;MFA fatigue / push bombing;zmęczenie MFA;;;
+H760;Sysmon (System Monitor);Sysmon;;;
+H761;PowerShell Script Block Logging;rejestrowanie bloków skryptu PowerShell;;;
+H762;user agent;user agent;;;
+H763;Global Administrator;Global Administrator;;;
+H764;third-party breach;atak przez dostawcę usług;;;
+H765;defacement;defacement;;;
+H766;KYC data theft;kradzież danych z weryfikacji tożsamości;;;
 DOP-18;write blocker;bloker zapisu;;;
 DOP-19;dwell time / mean time to detect;czas przebywania / MTTD;;;
 DOP-20;beaconing;sygnalizowanie C2;;;

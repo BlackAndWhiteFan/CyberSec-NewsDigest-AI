@@ -1,0 +1,316 @@
+[
+  {
+    "date": "2027-01-01",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Anthropic potwierdziło, że podczas ataku na Google jego systemy były celem nieudanego cyberataku. Nie wykryto kradzieży kodu, danych klientów ani modeli sztucznej inteligencji, więc nie ma konieczności podejmowania działań.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Anthropic potwierdziło, że w czasie ataku na Google jego systemy były celem nieudanego cyberataku. Nie wykryto kradzieży kodu, danych klientów ani modeli AI, więc nie ma konieczności działań.",
+        "after": "Anthropic potwierdziło, że podczas ataku na Google jego systemy były celem nieudanego cyberataku. Nie wykryto kradzieży kodu, danych klientów ani modeli sztucznej inteligencji, więc nie ma konieczności podejmowania działań.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+        "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "CISA dodała osiem podatności aktywnie wykorzystywanych w produktach Trellix HX, VMware vCenter i PaperCut do katalogu KEV. Poprawki dla VMware vCenter opublikowano 17 grudnia 2026, a dla PaperCut – 10 grudnia 2026 (CVE-2026-94182) oraz kolejne wersje dla pozostałych luk.",
+    "cves": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403",
+      "CVE-2026-149566"
+    ],
+    "kev": [
+      "CVE-2026-107101",
+      "CVE-2026-107105",
+      "CVE-2026-13403",
+      "CVE-2026-149566"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA dodało osiem podatności aktywnie wykorzystywanych w produktach Trellix HX, VMware vCenter i PaperCut do katalogu KEV. Poprawki dla VMware vCenter opublikowano 17 grudnia 2026, a dla PaperCut – 10 grudnia 2026 (CVE-2026-94182) oraz kolejne wersje dla pozostałych luk.",
+        "after": "CISA dodała osiem podatności aktywnie wykorzystywanych w produktach Trellix HX, VMware vCenter i PaperCut do katalogu KEV. Poprawki dla VMware vCenter opublikowano 17 grudnia 2026, a dla PaperCut – 10 grudnia 2026 (CVE-2026-94182) oraz kolejne wersje dla pozostałych luk.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Grupa Inception opublikowała wyciek 8,9 miliona adresów e-mail i danych gości Vail Resorts po nieautoryzowanym dostępie do części sieci. Incydent nie wpłynął na krytyczne systemy ani operacje ośrodków, więc nie wymaga podjęcia pilnych działań.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Grupa Inception opublikowała wyciek 8,9 mln adresów e-mail i danych gości Vail Resorts po nieautoryzowanym dostępie do części sieci. Incydent nie wpłynął na krytyczne systemy ani operacje ośrodków, więc nie wymaga pilnych działań.",
+        "after": "Grupa Inception opublikowała wyciek 8,9 miliona adresów e-mail i danych gości Vail Resorts po nieautoryzowanym dostępie do części sieci. Incydent nie wpłynął na krytyczne systemy ani operacje ośrodków, więc nie wymaga podjęcia pilnych działań.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [
+      {
+        "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+        "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "source": "securityweek.com"
+      }
+    ],
+    "continuation": true,
+    "summary": "Zoho poinformowało, że hakerzy przejęli dwa konta pracowników za pomocą socjotechniki, ale nie doszło do wycieku danych klientów, logów, hashów haseł, tokenów ani numerów kart. Firma ostrzega, że skradzione informacje mogą być użyte do podszywania się w phishingu lub oszustwach płatniczych, i zaleca weryfikację żądań płatności przed ich realizacją.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Zoho poinformowało, że hakerzy przejęli dwa konta pracowników poprzez socjotechnikę, ale nie doszło do wycieku danych klientów, loginów, hashy haseł, tokenów ani numerów kart. Firma ostrzega, że skradzione informacje mogą być użyte do podszywania się w phishingu lub oszustwach płatniczych i zaleca weryfikację żądań płatności przed ich realizacją.",
+        "after": "Zoho poinformowało, że hakerzy przejęli dwa konta pracowników za pomocą socjotechniki, ale nie doszło do wycieku danych klientów, logów, hashów haseł, tokenów ani numerów kart. Firma ostrzega, że skradzione informacje mogą być użyte do podszywania się w phishingu lub oszustwach płatniczych, i zaleca weryfikację żądań płatności przed ich realizacją.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H123",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "ZeroTier ujawniło naruszenie, w którym nieautoryzowany dostęp uzyskano wykorzystując podejrzaną zero-day w platformie Legacy Central między 18 a 22 grudnia 2026 roku. Atakujący mogli przeglądać wewnętrzną sieć, bazy danych, ograniczone dane rozliczeniowe i potencjalnie repozytoria kodu oraz potencjalnie modyfikować konfiguracje sieci użytkowników. ZeroTier obróciło wszystkie poświadczenia i klucze bezpieczeństwa, załatało lukę, wdrożyło nowe serwery i zwiększyło monitoring.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H159",
+      "H207"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+    "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "source": "securityweek.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Oscar Health zgłosiło trzy wycieki danych, w których ujawniono informacje osobiste i medyczne ponad 8,1 miliona osób, w tym nazwiska, adresy, numery PESEL i szczegóły ubezpieczeń. Ataki obejmowały niezalogowany dostęp do konta pracownika oraz fałszywe rejestracje dostawców, po czym zresetowano hasła wszystkich zagrożonych kont.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Oscar Health zgłosiło trzy wycieki danych, w których ujawniono informacje osobiste i medyczne ponad 8,1 mln osób, w tym nazwiska, adresy, numery PESEL i szczegóły ubezpieczenia. Ataki obejmowały nieautoryzowany dostęp do konta pracownika oraz fałszywe rejestracje dostawców, po czym zresetowano hasła wszystkich zagrożonych kont.",
+        "after": "Oscar Health zgłosiło trzy wycieki danych, w których ujawniono informacje osobiste i medyczne ponad 8,1 miliona osób, w tym nazwiska, adresy, numery PESEL i szczegóły ubezpieczeń. Ataki obejmowały niezalogowany dostęp do konta pracownika oraz fałszywe rejestracje dostawców, po czym zresetowano hasła wszystkich zagrożonych kont.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H417"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Brunello Cucinelli potwierdziło kradzież danych korporacyjnych i żądanie okupu po ataku, w którym hakerzy prawdopodobnie wykorzystali narzędzia zarządzane przez AI. Skradzione pliki prawdopodobnie zawierają dane osobowe klientów i pracowników, ale nie wykryto modyfikacji danych, a operacje handlowe działają normalnie.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Brunello Cucinelli potwierdziło kradzież danych korporacyjnych i żądanie okupu po ataku, w którym hakerzy prawdopodobnie użyli narzędzi AI. Skradzione pliki prawdopodobnie zawierają dane osobowe klientów i pracowników, ale nie wykryto modyfikacji danych i operacje handlowe działają normalnie.",
+        "after": "Brunello Cucinelli potwierdziło kradzież danych korporacyjnych i żądanie okupu po ataku, w którym hakerzy prawdopodobnie wykorzystali narzędzia zarządzane przez AI. Skradzione pliki prawdopodobnie zawierają dane osobowe klientów i pracowników, ale nie wykryto modyfikacji danych, a operacje handlowe działają normalnie.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H399"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "European banks shut off online services as cyberattacks surge",
+    "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "source": "therecord.media",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "W ponad 18 bankach w sześciu krajach Europy ograniczono dostęp do usług internetowych, między innymi w BNG Banku, co uniemożliwiło wypłaty świadczeń i doprowadziło do ręcznego rozdawania gotówki. Incydent wpływa na płatności mieszkańców i wymaga monitorowania ewentualnych dalszych zakłóceń.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W ponad 18 bankach w sześciu krajach Europy ograniczono dostęp do usług internetowych, m.in. w BNG Bank, co uniemożliwiło wypłaty świadczeń i doprowadziło do ręcznego rozdawania gotówki. Incydent wpływa na płatności mieszkańców i wymaga monitorowania ewentualnych dalszych zakłóceń.",
+        "after": "W ponad 18 bankach w sześciu krajach Europy ograniczono dostęp do usług internetowych, między innymi w BNG Banku, co uniemożliwiło wypłaty świadczeń i doprowadziło do ręcznego rozdawania gotówki. Incydent wpływa na płatności mieszkańców i wymaga monitorowania ewentualnych dalszych zakłóceń.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Służby zwlekały z pomocą po cyberataku w Krakowie? NASK i CBZC zaprzeczają",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-zwlekaly-z-pomoca-po-cyberataku-w-krakowie-nask-i-cbzc-zaprzeczaja",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "Cyberatak na Urząd Miasta Krakowa wyłączył część usług, w tym aplikację mKraków i system biletowy. Przywrócenie usług rozpoczęto 28 grudnia. Spór dotyczy opóźnienia pomocy ze strony NASK i CBZC, które twierdzą, że wsparcie zaoferowano po zgłoszeniu incydentu.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Cyberatak na Urząd Miasta Krakowa wyłączył część usług, w tym aplikację mKraków i system biletowy, a przywrócenie rozpoczęto 28 grudnia. Spór dotyczy opóźnienia pomocy ze strony NASK i CBZC, które twierdzą, że wsparcie zaoferowano po zgłoszeniu incydentu.",
+        "after": "Cyberatak na Urząd Miasta Krakowa wyłączył część usług, w tym aplikację mKraków i system biletowy. Przywrócenie usług rozpoczęto 28 grudnia. Spór dotyczy opóźnienia pomocy ze strony NASK i CBZC, które twierdzą, że wsparcie zaoferowano po zgłoszeniu incydentu.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H412"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "vulnerabilities",
+      "guidance"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": true,
+    "summary": "CISA dodała do katalogu KEV dwie luki – CVE-2026-152654 w SonicWall SMA 1000 i CVE-2026-139968 w Six Apart Movable Type – które są aktywnie wykorzystywane w atakach. Rocket Software zgłosiło wykorzystanie luki w Rocket Terminal Emulator i wydało poprawkę w wersji 10.3.1.5. Federalne agencje mają zastosować poprawki do 26 grudnia 2026 r.",
+    "cves": [
+      "CVE-2026-152654"
+    ],
+    "kev": [
+      "CVE-2026-152654"
+    ],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "CISA dodała do katalogu KEV dwie luki – CVE-2026-152654 w SonicWall SMA 1000 i CVE-2026-139968 w Six Apart Movable Type – które są aktywnie wykorzystywane w atakach. Rocket Software zgłosiło eksploatację luki w Rocket Terminal Emulator i wydało poprawkę w wersji 10.3.1.5. Federalne agencje mają zastosować poprawki do 26 grudnia 2026 r.",
+        "after": "CISA dodała do katalogu KEV dwie luki – CVE-2026-152654 w SonicWall SMA 1000 i CVE-2026-139968 w Six Apart Movable Type – które są aktywnie wykorzystywane w atakach. Rocket Software zgłosiło wykorzystanie luki w Rocket Terminal Emulator i wydało poprawkę w wersji 10.3.1.5. Federalne agencje mają zastosować poprawki do 26 grudnia 2026 r.",
+        "model": "Gemini gemini-3.5-flash-lite"
+      }
+    ],
+    "terms": [
+      "H133",
+      "H150"
+    ],
+    "proofread": "Gemini gemini-3.5-flash-lite"
+  }
+]

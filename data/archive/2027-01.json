@@ -312,5 +312,280 @@
       "H150"
     ],
     "proofread": "Gemini gemini-3.5-flash-lite"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "source": "bleepingcomputer.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [
+      {
+        "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+        "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+        "source": "thehackernews.com"
+      }
+    ],
+    "continuation": false,
+    "summary": "Nowy zestaw exploitów iOS 27 o nazwie d0wnp0ur atakuje iPhone’y poprzez Safari, wykorzystując lukę CVE-2026-132519 w WebKit, którą Apple załatała w iOS 27.3. Atakujący aktywnie używają zestawu, a jedyne zabezpieczenie to aktualizacja systemu do wersji 27.3 lub nowszej.",
+    "cves": [
+      "CVE-2026-132519"
+    ],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H150",
+      "H153"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities",
+      "threats"
+    ],
+    "score": 7,
+    "related": [],
+    "continuation": true,
+    "summary": "Foxit potwierdził naruszenie Admin Console przez lukę w autoryzacji między tenantami, co umożliwiło dostęp do ustawień i poświadczeń klientów. Firma wydała awaryjną łatkę, ale nie odwołuje istniejących sekretów, więc użytkownicy muszą usunąć sekrety i wyłączyć aplikację w Entra.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H198",
+      "H217"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Czarny grudzień 2026: 65 incydentów w 29 dni. Skąd ta fala wycieków i co teraz zrobić",
+    "link": "https://my127001.pl/czarny-grudzien-2026-wycieki-danych",
+    "source": "my127001.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Strona codziswyciek.pl odnotowała 65 incydentów w Polsce w grudniu 2026 roku, co stanowi ponad ośmiokrotność średniej miesięcznej liczby zgłoszeń.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Strona codziswycieklo.pl odnotowała 65 incydentów w Polsce w grudniu 2026, co stanowi ponad ośmiokrotność średniej miesięcznej liczby zgłoszeń.",
+        "after": "Strona codziswyciek.pl odnotowała 65 incydentów w Polsce w grudniu 2026 roku, co stanowi ponad ośmiokrotność średniej miesięcznej liczby zgłoszeń.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Cyberatak na francuską agencję rządową. Możliwy wyciek danych",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-francuska-agencje-rzadowa-mozliwy-wyciek-danych",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Francuska agencja rządowa France Titres została zaatakowana, usunięto wszystkie jej usługi i stronę internetową. W razie potwierdzenia wycieku danych incydent zostanie zgłoszony do CNIL i ANSSI.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Francuska agencja rządowa France Titres została zaatakowana, usunięto wszystkie jej usługi i stronę internetową, a w razie potwierdzenia wycieku danych incydent zostanie zgłoszony do CNIL i ANSSI.",
+        "after": "Francuska agencja rządowa France Titres została zaatakowana, usunięto wszystkie jej usługi i stronę internetową. W razie potwierdzenia wycieku danych incydent zostanie zgłoszony do CNIL i ANSSI.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Ostatnie cyberataki na banki: co 232 incydenty mówią o roku 2027",
+    "link": "https://socradar.io/blog/2026-cyberattacks-on-banks/",
+    "source": "socradar.io",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "SOCRadar zarejestrował 232 incydenty cybernetyczne w bankach i spółdzielniach kredytowych w 52 krajach w drugiej połowie 2026 roku. Większość ataków (pół) przeszła przez dostawców, a w grudniu odnotowano najwięcej awarii i kradzieży pieniędzy.",
+    "cves": [],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [],
+    "terms": [],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Krytyczna luka w MongoDB umożliwia resetowanie haseł administratorów",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "vulnerabilities"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "MongoDB Ops Manager zawiera krytyczną lukę CVE-2026-155101, która pozwala atakującemu bez uwierzytelnienia zresetować hasło konta Global Owner. Luka dotyczy wersji 8.0.0–8.0.28 i 9.0.0–9.0.2, a poprawka została wprowadzona w wersjach 8.0.29 i 9.0.3.",
+    "cves": [
+      "CVE-2026-155101"
+    ],
+    "kev": [],
+    "via": "Zaufana Trzecia Strona (Weekendowa lektura)",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "MongoDB Ops Manager ma krytyczną lukę CVE-2026-155101, pozwalającą atakującemu bez logowania zresetować hasło konta Global Owner. Luka dotyczy wersji 8.0.0-8.0.28 i 9.0.0-9.0.2, a poprawka jest w wersjach 8.0.29 i 9.0.3.",
+        "after": "MongoDB Ops Manager zawiera krytyczną lukę CVE-2026-155101, która pozwala atakującemu bez uwierzytelnienia zresetować hasło konta Global Owner. Luka dotyczy wersji 8.0.0–8.0.28 i 9.0.0–9.0.2, a poprawka została wprowadzona w wersjach 8.0.29 i 9.0.3.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H150"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "source": "thehackernews.com",
+    "categories": [
+      "critical",
+      "threats"
+    ],
+    "score": 5,
+    "related": [],
+    "continuation": false,
+    "summary": "Zapier poinformował o incydencie, w którym niezalogowany podmiot wykorzystał konto pracownika do dostępu do Lookera i wyciągnięcia danych klientów oraz konfiguracji API w 2026 roku. Firma wyłączyła dostęp, zablokowała sesje i wprowadziła wymóg SSO oraz MFA, a także udostępniła narzędzie do rotacji potencjalnie wyciekłych poświadczeń.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Zapier poinformował o incydencie, w którym nieautoryzowany podmiot użył konta pracownika do uzyskania dostępu do Lookera i wyciągnięcia danych klientów oraz konfiguracji API w 2026 roku. Firma wyłączyła dostęp, wyrevoke'owała sesje i wprowadziła wymóg SSO i MFA, a także udostępniła narzędzie do rotacji potencjalnie wyciekłych poświadczeń.",
+        "after": "Zapier poinformował o incydencie, w którym niezalogowany podmiot wykorzystał konto pracownika do dostępu do Lookera i wyciągnięcia danych klientów oraz konfiguracji API w 2026 roku. Firma wyłączyła dostęp, zablokowała sesje i wprowadziła wymóg SSO oraz MFA, a także udostępniła narzędzie do rotacji potencjalnie wyciekłych poświadczeń.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H205",
+      "H232",
+      "H462"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Wyciekły dane milionów Polaków w 2026 r. Prezes UODO ostrzega: może braknąć nam pieniędzy",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-milionow-polakow-w-2026-r-prezes-uodo-ostrzega-moze-braknac-nam-pieniedzy",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "Prezes UODO Mirosław Wróblewski poinformował, że w 2026 roku odnotowano ponad 51 tysiące zgłoszeń naruszeń ochrony danych, w tym masowy wyciek danych milionów Polaków. W sierpniu liczba zgłoszeń wyniosła ponad 22 tysiące, w październiku ponad 11 tysięcy, a w grudniu przekroczyła 51 tysiące.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "Prezes UODO Mirosław Wróblewski poinformował, że w 2026 roku odnotowano ponad 51 tys. zgłoszeń naruszeń ochrony danych, w tym masowy wyciek danych milionów Polaków. W sierpniu liczba zgłoszeń wynosiła ponad 22 tys., w październiku ponad 11 tys., a w grudniu przekroczyła 51 tys.",
+        "after": "Prezes UODO Mirosław Wróblewski poinformował, że w 2026 roku odnotowano ponad 51 tysiące zgłoszeń naruszeń ochrony danych, w tym masowy wyciek danych milionów Polaków. W sierpniu liczba zgłoszeń wyniosła ponad 22 tysiące, w październiku ponad 11 tysięcy, a w grudniu przekroczyła 51 tysiące.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H411",
+      "H432"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "PESEL, adres, dokumentacja medyczna. Tak wyciekały dane Polaków w 2026 roku",
+    "link": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/pesel-adres-dokumentacja-medyczna-tak-wyciekaly-dane-polakow-w-2026-roku",
+    "source": "cyberdefence24.pl",
+    "categories": [
+      "critical",
+      "poland"
+    ],
+    "score": 4,
+    "related": [],
+    "continuation": false,
+    "summary": "W 2026 roku firma MyDr, dostawca oprogramowania dla placówek medycznych, potwierdziła nieuprawniony dostęp do danych historycznych obejmujących informacje od kwietnia 2024 roku. Incydent może dotyczyć 18,8 miliona osób oraz ponad 12 tysięcy placówek medycznych.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [
+      {
+        "type": "proofreading",
+        "before": "W 2026 roku firma MyDr, dostawca oprogramowania dla placówek medycznych, potwierdziła nieuprawniony dostęp do danych historycznych obejmujących informacje od kwietnia 2024 roku. Incydent może dotyczyć 18,8 mln osób oraz ponad 12 tys. placówek medycznych.",
+        "after": "W 2026 roku firma MyDr, dostawca oprogramowania dla placówek medycznych, potwierdziła nieuprawniony dostęp do danych historycznych obejmujących informacje od kwietnia 2024 roku. Incydent może dotyczyć 18,8 miliona osób oraz ponad 12 tysięcy placówek medycznych.",
+        "model": "Mistral ministral-14b-2512"
+      }
+    ],
+    "terms": [
+      "H417"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Wyciek danych użytkowników parkingów w Wieluniu",
+    "link": "https://sekurak.pl/wyciek-danych-uzytkownikow-parkingow-w-wieluniu/",
+    "source": "sekurak.pl",
+    "categories": [
+      "critical"
+    ],
+    "score": 3,
+    "related": [],
+    "continuation": false,
+    "summary": "Gmina Wieluń poinformowała o naruszeniu ochrony danych osobowych użytkowników gminnych parkingów po ataku na systemy firmy Paymove Sp. z o.o. 24 listopada 2026 r. W wyniku ataku wyciekły dane osobowe użytkowników parkingów.",
+    "cves": [],
+    "kev": [],
+    "via": "",
+    "language": [],
+    "terms": [
+      "H399",
+      "H411"
+    ],
+    "proofread": "Mistral ministral-14b-2512"
   }
 ]
